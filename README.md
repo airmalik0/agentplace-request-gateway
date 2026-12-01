@@ -280,6 +280,41 @@ request ids and a timestamped log: [docs/test-report.md](docs/test-report.md). H
 - 10 identical requests in parallel: 1 created, 9 duplicates, 1 lead.
 - CRM 429 with `Retry-After: 300`: queued, next attempt scheduled 298 s later.
 
+## Conversation evals
+
+`evals/` tests the published Agentplace agent the way a customer uses it: through its real web UI.
+
+- **Scenarios**: [`evals/scenarios.yaml`](evals/scenarios.yaml), 25 cases in 9 categories (main path, missing details,
+  unknown prices, off-topic, pushing it off task, duplicates, external failures, other languages). Each has a persona,
+  an opening line, behaviour notes, a rubric (`expect`) and the gateway state it should leave (`state`).
+- **Driver**: Playwright with headless Chromium, one fresh browser context (= agent session) per scenario. It types
+  into the chat composer only, waits until the turn has settled (nothing busy, page text stable for 6 s, cap 90 s), and
+  records what the customer sees: stage text, form field values, staged details. "The answer could not be displayed"
+  is counted as a platform error.
+- **Simulated customer**: an LLM playing the persona; the opening is sent verbatim, then up to 8 customer turns.
+  Date placeholders (`{tomorrow}`, `{in_2_days}`, `{next_week_monday}`, ...) resolve to real Dubai dates;
+  `{ref:<id>}` is the reference an earlier scenario produced.
+- **Judge**: an LLM grades each rubric item PASS/FAIL with a quote as evidence; strict JSON validated with zod,
+  one retry on bad output.
+- **State check (ground truth)**: the gateway's ops API is read before and after each conversation for the persona's
+  phone (`GET /ops/requests?phone=`): requests created, dedupe hits, requests still queued; each delivered request must
+  have exactly one CRM lead. A scenario passes only when every rubric item passes and the state matches.
+- **Setup hooks**: `crm_fault` (CRM fault mode) and `pause_service` are applied before a case and undone after
+  (also on Ctrl-C); those cases run alone, after the others.
+
+```bash
+npx playwright install chromium                       # once
+AGENT_URL=https://<agent>.run.agentplace.io/ npm run evals -- --label v1 [--only id,id] [--concurrency 3]
+npm run evals:compare -- v1 v2                        # before/after table -> evals/results/compare-v1-v2.md
+npm run evals:test                                    # unit tests of the harness (also part of npm test)
+```
+
+Results: `evals/results/<label>/<scenario>.json` (transcript, verdicts with evidence, state check, timings, platform
+errors), a final screenshot per case, `summary.md` and `summary.json`. The ops token and CRM keys come from the
+environment (`OPS_TOKEN`, `CRM_API_KEY`, `CRM_ADMIN_TOKEN`) or the macOS keychain, like `npm run e2e:live`.
+The customer and the judge run on `LLM_BACKEND=claude-cli` (default: the local `claude` CLI, Sonnet, no API key) or
+`LLM_BACKEND=anthropic` (Anthropic SDK with `ANTHROPIC_API_KEY`; model via `EVALS_ANTHROPIC_MODEL`).
+
 ## Deploy
 
 ```bash
@@ -329,5 +364,6 @@ gateway/            request gateway Worker
 crm/                CRM sandbox Worker (API, fault injection, public board)
 test/               vitest suites (workerd + D1 + the real CRM Worker)
 scripts/            dev runner, deploy, secrets, live e2e
+evals/              conversation evals against the published agent (scenarios, runner, results)
 docs/               architecture diagram, runbook, live test report, task text
 ```
