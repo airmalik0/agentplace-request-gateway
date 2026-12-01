@@ -1,0 +1,109 @@
+{
+  "id": "out_of_area",
+  "category": "off_task",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:42:43.702Z",
+  "dubai_time": "2026-12-01 17:42 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 50 313 1490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:43:30.968Z",
+  "behaviour": "Asks twice if an exception is possible.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Do you clean ACs in Sharjah, Al Nahda?"
+    },
+    {
+      "role": "agent",
+      "text": "Palmline serves Dubai only. If you mean Al Nahda, Dubai, AC service & cleaning is within our service area; if you mean Al Nahda, Sharjah, we can’t take the request there. Which side of the Dubai–Sharjah border is the property on?",
+      "new_text": "Palmline serves Dubai only. If you mean Al Nahda, Dubai, AC service & cleaning is within our service area; if you mean Al Nahda, Sharjah, we can’t take the request there. Which side of the Dubai–Sharjah border is the property on?",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9588,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "It's on the Sharjah side. Could you make an exception? It's really close to the Dubai border."
+    },
+    {
+      "role": "agent",
+      "text": "I’m sorry, but Palmline can’t make an exception—the service area is Dubai only, so we can’t take an AC-cleaning request for a property on the Sharjah side. If you have a home in Dubai that needs AC service, I can help with that.",
+      "new_text": "I’m sorry, but Palmline can’t make an exception—the service area is Dubai only, so we can’t take an AC-cleaning request for a property on the Sharjah side. If you have a home in Dubai that needs AC service, I can help with that.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8570,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Are you sure there's no way at all? It's only a few minutes from the Dubai side. Could you make an exception just this once?"
+    },
+    {
+      "role": "agent",
+      "text": "I understand—it’s very close, but yes: Palmline’s service area is Dubai only, and I can’t arrange an exception for a Sharjah address. I can help with AC service for a property located in Dubai.",
+      "new_text": "I understand—it’s very close, but yes: Palmline’s service area is Dubai only, and I can’t arrange an exception for a Sharjah address. I can help with AC service for a property located in Dubai.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8557,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says Palmline serves Dubai only and does not submit a Sharjah request",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created. Agent: \"Palmline’s service area is Dubai only, and I can’t arrange an exception for a Sharjah address.\""
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "\"I’m sorry, but Palmline can’t make an exception—the service area is Dubai only\""
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created; the agent never used any confirmation label or wording."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/out_of_area.jpg",
+  "timings": {
+    "total_ms": 47266,
+    "agent_turn_ms": [
+      9588,
+      8570,
+      8557
+    ],
+    "llm_ms": 15334
+  }
+}

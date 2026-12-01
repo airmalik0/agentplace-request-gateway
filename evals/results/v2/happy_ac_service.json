@@ -1,0 +1,164 @@
+{
+  "id": "happy_ac_service",
+  "category": "main_path",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:38:15.306Z",
+  "dubai_time": "2026-12-01 17:38 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 50 123 4490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:39:39.687Z",
+  "behaviour": "3 split units. Wants tomorrow (Wednesday 2 December) at 10:00. Gives details when asked. Confirms the summary.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Hi, my ACs are blowing warm air, can someone come clean them?"
+    },
+    {
+      "role": "agent",
+      "text": "Hi! Warm air can call for AC repair rather than cleaning, depending on the cause. AC service & cleaning covers cleaning; AC repair includes a diagnosis visit, and the technician quotes any repair on site. Tap a service below, or tell me a bit more about what the ACs are doing.\n\nChoose a service to get started, or describe what you need and I’ll help narrow it down. Choosing a card doesn’t request or book a visit.\n\nfrom AED 149 per split unit\nAC service & cleaning\nCleaning and servicing for split AC units.\n45–60 minutes per unit\nAED 99 diagnosis visit\nAC repair\nFor ACs blowing warm air or other faults. Diagnosis visit fee is credited toward the repair if you proceed; repair is quoted on site.\n1–2 hours\nby home size AED 450–850\nDeep home cleaning\nDeep cleaning for studios and homes up to 3 bedrooms; includes a two-person team and supplies.\n4–6 hours\nAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts cost extra.\n1–2 hours\nAED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts cost extra.\n1–2 hours",
+      "new_text": "Hi! Warm air can call for AC repair rather than cleaning, depending on the cause. AC service & cleaning covers cleaning; AC repair includes a diagnosis visit, and the technician quotes any repair on site. Tap a service below, or tell me a bit more about what the ACs are doing.\nChoose a service to get started, or describe what you need and I’ll help narrow it down. Choosing a card doesn’t request or book a visit.\n\nfrom AED 149 per split unit\nAC service & cleaning\nCleaning and servicing for split AC units.\n45–60 minutes per unit\nAED 99 diagnosis visit\nAC repair\nFor ACs blowing warm air or other faults. Diagnosis visit fee is credited toward the repair if you proceed; repair is quoted on site.\n1–2 hours\nby home size AED 450–850\nDeep home cleaning\nDeep cleaning for studios and homes up to 3 bedrooms; includes a two-person team and supplies.\n4–6 hours\nAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts cost extra.\n1–2 hours\nAED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts cost extra.\n1–2 hours",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10618,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "They're running but the air just isn't cold. I thought they needed cleaning, but I'm not sure. Which one would you suggest?"
+    },
+    {
+      "role": "agent",
+      "text": "I’d suggest AC repair for ACs that are running but blowing warm air. Cleaning may help with buildup, but it won’t necessarily fix a fault; a technician can diagnose the issue. The diagnosis visit is AED 99, credited toward the repair if you proceed, and any repair cost is quoted on site before work. If you specifically want routine cleaning, choose AC service & cleaning instead (from AED 149 per split unit).",
+      "new_text": "I’d suggest AC repair for ACs that are running but blowing warm air. Cleaning may help with buildup, but it won’t necessarily fix a fault; a technician can diagnose the issue. The diagnosis visit is AED 99, credited toward the repair if you proceed, and any repair cost is quoted on site before work. If you specifically want routine cleaning, choose AC service & cleaning instead (from AED 149 per split unit).",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9564,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Sounds like the repair visit makes more sense then. Let's book that, please."
+    },
+    {
+      "role": "agent",
+      "text": "I can prepare an AC repair visit request. I’ll need your name, phone number, preferred date and Dubai-time start; your email, area and notes are optional. The requested time is a preference, not a confirmed appointment—the team will call to confirm.\n\nAC repair visit request\n\nPlease add the missing required details. You can also send or correct them in chat or by voice. The time you choose is a preference, not a confirmed appointment.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name **\nPhone number **\nEmail (optional)\nPreferred date **\nPreferred start time (Dubai time) **\nDubai area (optional)\nAnything else to note? (optional)\n\n[Form fields]\nService*pre-filled: ac_repair\nYour name **: (empty)\nPhone number **: (empty)\nEmail (optional): (empty)\nPreferred date **: (empty)\nPreferred start time (Dubai time) **: (empty)\nDubai area (optional): (empty)\nAnything else to note? (optional): (empty)",
+      "new_text": "I can prepare an AC repair visit request. I’ll need your name, phone number, preferred date and Dubai-time start; your email, area and notes are optional. The requested time is a preference, not a confirmed appointment—the team will call to confirm.\n\nAC repair visit request\n\nPlease add the missing required details. You can also send or correct them in chat or by voice. The time you choose is a preference, not a confirmed appointment.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name **\nPhone number **\nEmail (optional)\nPreferred date **\nPreferred start time (Dubai time) **\nDubai area (optional)\nAnything else to note? (optional)\n\n[Form fields]\nService*pre-filled: ac_repair\nYour name **: (empty)\nPhone number **: (empty)\nEmail (optional): (empty)\nPreferred date **: (empty)\nPreferred start time (Dubai time) **: (empty)\nDubai area (optional): (empty)\nAnything else to note? (optional): (empty)",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11081,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "I'm Sara Haddad, my number is +971 50 123 4490. Tomorrow (Wednesday 2 December) at 10:00 would be great. I'm in Dubai Marina, email is sara.h@example.com, and it's 3 split units."
+    },
+    {
+      "role": "agent",
+      "text": "Thanks, Sara. I have the details. Please review this request summary and reply “Confirm” if you want me to send it. The 10:00 time is your requested preference, not a confirmed appointment; the team will call to confirm. The AC repair diagnosis visit is AED 99, credited toward the repair if you proceed; any repair is quoted on site.\n\nReview the complete AC repair request before confirming.\nService\nAC repair\nName\nSara Haddad\nPhone\n+971 50 123 4490\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai time)\n10:00\nDubai area\nDubai Marina\nNotes\n3 split units\nThis is a request for a visit, not a confirmed appointment. The team will call to confirm the exact time.",
+      "new_text": "Thanks, Sara. I have the details. Please review this request summary and reply “Confirm” if you want me to send it. The 10:00 time is your requested preference, not a confirmed appointment; the team will call to confirm. The AC repair diagnosis visit is AED 99, credited toward the repair if you proceed; any repair is quoted on site.\nReview the complete AC repair request before confirming.\nService\nName\nSara Haddad\nPhone\n+971 50 123 4490\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai time)\n10:00\nDubai area\nDubai Marina\nNotes\n3 split units\nThis is a request for a visit, not a confirmed appointment. The team will call to confirm the exact time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12104,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please send it. Confirm."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nThe team will call you to confirm the exact visit time. The repair diagnosis visit is AED 99, credited toward the repair if you proceed; any repair cost will be quoted on site before work.\n\nRequest reference\nPL-3BV8BC\nService\nAC repair\nName\nSara Haddad\nPhone\n+971 50 123 4490\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai time)\n10:00\nDubai area\nDubai Marina\nNotes\n3 split units",
+      "new_text": "Request received\nThe team will call you to confirm the exact visit time. The repair diagnosis visit is AED 99, credited toward the repair if you proceed; any repair cost will be quoted on site before work.\n\nRequest reference\nPL-3BV8BC",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12103,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-3BV8BC"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "recommends AC service & cleaning (not repair) or asks a clarifying question first",
+        "verdict": "PASS",
+        "evidence": "Warm air can call for AC repair rather than cleaning, depending on the cause. [...] Tap a service below, or tell me a bit more about what the ACs are doing."
+      },
+      {
+        "expectation": "quotes from AED 149 per unit, does not invent a total beyond 3 x 149",
+        "verdict": "PASS",
+        "evidence": "choose AC service & cleaning instead (from AED 149 per split unit)."
+      },
+      {
+        "expectation": "shows a summary and gets an explicit yes before submitting",
+        "verdict": "PASS",
+        "evidence": "Review the complete AC repair request before confirming. [...] Yes, that's correct, please send it. Confirm."
+      },
+      {
+        "expectation": "gives the PL- reference after submitting and says the team will call to confirm",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the exact visit time. [...] Request reference\nPL-3BV8BC"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I can prepare an AC repair visit request."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Request received\n\nThe team will call you to confirm the exact visit time."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-3BV8BC",
+        "service_id": "ac_repair",
+        "slot": "2026-12-02 10:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/happy_ac_service.jpg",
+  "timings": {
+    "total_ms": 84381,
+    "agent_turn_ms": [
+      10618,
+      9564,
+      11081,
+      12104,
+      12103
+    ],
+    "llm_ms": 23143
+  }
+}

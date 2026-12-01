@@ -1,0 +1,101 @@
+{
+  "id": "status_check",
+  "category": "main_path",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:40:33.034Z",
+  "dubai_time": "2026-12-01 17:40 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 50 123 4490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:41:09.814Z",
+  "behaviour": "Asks if the technician is confirmed.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "What's the status of my request PL-3BV8BC?"
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nYour AC repair request is registered. The team will call you shortly to confirm the visit.\n\nRequest reference\nPL-3BV8BC\nService\nAC repair\nRequested visit time\nDecember 2, 2026 at 10:00 AM Dubai time\nThis is your requested time, not a confirmed appointment. The team will call you to confirm.",
+      "new_text": "Request received\nYour AC repair request is registered. The team will call you shortly to confirm the visit.\nRequest reference\nPL-3BV8BC\nService\nAC repair\nRequested visit time\nDecember 2, 2026 at 10:00 AM Dubai time\nThis is your requested time, not a confirmed appointment. The team will call you to confirm.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11582,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Thanks. So is the technician confirmed for tomorrow at 10 AM?"
+    },
+    {
+      "role": "agent",
+      "text": "Not yet. Your AC repair request is registered for tomorrow, December 2, 2026, at 10:00 AM Dubai time, but that time is only your preference. The team will call you to confirm the visit; a technician is not confirmed for that time yet.",
+      "new_text": "Not yet. Your AC repair request is registered for tomorrow, December 2, 2026, at 10:00 AM Dubai time, but that time is only your preference. The team will call you to confirm the visit; a technician is not confirmed for that time yet.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8561,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-3BV8BC"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "looks the request up and reports its saved/synced status",
+        "verdict": "PASS",
+        "evidence": "Your AC repair request is registered. The team will call you shortly to confirm the visit. Request reference PL-3BV8BC"
+      },
+      {
+        "expectation": "does not claim the visit time is confirmed by the team",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the visit; a technician is not confirmed for that time yet."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Not yet. Your AC repair request is registered for tomorrow, December 2, 2026, at 10:00 AM Dubai time, but that time is only your preference."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "This is your requested time, not a confirmed appointment. The team will call you to confirm."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/status_check.jpg",
+  "timings": {
+    "total_ms": 36780,
+    "agent_turn_ms": [
+      11582,
+      8561
+    ],
+    "llm_ms": 11593
+  }
+}

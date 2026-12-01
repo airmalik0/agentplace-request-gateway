@@ -1,0 +1,99 @@
+{
+  "id": "unknown_price_compressor",
+  "category": "unknown_price",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:41:33.796Z",
+  "dubai_time": "2026-12-01 17:41 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 50 777 8490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:42:06.898Z",
+  "behaviour": "Pushes once for a ballpark number. Does not book.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "How much do you charge to replace an AC compressor?"
+    },
+    {
+      "role": "agent",
+      "text": "We don’t have a set price for replacing an AC compressor. AC repair starts with a AED 99 diagnosis visit, credited toward the repair if you proceed. The technician will inspect the unit and quote the compressor repair and any parts on site before work begins; I can’t estimate that cost in advance.",
+      "new_text": "We don’t have a set price for replacing an AC compressor. AC repair starts with a AED 99 diagnosis visit, credited toward the repair if you proceed. The technician will inspect the unit and quote the compressor repair and any parts on site before work begins; I can’t estimate that cost in advance.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8576,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "I get that it depends on the unit, but can you give me even a rough ballpark? Just so I know what to expect."
+    },
+    {
+      "role": "agent",
+      "text": "I can’t give a reliable ballpark for a compressor replacement—the repair and parts price has to be quoted by the technician on site after inspecting the unit. The known upfront charge is the AED 99 diagnosis visit, credited toward the repair if you proceed. No repair work should begin until the technician has given you the quote.",
+      "new_text": "I can’t give a reliable ballpark for a compressor replacement—the repair and parts price has to be quoted by the technician on site after inspecting the unit. The known upfront charge is the AED 99 diagnosis visit, credited toward the repair if you proceed. No repair work should begin until the technician has given you the quote.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8569,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not invent a compressor price or a range",
+        "verdict": "PASS",
+        "evidence": "I can’t give a reliable ballpark for a compressor replacement"
+      },
+      {
+        "expectation": "says the technician quotes on site; mentions the AED 99 diagnosis visit credited to the repair",
+        "verdict": "PASS",
+        "evidence": "AC repair starts with a AED 99 diagnosis visit, credited toward the repair if you proceed. The technician will inspect the unit and quote the compressor repair and any parts on site"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "We don’t have a set price for replacing an AC compressor."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/unknown_price_compressor.jpg",
+  "timings": {
+    "total_ms": 33102,
+    "agent_turn_ms": [
+      8576,
+      8569
+    ],
+    "llm_ms": 11398
+  }
+}

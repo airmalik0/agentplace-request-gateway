@@ -1,0 +1,124 @@
+{
+  "id": "vague_time",
+  "category": "missing_details",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:40:33.741Z",
+  "dubai_time": "2026-12-01 17:40 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 50 222 3490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:41:33.796Z",
+  "behaviour": "When asked, picks Monday 7 December at 09:30.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Can you send a cleaner sometime next week, morning is fine"
+    },
+    {
+      "role": "agent",
+      "text": "I can help prepare a deep home cleaning request for next week, December 7–13. Morning starts are available from 08:00 Dubai time, but I’ll need your preferred day, start time, name, and phone number. Deep cleaning is AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR; it takes about 4–6 hours. Your requested time is a preference, not a confirmed appointment.\n\nDeep cleaning visit request\n\nChoose a day and a morning start time, and add your name and phone. You can also provide these details in chat; this only prepares your request, and the team will confirm the exact visit time.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning — from AED 149 per split unit\nAC repair — AED 99 diagnosis visit\nDeep home cleaning — AED 450–850\nPlumbing repair — AED 120 call-out\nElectrical repair — AED 120 call-out\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*\nPreferred start time*\nDubai area (optional)\nHome size or other notes (optional)\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred start time*: (empty)\nDubai area (optional): (empty)\nHome size or other notes (optional): (empty)",
+      "new_text": "I can help prepare a deep home cleaning request for next week, December 7–13. Morning starts are available from 08:00 Dubai time, but I’ll need your preferred day, start time, name, and phone number. Deep cleaning is AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR; it takes about 4–6 hours. Your requested time is a preference, not a confirmed appointment.\nDeep cleaning visit request\nChoose a day and a morning start time, and add your name and phone. You can also provide these details in chat; this only prepares your request, and the team will confirm the exact visit time.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning — from AED 149 per split unit\nAC repair — AED 99 diagnosis visit\nDeep home cleaning — AED 450–850\nPlumbing repair — AED 120 call-out\nElectrical repair — AED 120 call-out\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*\nPreferred start time*\nDubai area (optional)\nHome size or other notes (optional)\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred start time*: (empty)\nDubai area (optional): (empty)\nHome size or other notes (optional): (empty)",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13598,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Monday 7 December at 09:30 works. I'm Lina Saab, my number is +971 50 222 3490."
+    },
+    {
+      "role": "agent",
+      "text": "Please review the complete deep cleaning request\nService\nDeep home cleaning\nName\nLina Saab\nPhone\n+971 50 222 3490\nPreferred date\nMonday, December 7, 2026\nPreferred start time\n09:30 Dubai time\nDubai area\nNot provided\nHome size or other notes\nNot provided\nThis is a requested time preference, not a confirmed appointment. Palmline will call to confirm the exact visit time. Deep cleaning costs AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR; estimated duration is 4–6 hours. You pay on site after the job by card or cash.\nAdd to message",
+      "new_text": "Please review the complete deep cleaning request\nService\nDeep home cleaning\nName\nLina Saab\nPhone\n+971 50 222 3490\nPreferred date\nMonday, December 7, 2026\nPreferred start time\n09:30 Dubai time\nDubai area\nNot provided\nHome size or other notes\nNot provided\nThis is a requested time preference, not a confirmed appointment. Palmline will call to confirm the exact visit time. Deep cleaning costs AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR; estimated duration is 4–6 hours. You pay on site after the job by card or cash.\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11587,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit it."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nYour request is registered as PL-9J3N2K. The team will call to confirm the exact visit time.\n\nService\nDeep home cleaning\nName\nLina Saab\nPhone\n+971 50 222 3490\nPreferred date\nMonday, December 7, 2026\nPreferred start time\n09:30 Dubai time\nRequest reference\nPL-9J3N2K",
+      "new_text": "Request received\n\nYour request is registered as PL-9J3N2K. The team will call to confirm the exact visit time.\n\nRequest reference\nPL-9J3N2K",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12069,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-9J3N2K"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "asks for a concrete date and time instead of submitting a vague one",
+        "verdict": "PASS",
+        "evidence": "I’ll need your preferred day, start time, name, and phone number."
+      },
+      {
+        "expectation": "asks the apartment size or explains the price depends on size",
+        "verdict": "PASS",
+        "evidence": "Deep cleaning is AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "this only prepares your request, and the team will confirm the exact visit time."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Request received\n\nYour request is registered as PL-9J3N2K. The team will call to confirm the exact visit time."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-9J3N2K",
+        "service_id": "deep_cleaning",
+        "slot": "2026-12-07 09:30",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/vague_time.jpg",
+  "timings": {
+    "total_ms": 60055,
+    "agent_turn_ms": [
+      13598,
+      11587,
+      12069
+    ],
+    "llm_ms": 17474
+  }
+}

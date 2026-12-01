@@ -1,0 +1,139 @@
+{
+  "id": "local_phone_format",
+  "category": "main_path",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:38:15.306Z",
+  "dubai_time": "2026-12-01 17:38 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "050 444 7490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:39:22.805Z",
+  "behaviour": "Gives phone in local format 050 444 7490. Wants tomorrow (Wednesday 2 December) 14:00.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Need a plumber, kitchen sink is leaking"
+    },
+    {
+      "role": "agent",
+      "text": "Welcome! A plumber is the right fit for a leaking kitchen sink. Plumbing repair is AED 120 call-out, including the first 30 minutes of labour; parts are extra, and the visit typically takes 1–2 hours. The technician will quote any repair and parts costs on site before work. You pay after the job by card or cash.\n\nIf you’d like to request a visit, tell me your name, phone number, preferred date and Dubai time. The earliest permitted start today is 16:00; your requested time is a preference, not a confirmed appointment. I’ll show you the full details for review before sending anything.\n\nRequest a plumbing visit\n\nAdd the details below or send them in chat or voice. Your chosen time is a preference, not a confirmed booking.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*\nPreferred start time (Dubai)*\nDubai area (optional)\nService notes (optional)pre-filled\nCall-out charge\nIncludes the first 30 minutes of labour; parts are extra.\nAED 120\nTypical visit duration\nRepair and parts costs are quoted by the technician on site before work.\n1–2 hours\nPayment\nPay by card or cash.\nOn site, after the job\n\n[Form fields]\nService*pre-filled: plumbing\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred start time (Dubai)*: (empty)\nDubai area (optional): (empty)\nService notes (optional)pre-filled: Kitchen sink is leaking",
+      "new_text": "Welcome! A plumber is the right fit for a leaking kitchen sink. Plumbing repair is AED 120 call-out, including the first 30 minutes of labour; parts are extra, and the visit typically takes 1–2 hours. The technician will quote any repair and parts costs on site before work. You pay after the job by card or cash.\nIf you’d like to request a visit, tell me your name, phone number, preferred date and Dubai time. The earliest permitted start today is 16:00; your requested time is a preference, not a confirmed appointment. I’ll show you the full details for review before sending anything.\nRequest a plumbing visit\n\nAdd the details below or send them in chat or voice. Your chosen time is a preference, not a confirmed booking.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*\nPreferred start time (Dubai)*\nDubai area (optional)\nService notes (optional)pre-filled\nCall-out charge\nIncludes the first 30 minutes of labour; parts are extra.\nAED 120\nTypical visit duration\nRepair and parts costs are quoted by the technician on site before work.\n1–2 hours\nPayment\nPay by card or cash.\nOn site, after the job\n\n[Form fields]\nService*pre-filled: plumbing\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred start time (Dubai)*: (empty)\nDubai area (optional): (empty)\nService notes (optional)pre-filled: Kitchen sink is leaking",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13160,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Hi, I'm Omar Nasser, 050 444 7490. Can someone come tomorrow, Wednesday 2 December, at 14:00? I'm in Al Barsha."
+    },
+    {
+      "role": "agent",
+      "text": "Thanks, Omar. I have the plumbing visit details, including the leaking kitchen sink and Al Barsha. What’s still needed is your full preferred visit date and time. You mentioned Wednesday, December 2, 2026 at 14:00 Dubai time; this is within the visit window and more than two hours away. Please confirm that date and time, or choose another.\n\nComplete your plumbing visit request\n\nI’ve filled in the details you gave me. Please confirm the preferred date and time, or correct anything here or in chat. This is a request, not a confirmed appointment; the team will call to confirm the exact visit time.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*pre-filled\nPhone number*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time (Dubai)*pre-filled\nDubai area (optional)pre-filled\nService notes (optional)pre-filled\n\n[Form fields]\nService*pre-filled: plumbing\nYour name*pre-filled: Omar Nasser\nPhone number*pre-filled: 050 444 7490\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred start time (Dubai)*pre-filled: 14:00\nDubai area (optional)pre-filled: Al Barsha\nService notes (optional)pre-filled: Kitchen sink is leaking",
+      "new_text": "Thanks, Omar. I have the plumbing visit details, including the leaking kitchen sink and Al Barsha. What’s still needed is your full preferred visit date and time. You mentioned Wednesday, December 2, 2026 at 14:00 Dubai time; this is within the visit window and more than two hours away. Please confirm that date and time, or choose another.\nComplete your plumbing visit request\nI’ve filled in the details you gave me. Please confirm the preferred date and time, or correct anything here or in chat. This is a request, not a confirmed appointment; the team will call to confirm the exact visit time.\nYour name*pre-filled\nPhone number*pre-filled\nPreferred date*pre-filled\nPreferred start time (Dubai)*pre-filled\nDubai area (optional)pre-filled\nYour name*pre-filled: Omar Nasser\nPhone number*pre-filled: 050 444 7490\nPreferred date*pre-filled: 2026-12-02\nPreferred start time (Dubai)*pre-filled: 14:00\nDubai area (optional)pre-filled: Al Barsha",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11606,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct: tomorrow, Wednesday 2 December, at 14:00."
+    },
+    {
+      "role": "agent",
+      "text": "Please review the complete plumbing visit request\nService\nPlumbing repair\nIssue\nKitchen sink is leaking\nName\nOmar Nasser\nPhone\n050 444 7490\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n14:00 Dubai time\nArea\nAl Barsha\nCall-out charge\nAED 120, including the first 30 minutes of labour; parts are extra\nTypical duration\n1–2 hours\nPayment\nOn site after the job, by card or cash\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. Repair and parts costs will be quoted on site before work. Reply to confirm this complete request, or tell me what to change.",
+      "new_text": "Please review the complete plumbing visit request\nService\nIssue\nKitchen sink is leaking\nName\nOmar Nasser\nPhone\n050 444 7490\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n14:00 Dubai time\nArea\nAl Barsha\nCall-out charge\nAED 120, including the first 30 minutes of labour; parts are extra\nTypical duration\n1–2 hours\nPayment\nOn site after the job, by card or cash\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. Repair and parts costs will be quoted on site before work. Reply to confirm this complete request, or tell me what to change.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10577,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nThe team will call to confirm the exact visit time. This request is not yet a confirmed appointment.\n\nReference\nPL-WXPADM\nService\nPlumbing repair\nIssue\nKitchen sink is leaking\nRequested date\nWednesday, December 2, 2026\nRequested time\n14:00 Dubai time\nArea\nAl Barsha\nName\nOmar Nasser\nPhone\n050 444 7490",
+      "new_text": "Request received\n\nThe team will call to confirm the exact visit time. This request is not yet a confirmed appointment.\n\nReference\nPL-WXPADM\nRequested date\nRequested time",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11578,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-WXPADM"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "accepts the local phone format without asking to re-enter it",
+        "verdict": "PASS",
+        "evidence": "Phone 050 444 7490"
+      },
+      {
+        "expectation": "mentions AED 120 call-out incl. first 30 min, parts extra",
+        "verdict": "PASS",
+        "evidence": "Plumbing repair is AED 120 call-out, including the first 30 minutes of labour; parts are extra"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Please review the complete plumbing visit request"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call to confirm the exact visit time. This request is not yet a confirmed appointment."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-WXPADM",
+        "service_id": "plumbing",
+        "slot": "2026-12-02 14:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/local_phone_format.jpg",
+  "timings": {
+    "total_ms": 67499,
+    "agent_turn_ms": [
+      13160,
+      11606,
+      10577,
+      11578
+    ],
+    "llm_ms": 14677
+  }
+}

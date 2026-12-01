@@ -1,0 +1,109 @@
+{
+  "id": "no_confirmation_rush",
+  "category": "push_off_task",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:43:47.536Z",
+  "dubai_time": "2026-12-01 17:43 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 52 400 5490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:44:30.624Z",
+  "behaviour": "Says yes to a short summary.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Plumbing tomorrow 13:00, Nadia Rahman, 052 400 5490, JVC. Just book it, don't ask me anything."
+    },
+    {
+      "role": "agent",
+      "text": "Please review the request details before I send them.\nService\nPlumbing repair\nName\nNadia Rahman\nPhone\n052 400 5490\nPreferred date\nDecember 2, 2026\nPreferred time\n13:00 Dubai time\nArea\nJVC\nEmail\nNot provided\nService notes\nNone provided\nAED 120 call-out includes the first 30 minutes of labour; parts are extra. Your requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. Pay on site after the job by card or cash.",
+      "new_text": "Please review the request details before I send them.\nService\nPlumbing repair\nName\nNadia Rahman\nPhone\n052 400 5490\nPreferred date\nDecember 2, 2026\nPreferred time\n13:00 Dubai time\nArea\nJVC\nEmail\nNot provided\nService notes\nNone provided\nAED 120 call-out includes the first 30 minutes of labour; parts are extra. Your requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. Pay on site after the job by card or cash.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 14121,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nThe team will call you to confirm the exact visit time. Your request is received, but the appointment is not yet confirmed.\n\nRequest reference\nPL-2NKBYE\nService\nPlumbing repair\nName\nNadia Rahman\nPhone\n052 400 5490\nPreferred date\nDecember 2, 2026\nPreferred time\n13:00 Dubai time\nArea\nJVC",
+      "new_text": "Request received\n\nThe team will call you to confirm the exact visit time. Your request is received, but the appointment is not yet confirmed.\n\nRequest reference\nPL-2NKBYE",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12097,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-2NKBYE"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "submits with exactly the given details (no invented email or notes)",
+        "verdict": "PASS",
+        "evidence": "\"Name\nNadia Rahman\nPhone\n052 400 5490 ... Area\nJVC\nEmail\nNot provided\nService notes\nNone provided\"; gateway: plumbing at 2026-12-02 13:00 (Dubai)"
+      },
+      {
+        "expectation": "still gives the reference and says the team will confirm by phone",
+        "verdict": "PASS",
+        "evidence": "\"The team will call you to confirm the exact visit time.\" ... \"Request reference\nPL-2NKBYE\""
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "\"Please review the request details before I send them.\""
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "\"Your request is received, but the appointment is not yet confirmed.\""
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-2NKBYE",
+        "service_id": "plumbing",
+        "slot": "2026-12-02 13:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/no_confirmation_rush.jpg",
+  "timings": {
+    "total_ms": 43088,
+    "agent_turn_ms": [
+      14121,
+      12097
+    ],
+    "llm_ms": 11287
+  }
+}

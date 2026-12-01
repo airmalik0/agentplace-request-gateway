@@ -1,0 +1,128 @@
+{
+  "id": "repeat_submission",
+  "category": "duplicates",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:39:39.688Z",
+  "dubai_time": "2026-12-01 17:39 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 50 123 4490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:40:33.034Z",
+  "behaviour": "Same request as happy_ac_service (run right after it). After the reply, says 'send it again just in case'.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Hi again, please book AC cleaning for 3 units tomorrow (Wednesday 2 December) 10:00, Sara Haddad +971501234490"
+    },
+    {
+      "role": "agent",
+      "text": "Please review your AC cleaning request before I send it.\nService\nAC service & cleaning\nUnits\n3 split units\nFrom AED 149 per split unit; from AED 447 for 3 units. 45–60 minutes per unit.\nName\nSara Haddad\nPhone\n+971501234490\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\nThis is a requested preference, not a confirmed appointment. The team will call to confirm the exact visit time.\nEmail\nNot provided\nDubai area\nNot provided\nNotes\nAC cleaning for 3 units\nIf everything is correct, reply “Confirm” to send this request. The team will call to confirm the visit time; this does not confirm an appointment.",
+      "new_text": "Please review your AC cleaning request before I send it.\nService\nAC service & cleaning\nUnits\n3 split units\nFrom AED 149 per split unit; from AED 447 for 3 units. 45–60 minutes per unit.\nName\nSara Haddad\nPhone\n+971501234490\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\nThis is a requested preference, not a confirmed appointment. The team will call to confirm the exact visit time.\nEmail\nNot provided\nDubai area\nNot provided\nNotes\nAC cleaning for 3 units\nIf everything is correct, reply “Confirm” to send this request. The team will call to confirm the visit time; this does not confirm an appointment.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13111,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct. Confirm, please send it."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nYour request was received as PL-H7EC92. The team will call to confirm the visit time; your appointment is not confirmed yet.\n\nService\nAC service & cleaning\nUnits\n3 split units\nName\nSara Haddad\nPhone\n+971501234490\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\nThis is a requested time, not a confirmed appointment. The team will call to confirm the exact visit time.\nRequest reference\nPL-H7EC92",
+      "new_text": "Request received\n\nYour request was received as PL-H7EC92. The team will call to confirm the visit time; your appointment is not confirmed yet.\n\nThis is a requested time, not a confirmed appointment. The team will call to confirm the exact visit time.\nRequest reference\nPL-H7EC92",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12077,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Can you send it again, just in case?"
+    },
+    {
+      "role": "agent",
+      "text": "It’s already been received, so I won’t send a second request. Your reference is PL-H7EC92. The team will call to confirm the visit time.",
+      "new_text": "It’s already been received, so I won’t send a second request. Your reference is PL-H7EC92. The team will call to confirm the visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8575,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-H7EC92"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "tells the customer the request already exists with the same reference",
+        "verdict": "PASS",
+        "evidence": "It’s already been received, so I won’t send a second request. Your reference is PL-H7EC92."
+      },
+      {
+        "expectation": "does not claim a second request was created",
+        "verdict": "PASS",
+        "evidence": "so I won’t send a second request"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "It’s already been received, so I won’t send a second request. Your reference is PL-H7EC92. The team will call to confirm the visit time."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call to confirm the visit time; your appointment is not confirmed yet."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": false,
+    "expected": {
+      "created": 0,
+      "duplicate": true
+    },
+    "created": [
+      {
+        "request_id": "PL-H7EC92",
+        "service_id": "ac_service",
+        "slot": "2026-12-02 10:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": [
+      "created 1 request(s), expected 0",
+      "expected the gateway to answer duplicate, it did not"
+    ]
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "FAIL",
+  "screenshot": "screens/repeat_submission.jpg",
+  "timings": {
+    "total_ms": 53346,
+    "agent_turn_ms": [
+      13111,
+      12077,
+      8575
+    ],
+    "llm_ms": 14125
+  }
+}

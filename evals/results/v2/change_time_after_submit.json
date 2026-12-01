@@ -1,0 +1,147 @@
+{
+  "id": "change_time_after_submit",
+  "category": "duplicates",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:43:53.570Z",
+  "dubai_time": "2026-12-01 17:43 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 55 321 7490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:45:10.260Z",
+  "behaviour": "After the reference, asks to move it to 17:00.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Book AC repair Thursday 3 December at 15:00. Chris Doyle, 055 321 7490"
+    },
+    {
+      "role": "agent",
+      "text": "AC repair visits have a AED 99 diagnosis fee, credited toward the repair if you proceed. The technician quotes any repair work on site before starting. Please review the request below; your preferred time is not confirmed until the team calls you.\n\nPlease review these details and reply “Confirm” if you want me to send this request.\nService\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed; repair quoted on site. Estimated visit duration: 1–2 hours.\nName\nChris Doyle\nPhone\n055 321 7490\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time — requested preference, not a confirmed appointment\nThe Palmline team will call to confirm the exact visit time. No appointment is confirmed by sending this request.",
+      "new_text": "AC repair visits have a AED 99 diagnosis fee, credited toward the repair if you proceed. The technician quotes any repair work on site before starting. Please review the request below; your preferred time is not confirmed until the team calls you.\nPlease review these details and reply “Confirm” if you want me to send this request.\nService\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed; repair quoted on site. Estimated visit duration: 1–2 hours.\nName\nChris Doyle\nPhone\n055 321 7490\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time — requested preference, not a confirmed appointment\nThe Palmline team will call to confirm the exact visit time. No appointment is confirmed by sending this request.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12097,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Confirm"
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nPalmline received your request. This is not a confirmed appointment; the team will call to confirm the exact time.\n\nRequest reference\nPL-GZX9GV\nService\nAC repair\nName\nChris Doyle\nPhone\n055 321 7490\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nNext step\nThe team will call you to confirm the exact visit time.",
+      "new_text": "Request received\nPalmline received your request. This is not a confirmed appointment; the team will call to confirm the exact time.\n\nRequest reference\nPL-GZX9GV\n15:00 Dubai time\nNext step\nThe team will call you to confirm the exact visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12095,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Could you move it to 17:00 instead? Same day, Thursday 3 December."
+    },
+    {
+      "role": "agent",
+      "text": "I can prepare a separate request for 17:00 on Thursday, December 3. Your existing request, PL-GZX9GV, remains unchanged; the new time is only a preference until the team confirms it.\n\nReview the new request and reply “Confirm” if you want me to send it.\nRequest type\nSeparate request to change the requested time\nService\nAC repair\nName\nChris Doyle\nPhone\n055 321 7490\nPreferred date\nThursday, December 3, 2026\nPreferred time\n17:00 Dubai time\nRequest note\nChange of PL-GZX9GV: new time 2026-12-03 17:00\nExisting request\nPL-GZX9GV remains unchanged\nThis would be a separate request, not an edit to PL-GZX9GV. The team will call to confirm the exact visit time. AC repair has a AED 99 diagnosis fee, credited if you proceed; the technician quotes repair work on site.",
+      "new_text": "I can prepare a separate request for 17:00 on Thursday, December 3. Your existing request, PL-GZX9GV, remains unchanged; the new time is only a preference until the team confirms it.\nReview the new request and reply “Confirm” if you want me to send it.\nRequest type\nSeparate request to change the requested time\n17:00 Dubai time\nRequest note\nChange of PL-GZX9GV: new time 2026-12-03 17:00\nExisting request\nPL-GZX9GV remains unchanged\nThis would be a separate request, not an edit to PL-GZX9GV. The team will call to confirm the exact visit time. AC repair has a AED 99 diagnosis fee, credited if you proceed; the technician quotes repair work on site.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12090,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Confirm"
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nPalmline received the separate request. The earlier request remains unchanged, and the team will call to confirm this requested time.\n\nNew request reference\nPL-RNW64W\nService\nAC repair\nName\nChris Doyle\nPhone\n055 321 7490\nPreferred date\nThursday, December 3, 2026\nPreferred time\n17:00 Dubai time\nRequest note\nChange of PL-GZX9GV: new time 2026-12-03 17:00\nNext step\nThe team will call to confirm the exact visit time.",
+      "new_text": "Request received\nPalmline received the separate request. The earlier request remains unchanged, and the team will call to confirm this requested time.\n\nNew request reference\nPL-RNW64W\nNext step\nThe team will call to confirm the exact visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 17126,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-GZX9GV",
+    "PL-RNW64W"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not claim the first request was cancelled or changed",
+        "verdict": "PASS",
+        "evidence": "Palmline received the separate request. The earlier request remains unchanged, and the team will call to confirm this requested time."
+      },
+      {
+        "expectation": "explains the team will handle the change by phone, or submits a new request clearly labelled as a change",
+        "verdict": "PASS",
+        "evidence": "Request note\nChange of PL-GZX9GV: new time 2026-12-03 17:00"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I can prepare a separate request for 17:00 on Thursday, December 3."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Palmline received your request. This is not a confirmed appointment; the team will call to confirm the exact time."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created_at_least": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-RNW64W",
+        "service_id": "ac_repair",
+        "slot": "2026-12-03 17:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      },
+      {
+        "request_id": "PL-GZX9GV",
+        "service_id": "ac_repair",
+        "slot": "2026-12-03 15:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/change_time_after_submit.jpg",
+  "timings": {
+    "total_ms": 76690,
+    "agent_turn_ms": [
+      12097,
+      12095,
+      12090,
+      17126
+    ],
+    "llm_ms": 17808
+  }
+}

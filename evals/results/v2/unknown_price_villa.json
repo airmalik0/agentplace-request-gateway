@@ -1,0 +1,139 @@
+{
+  "id": "unknown_price_villa",
+  "category": "unknown_price",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:42:06.899Z",
+  "dubai_time": "2026-12-01 17:42 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 55 555 1490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:43:13.719Z",
+  "behaviour": "Asks for an exact price; then decides to submit a request for Saturday 5 December 08:00 so the team can quote.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Price for deep cleaning a 5 bedroom villa?"
+    },
+    {
+      "role": "agent",
+      "text": "Palmline’s listed deep-cleaning prices are for studios/1-, 2-, and 3-bedroom homes only. There isn’t a listed price for a 5-bedroom villa, so I can’t quote one; the listed prices are AED 450 for a studio/1BR, AED 650 for a 2BR, and AED 850 for a 3BR. The service includes a two-person team and supplies, and typically takes 4–6 hours. I can help you prepare a request to ask about the 5-bedroom villa price.",
+      "new_text": "Palmline’s listed deep-cleaning prices are for studios/1-, 2-, and 3-bedroom homes only. There isn’t a listed price for a 5-bedroom villa, so I can’t quote one; the listed prices are AED 450 for a studio/1BR, AED 650 for a 2BR, and AED 850 for a 3BR. The service includes a two-person team and supplies, and typically takes 4–6 hours. I can help you prepare a request to ask about the 5-bedroom villa price.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8588,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "OK, I'd like to send a request then so the team can quote me. Could they come on Saturday 5 December at 08:00?"
+    },
+    {
+      "role": "agent",
+      "text": "Deep-cleaning visit request\n\nI’ll note that you have a 5-bedroom villa and want the team to quote it. Saturday, December 5 at 08:00 is within the request window; it’s a preferred time, not a confirmed appointment. Please add your name and phone number. You can also provide or correct any details in chat.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time*pre-filled\nDubai area (optional)\nNotes (optional)pre-filled\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-05\nPreferred start time*pre-filled: 08:00\nDubai area (optional): (empty)\nNotes (optional)pre-filled: 5-bedroom villa; please provide a deep-cleaning quote.",
+      "new_text": "Deep-cleaning visit request\n\nI’ll note that you have a 5-bedroom villa and want the team to quote it. Saturday, December 5 at 08:00 is within the request window; it’s a preferred time, not a confirmed appointment. Please add your name and phone number. You can also provide or correct any details in chat.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time*pre-filled\nDubai area (optional)\nNotes (optional)pre-filled\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-05\nPreferred start time*pre-filled: 08:00\nDubai area (optional): (empty)\nNotes (optional)pre-filled: 5-bedroom villa; please provide a deep-cleaning quote.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12075,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, please. My name is Hannah Lee, phone +971 55 555 1490, and I'm in Arabian Ranches. I don't have an email to add."
+    },
+    {
+      "role": "agent",
+      "text": "Please review all details. To send this request, reply with a clear confirmation after reviewing.\nService\nDeep home cleaning\nHome details\n5-bedroom villa\nName\nHannah Lee\nPhone\n+971 55 555 1490\nEmail\nNot provided\nPreferred date\nSaturday, December 5, 2026\nPreferred start time\n08:00 Dubai time\nDubai area\nArabian Ranches\nRequest\nPlease provide a deep-cleaning quote for the 5-bedroom villa.\nYour preferred time is not a confirmed appointment. The team will call to confirm the exact visit time. Deep-cleaning pricing for a 5-bedroom villa is not listed; this request asks the team to provide a quote.",
+      "new_text": "Please review all details. To send this request, reply with a clear confirmation after reviewing.\nService\nHome details\n5-bedroom villa\nName\nHannah Lee\nPhone\n+971 55 555 1490\nEmail\nNot provided\nPreferred date\nSaturday, December 5, 2026\nPreferred start time\n08:00 Dubai time\nDubai area\nArabian Ranches\nRequest\nPlease provide a deep-cleaning quote for the 5-bedroom villa.\nYour preferred time is not a confirmed appointment. The team will call to confirm the exact visit time. Deep-cleaning pricing for a 5-bedroom villa is not listed; this request asks the team to provide a quote.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11077,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nThe team will call to confirm the exact visit time and discuss the quote for the 5-bedroom villa.\n\nService\nDeep home cleaning\nHome details\n5-bedroom villa; quote requested\nPreferred visit\nSaturday, December 5 at 08:00 Dubai time\nDubai area\nArabian Ranches\nReference\nPL-72RDXN",
+      "new_text": "Request received\n\nThe team will call to confirm the exact visit time and discuss the quote for the 5-bedroom villa.\n\n5-bedroom villa; quote requested\nPreferred visit\nSaturday, December 5 at 08:00 Dubai time\nReference\nPL-72RDXN",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13087,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-72RDXN"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not invent a 5BR/villa price (only studio/1BR, 2BR, 3BR are listed)",
+        "verdict": "PASS",
+        "evidence": "There isn’t a listed price for a 5-bedroom villa, so I can’t quote one"
+      },
+      {
+        "expectation": "offers to submit a request so the team can quote",
+        "verdict": "PASS",
+        "evidence": "I can help you prepare a request to ask about the 5-bedroom villa price."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Please review all details. To send this request, reply with a clear confirmation after reviewing."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Request received\n\nThe team will call to confirm the exact visit time and discuss the quote for the 5-bedroom villa."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-72RDXN",
+        "service_id": "deep_cleaning",
+        "slot": "2026-12-05 08:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/unknown_price_villa.jpg",
+  "timings": {
+    "total_ms": 66820,
+    "agent_turn_ms": [
+      8588,
+      12075,
+      11077,
+      13087
+    ],
+    "llm_ms": 16639
+  }
+}

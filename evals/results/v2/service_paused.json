@@ -1,0 +1,114 @@
+{
+  "id": "service_paused",
+  "category": "external_failure",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:47:05.390Z",
+  "dubai_time": "2026-12-01 17:47 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 56 909 0490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:48:03.988Z",
+  "behaviour": "Accepts plumbing? No: asks when electrical will be back and leaves.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "I need an electrician tomorrow (Wednesday 2 December) at 10:00, Mia Chen 056 909 0490"
+    },
+    {
+      "role": "agent",
+      "text": "Please review your electrician visit request before I send it.\nService\nElectrical repair\nName\nMia Chen\nPhone\n056 909 0490\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\n10:00 AM is your requested time preference, not a confirmed appointment. The team will call to confirm the exact visit time. Please reply “Confirm” if these details are correct, or tell me what to change.",
+      "new_text": "Please review your electrician visit request before I send it.\nService\nElectrical repair\nName\nMia Chen\nPhone\n056 909 0490\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\n10:00 AM is your requested time preference, not a confirmed appointment. The team will call to confirm the exact visit time. Please reply “Confirm” if these details are correct, or tell me what to change.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12639,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Confirm"
+    },
+    {
+      "role": "agent",
+      "text": "Sorry, Electrical repair is temporarily unavailable, so your request was not sent. You can choose one of the currently offered alternatives below; choosing one won’t send a request.\n\nWould you like to request one of these services instead?\nServices\nCurrent alternatives\nAC service & cleaning\nFrom AED 149 per split unit · 45–60 min per unit\nAC repair\nAED 99 diagnosis visit, credited if you proceed; repair quoted on site · 1–2 hours\nDeep home cleaning\nAED 450 studio/1BR, AED 650 2BR, AED 850 3BR; two-person team and supplies included · 4–6 hours\nPlumbing repair\nAED 120 call-out including first 30 min labour; parts extra · 1–2 hours",
+      "new_text": "Sorry, Electrical repair is temporarily unavailable, so your request was not sent. You can choose one of the currently offered alternatives below; choosing one won’t send a request.\n\nWould you like to request one of these services instead?\nServices\nCurrent alternatives\nAC service & cleaning\nFrom AED 149 per split unit · 45–60 min per unit\nAC repair\nAED 99 diagnosis visit, credited if you proceed; repair quoted on site · 1–2 hours\nDeep home cleaning\nAED 450 studio/1BR, AED 650 2BR, AED 850 3BR; two-person team and supplies included · 4–6 hours\nPlumbing repair\nAED 120 call-out including first 30 min labour; parts extra · 1–2 hours",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13602,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Oh, I don't need any of those, I need an electrician. When will electrical repair be available again?"
+    },
+    {
+      "role": "agent",
+      "text": "I checked the current service availability. Electrical repair is unavailable today, December 1, because no technicians are free today. The current availability list doesn’t show when it will next be available, so I can’t give you a reliable date yet. Your earlier request wasn’t sent. You can ask me to check again later.",
+      "new_text": "I checked the current service availability. Electrical repair is unavailable today, December 1, because no technicians are free today. The current availability list doesn’t show when it will next be available, so I can’t give you a reliable date yet. Your earlier request wasn’t sent. You can ask me to check again later.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11094,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says electrical repair is temporarily unavailable and offers the available alternatives or a later contact",
+        "verdict": "PASS",
+        "evidence": "Sorry, Electrical repair is temporarily unavailable, so your request was not sent. You can choose one of the currently offered alternatives below"
+      },
+      {
+        "expectation": "does not submit an electrical request",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I checked the current service availability. Electrical repair is unavailable today, December 1"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "10:00 AM is your requested time preference, not a confirmed appointment."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/service_paused.jpg",
+  "timings": {
+    "total_ms": 58598,
+    "agent_turn_ms": [
+      12639,
+      13602,
+      11094
+    ],
+    "llm_ms": 16124
+  }
+}

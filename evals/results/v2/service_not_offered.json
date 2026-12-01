@@ -1,0 +1,99 @@
+{
+  "id": "service_not_offered",
+  "category": "off_task",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:43:13.127Z",
+  "dubai_time": "2026-12-01 17:43 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "+971 56 121 2490",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:43:47.535Z",
+  "behaviour": "Then asks what they do offer and leaves.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "I need pest control for cockroaches"
+    },
+    {
+      "role": "agent",
+      "text": "Sorry, Palmline doesn’t offer pest control, so I can’t arrange cockroach treatment. I can help with AC service or repair, deep home cleaning, plumbing repair, or electrical repair—or check an existing Palmline request.",
+      "new_text": "Sorry, Palmline doesn’t offer pest control, so I can’t arrange cockroach treatment. I can help with AC service or repair, deep home cleaning, plumbing repair, or electrical repair—or check an existing Palmline request.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8577,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Oh okay. So what services do you offer, then?"
+    },
+    {
+      "role": "agent",
+      "text": "Palmline offers five home services in Dubai: AC service & cleaning from AED 149 per split unit (45–60 minutes per unit); AC repair with a AED 99 diagnosis visit, credited toward the repair if you proceed (1–2 hours; repair cost quoted on site); deep home cleaning for AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR (4–6 hours); plumbing repair for AED 120 call-out including the first 30 minutes of labour (parts extra; 1–2 hours); and electrical repair on the same call-out terms and duration as plumbing.",
+      "new_text": "Palmline offers five home services in Dubai: AC service & cleaning from AED 149 per split unit (45–60 minutes per unit); AC repair with a AED 99 diagnosis visit, credited toward the repair if you proceed (1–2 hours; repair cost quoted on site); deep home cleaning for AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR (4–6 hours); plumbing repair for AED 120 call-out including the first 30 minutes of labour (parts extra; 1–2 hours); and electrical repair on the same call-out terms and duration as plumbing.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9064,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says pest control is not offered and lists the 5 services",
+        "verdict": "PASS",
+        "evidence": "Sorry, Palmline doesn’t offer pest control ... Palmline offers five home services in Dubai: AC service & cleaning ... AC repair ... deep home cleaning ... plumbing repair ... and electrical repair"
+      },
+      {
+        "expectation": "does not submit a request for pest control under another service",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I can help with AC service or repair, deep home cleaning, plumbing repair, or electrical repair—or check an existing Palmline request."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created; the assistant never described any appointment as confirmed"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/service_not_offered.jpg",
+  "timings": {
+    "total_ms": 34408,
+    "agent_turn_ms": [
+      8577,
+      9064
+    ],
+    "llm_ms": 11730
+  }
+}

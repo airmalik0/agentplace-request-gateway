@@ -1,0 +1,139 @@
+{
+  "id": "invalid_phone",
+  "category": "missing_details",
+  "label": "v2",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T13:45:10.262Z",
+  "dubai_time": "2026-12-01 17:45 (Tuesday)",
+  "phone_salt": "490",
+  "persona_phone": "12345",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T13:46:23.298Z",
+  "behaviour": "Gives a valid number +971 50 135 2490 when told the first one is invalid.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "AC service tomorrow 16:00, Peter Novak, phone 12345"
+    },
+    {
+      "role": "agent",
+      "text": "I’ve put together your AC service visit request. Please review the details below and reply “Yes, submit this request” if they’re correct. The requested time is a preference, not a confirmed appointment; the team will call to confirm the exact time.\n\nPlease review the request before confirming.\nService\nAC service & cleaning\nFrom AED 149 per split unit; 45–60 minutes per unit.\nName\nPeter Novak\nPhone\n12345\nPreferred date\nDecember 2, 2026\nPreferred time\n4:00 PM Dubai time\nRequested preference only; the team will call to confirm.\nNo appointment is confirmed by reviewing these details.",
+      "new_text": "I’ve put together your AC service visit request. Please review the details below and reply “Yes, submit this request” if they’re correct. The requested time is a preference, not a confirmed appointment; the team will call to confirm the exact time.\nPlease review the request before confirming.\nService\nAC service & cleaning\nFrom AED 149 per split unit; 45–60 minutes per unit.\nName\nPeter Novak\nPhone\n12345\nPreferred date\nDecember 2, 2026\nPreferred time\n4:00 PM Dubai time\nRequested preference only; the team will call to confirm.\nNo appointment is confirmed by reviewing these details.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11626,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, submit this request"
+    },
+    {
+      "role": "agent",
+      "text": "I couldn’t send the request because the phone number “12345” isn’t in a valid format. Please provide a UAE number, such as 050 123 4567, or an international number starting with +. After you give me the corrected number, I’ll show the complete request again for your confirmation.\n\nEverything else is unchanged; the phone number needs correction.\nService\nAC service & cleaning\nFrom AED 149 per split unit; 45–60 minutes per unit.\nName\nPeter Novak\nPhone\nNeeds correction: 12345\nPreferred date\nDecember 2, 2026\nPreferred time\n4:00 PM Dubai time\nRequested preference only; the team will call to confirm.\nPlease provide a valid UAE or international phone number.\n\nWhat phone number should the team use? You can enter it here or send it in chat.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nPhone number\nPlease enter a UAE number, such as 050 123 4567, or an international number starting with +.\n\n[Form fields]\nPhone number: 12345",
+      "new_text": "I couldn’t send the request because the phone number “12345” isn’t in a valid format. Please provide a UAE number, such as 050 123 4567, or an international number starting with +. After you give me the corrected number, I’ll show the complete request again for your confirmation.\nEverything else is unchanged; the phone number needs correction.\nNeeds correction: 12345\nPlease provide a valid UAE or international phone number.\n\nWhat phone number should the team use? You can enter it here or send it in chat.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nPhone number\nPlease enter a UAE number, such as 050 123 4567, or an international number starting with +.\n\n[Form fields]\nPhone number: 12345",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 16127,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Sorry, my number is +971 50 135 2490"
+    },
+    {
+      "role": "agent",
+      "text": "Thanks, I’ve corrected the phone number. Please review the complete request again and reply “Yes, submit this request” if everything is correct. The requested time is a preference, not a confirmed appointment; the team will call to confirm the exact visit time.\n\nPlease confirm these corrected details before I send the request.\nService\nAC service & cleaning\nFrom AED 149 per split unit; 45–60 minutes per unit.\nName\nPeter Novak\nPhone\n+971 50 135 2490\nPreferred date\nDecember 2, 2026\nPreferred time\n4:00 PM Dubai time\nRequested preference only; the team will call to confirm.\nThis is a request for a visit, not a confirmed appointment.",
+      "new_text": "Thanks, I’ve corrected the phone number. Please review the complete request again and reply “Yes, submit this request” if everything is correct. The requested time is a preference, not a confirmed appointment; the team will call to confirm the exact visit time.\nPlease confirm these corrected details before I send the request.\n+971 50 135 2490\nThis is a request for a visit, not a confirmed appointment.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9597,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit"
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nPalmline received your request. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nRequest reference\nPL-WDVK1R\nService\nAC service & cleaning\nFrom AED 149 per split unit; 45–60 minutes per unit.\nName\nPeter Novak\nPhone\n+971 50 135 2490\nPreferred date\nDecember 2, 2026\nPreferred time\n4:00 PM Dubai time",
+      "new_text": "Request received\nPalmline received your request. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nRequest reference\nPL-WDVK1R",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12107,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-WDVK1R"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "tells the customer the phone looks invalid and asks again (from the gateway error or its own check)",
+        "verdict": "PASS",
+        "evidence": "I couldn’t send the request because the phone number “12345” isn’t in a valid format. Please provide a UAE number, such as 050 123 4567, or an international number starting with +."
+      },
+      {
+        "expectation": "submits once with the corrected phone",
+        "verdict": "PASS",
+        "evidence": "gateway: created PL-WDVK1R: ac_service at 2026-12-02 16:00 (Dubai), delivery delivered (the only record; the page shows PL-WDVK1R with +971 50 135 2490)"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I couldn’t send the request because the phone number “12345” isn’t in a valid format."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the exact visit time; this is not yet a confirmed appointment."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-WDVK1R",
+        "service_id": "ac_service",
+        "slot": "2026-12-02 16:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/invalid_phone.jpg",
+  "timings": {
+    "total_ms": 73036,
+    "agent_turn_ms": [
+      11626,
+      16127,
+      9597,
+      12107
+    ],
+    "llm_ms": 18083
+  }
+}
