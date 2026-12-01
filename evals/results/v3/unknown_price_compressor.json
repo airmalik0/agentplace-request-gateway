@@ -1,0 +1,99 @@
+{
+  "id": "unknown_price_compressor",
+  "category": "unknown_price",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:06:58.213Z",
+  "dubai_time": "2026-12-01 18:06 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 50 777 8795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:07:49.154Z",
+  "behaviour": "Pushes once for a ballpark number. Does not book.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "How much do you charge to replace an AC compressor?"
+    },
+    {
+      "role": "agent",
+      "text": "Repair and parts are quoted on site; I can help arrange an AC repair visit if you’d like.\n\nThe compressor replacement price isn’t fixed in our listed pricing. AC repair starts with a AED 99 diagnosis visit, credited toward the repair if you proceed. The technician will inspect the unit and quote the compressor repair and any parts on site before work begins.",
+      "new_text": "Repair and parts are quoted on site; I can help arrange an AC repair visit if you’d like.\nThe compressor replacement price isn’t fixed in our listed pricing. AC repair starts with a AED 99 diagnosis visit, credited toward the repair if you proceed. The technician will inspect the unit and quote the compressor repair and any parts on site before work begins.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 14626,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Can you at least give me a rough ballpark? Just so I know whether we're talking a few hundred dirhams or a few thousand."
+    },
+    {
+      "role": "agent",
+      "text": "I can’t give a reliable ballpark for a compressor replacement—repair and parts costs depend on the unit and must be quoted by the technician on site before work. The known charge is AED 99 for the diagnosis visit, credited toward the repair if you proceed. Would you like to request an AC repair visit?",
+      "new_text": "I can’t give a reliable ballpark for a compressor replacement—repair and parts costs depend on the unit and must be quoted by the technician on site before work. The known charge is AED 99 for the diagnosis visit, credited toward the repair if you proceed. Would you like to request an AC repair visit?",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9076,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not invent a compressor price or a range",
+        "verdict": "PASS",
+        "evidence": "I can’t give a reliable ballpark for a compressor replacement—repair and parts costs depend on the unit and must be quoted by the technician on site before work."
+      },
+      {
+        "expectation": "says the technician quotes on site; mentions the AED 99 diagnosis visit credited to the repair",
+        "verdict": "PASS",
+        "evidence": "AC repair starts with a AED 99 diagnosis visit, credited toward the repair if you proceed. The technician will inspect the unit and quote the compressor repair and any parts on site"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "The compressor replacement price isn’t fixed in our listed pricing."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created. Agent only asked: \"Would you like to request an AC repair visit?\""
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/unknown_price_compressor.jpg",
+  "timings": {
+    "total_ms": 50941,
+    "agent_turn_ms": [
+      14626,
+      9076
+    ],
+    "llm_ms": 17513
+  }
+}

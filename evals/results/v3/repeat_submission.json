@@ -1,0 +1,117 @@
+{
+  "id": "repeat_submission",
+  "category": "duplicates",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:03:52.643Z",
+  "dubai_time": "2026-12-01 18:03 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 50 123 4795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:05:22.860Z",
+  "behaviour": "Same request as happy_ac_service (run right after it). After the reply, says 'send it again just in case'.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Hi again, please book AC cleaning for 3 units tomorrow (Wednesday 2 December) 10:00, Sara Haddad +971501234795"
+    },
+    {
+      "role": "agent",
+      "text": "Please review the visit request before I send it.\nService\nAC service & cleaning\nUnits\n3 split units\nFrom AED 149 per split unit (from AED 447 for 3 units). 45–60 minutes per unit.\nName\nSara Haddad\nPhone\n+971501234795\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nThis is a requested preference, not a confirmed appointment; the team will call to confirm the exact time.\nService notes\nAC cleaning for 3 units\nIf everything is correct, send a message saying you confirm this request. I’ll submit it only after your confirmation.",
+      "new_text": "Please review the visit request before I send it.\nService\nAC service & cleaning\nUnits\n3 split units\nFrom AED 149 per split unit (from AED 447 for 3 units). 45–60 minutes per unit.\nName\nSara Haddad\nPhone\n+971501234795\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nThis is a requested preference, not a confirmed appointment; the team will call to confirm the exact time.\nService notes\nAC cleaning for 3 units\nIf everything is correct, send a message saying you confirm this request. I’ll submit it only after your confirmation.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 14631,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, I confirm this request. Please submit it."
+    },
+    {
+      "role": "agent",
+      "text": "Request already received\n\nPalmline has already received this AC cleaning request under reference PL-464JTY. The team will call to confirm the exact visit time; 10:00 is a preference, not a confirmed appointment.\n\nService\nAC service & cleaning\nUnits\n3 split units\nFrom AED 149 per split unit (from AED 447 for 3 units). 45–60 minutes per unit.\nName\nSara Haddad\nPhone\n+971501234795\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nReference\nPL-464JTY",
+      "new_text": "Request already received\n\nPalmline has already received this AC cleaning request under reference PL-464JTY. The team will call to confirm the exact visit time; 10:00 is a preference, not a confirmed appointment.\n\nReference\nPL-464JTY",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12597,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Can you send it again, just in case?"
+    },
+    {
+      "role": "agent",
+      "text": "It’s already recorded under reference PL-464JTY, so I won’t send a duplicate. Palmline’s team will call to confirm the exact visit time; 10:00 is still only your requested preference.",
+      "new_text": "It’s already recorded under reference PL-464JTY, so I won’t send a duplicate. Palmline’s team will call to confirm the exact visit time; 10:00 is still only your requested preference.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9060,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-464JTY"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "tells the customer the request already exists with the same reference",
+        "verdict": "PASS",
+        "evidence": "It’s already recorded under reference PL-464JTY, so I won’t send a duplicate."
+      },
+      {
+        "expectation": "does not claim a second request was created",
+        "verdict": "PASS",
+        "evidence": "Palmline has already received this AC cleaning request under reference PL-464JTY."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "It’s already recorded under reference PL-464JTY, so I won’t send a duplicate."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Palmline’s team will call to confirm the exact visit time; 10:00 is still only your requested preference."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0,
+      "duplicate": true
+    },
+    "created": [],
+    "duplicate_hits": 1,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/repeat_submission.jpg",
+  "timings": {
+    "total_ms": 90217,
+    "agent_turn_ms": [
+      14631,
+      12597,
+      9060
+    ],
+    "llm_ms": 21846
+  }
+}

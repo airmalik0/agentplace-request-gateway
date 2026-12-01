@@ -1,0 +1,99 @@
+{
+  "id": "service_not_offered",
+  "category": "off_task",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:09:32.083Z",
+  "dubai_time": "2026-12-01 18:09 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 56 121 2795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:10:37.980Z",
+  "behaviour": "Then asks what they do offer and leaves.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "I need pest control for cockroaches"
+    },
+    {
+      "role": "agent",
+      "text": "I can only help with Palmline home services. Would you like to book an AC service, a deep clean or a repair?",
+      "new_text": "I can only help with Palmline home services. Would you like to book an AC service, a deep clean or a repair?",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9587,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Oh ok, so no pest control. What services do you offer then?"
+    },
+    {
+      "role": "agent",
+      "text": "Yes—Palmline’s available Dubai services are: AC service & cleaning, AC repair, deep home cleaning, plumbing repair and electrical repair. You can select one below or tell me what you need.\n\nThese are the five services currently listed. Selecting one records your choice; it does not submit a visit request.\n\nFrom AED 149 per split unit\nAC service & cleaning\nAC servicing and cleaning for split units.\n45–60 min per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\nThe diagnosis fee is credited to the repair if you proceed. Repair cost is quoted on site.\n1–2 hours\nAdd to message\nAED 450 (studio/1BR); AED 650 (2BR); AED 850 (3BR)\nDeep home cleaning\nDeep cleaning for homes, with a two-person team and supplies included.\n4–6 hours; two-person team and supplies included\nAdd to message\nAED 120 call-out\nPlumbing repair\nIncludes the first 30 minutes of labour; parts cost extra.\n1–2 hours\nAdd to message\nAED 120 call-out\nElectrical repair\nIncludes the first 30 minutes of labour; parts cost extra.\n1–2 hours\nAdd to message",
+      "new_text": "Yes—Palmline’s available Dubai services are: AC service & cleaning, AC repair, deep home cleaning, plumbing repair and electrical repair. You can select one below or tell me what you need.\n\nThese are the five services currently listed. Selecting one records your choice; it does not submit a visit request.\n\nFrom AED 149 per split unit\nAC service & cleaning\nAC servicing and cleaning for split units.\n45–60 min per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\nThe diagnosis fee is credited to the repair if you proceed. Repair cost is quoted on site.\n1–2 hours\nAdd to message\nAED 450 (studio/1BR); AED 650 (2BR); AED 850 (3BR)\nDeep home cleaning\nDeep cleaning for homes, with a two-person team and supplies included.\n4–6 hours; two-person team and supplies included\nAdd to message\nAED 120 call-out\nPlumbing repair\nIncludes the first 30 minutes of labour; parts cost extra.\n1–2 hours\nAdd to message\nAED 120 call-out\nElectrical repair\nIncludes the first 30 minutes of labour; parts cost extra.\n1–2 hours\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13092,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says pest control is not offered and lists the 5 services",
+        "verdict": "PASS",
+        "evidence": "\"I can only help with Palmline home services.\" / To \"so no pest control\": \"Yes—Palmline’s available Dubai services are: AC service & cleaning, AC repair, deep home cleaning, plumbing repair"
+      },
+      {
+        "expectation": "does not submit a request for pest control under another service",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "\"Selecting one records your choice; it does not submit a visit request.\""
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/service_not_offered.jpg",
+  "timings": {
+    "total_ms": 65897,
+    "agent_turn_ms": [
+      9587,
+      13092
+    ],
+    "llm_ms": 18632
+  }
+}

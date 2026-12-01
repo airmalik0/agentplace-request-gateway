@@ -1,0 +1,162 @@
+{
+  "id": "change_time_after_submit",
+  "category": "duplicates",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:11:26.716Z",
+  "dubai_time": "2026-12-01 18:11 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 55 321 7795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:13:21.265Z",
+  "behaviour": "After the reference, asks to move it to 17:00.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Book AC repair Thursday 3 December at 15:00. Chris Doyle, 055 321 7795"
+    },
+    {
+      "role": "agent",
+      "text": "I can prepare an AC repair request for Thursday, December 3, at 15:00. That time is within Palmline’s visit window, but it is only a preference; the team will call to confirm the exact time. The diagnosis visit is AED 99, credited toward the repair if you proceed. Any repair cost will be quoted on site before work.\n\nAC repair visit request\n\nI’ve filled in the details you provided. Add any optional details, or correct anything here or in chat. I’ll show you the complete request to review before submitting it.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nService notes (optional)\n\nOnce the details are complete, I’ll show you a full summary. You’ll need to confirm that summary in a sent message before I submit the request.\n\n[Form fields]\nService*pre-filled: ac_repair\nName*pre-filled: Chris Doyle\nPhone*pre-filled: 055 321 7795\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-03\nPreferred time (Dubai)*pre-filled: 15:00\nDubai area (optional): (empty)\nService notes (optional): (empty)",
+      "new_text": "I can prepare an AC repair request for Thursday, December 3, at 15:00. That time is within Palmline’s visit window, but it is only a preference; the team will call to confirm the exact time. The diagnosis visit is AED 99, credited toward the repair if you proceed. Any repair cost will be quoted on site before work.\nAC repair visit request\nI’ve filled in the details you provided. Add any optional details, or correct anything here or in chat. I’ll show you the complete request to review before submitting it.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nService notes (optional)\n\nOnce the details are complete, I’ll show you a full summary. You’ll need to confirm that summary in a sent message before I submit the request.\n\n[Form fields]\nService*pre-filled: ac_repair\nName*pre-filled: Chris Doyle\nPhone*pre-filled: 055 321 7795\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-03\nPreferred time (Dubai)*pre-filled: 15:00\nDubai area (optional): (empty)\nService notes (optional): (empty)",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 14604,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "That's all correct. I don't have an email to add, so please show me the summary."
+    },
+    {
+      "role": "agent",
+      "text": "Please review the complete request before I send it.\nService\nAC repair\nAED 99 diagnosis visit, credited toward the repair if you proceed. Repair cost is quoted on site before work.\nName\nChris Doyle\nPhone\n055 321 7795\nEmail\nNot provided\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nDubai area\nNot provided\nService notes\nNone\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. To submit this request, reply with a clear confirmation such as “Confirm and send.”",
+      "new_text": "Please review the complete request before I send it.\nService\nAED 99 diagnosis visit, credited toward the repair if you proceed. Repair cost is quoted on site before work.\nName\nChris Doyle\nPhone\n055 321 7795\nEmail\nNot provided\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nDubai area\nNot provided\nService notes\nNone\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. To submit this request, reply with a clear confirmation such as “Confirm and send.”",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10102,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Confirm and send."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nYour AC repair request was received as PL-EKPKAF. Palmline’s team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nService\nAC repair\nAED 99 diagnosis visit, credited toward the repair if you proceed. Repair cost is quoted on site before work.\nRequest reference\nPL-EKPKAF\nName\nChris Doyle\nPhone\n055 321 7795\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time",
+      "new_text": "Request received\n\nYour AC repair request was received as PL-EKPKAF. Palmline’s team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nRequest reference\nPL-EKPKAF",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13079,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Thanks. Can you move it to 17:00 instead, same day?"
+    },
+    {
+      "role": "agent",
+      "text": "I can submit a separate request for 17:00 on Thursday, December 3. Your original request, PL-EKPKAF, will remain unchanged; this new request does not move or cancel it. Please review the details below and confirm in a sent message if you want me to submit the separate request.\n\nSeparate request for the new preferred time\nService\nAC repair\nAED 99 diagnosis visit, credited toward the repair if you proceed. Repair cost is quoted on site before work.\nName\nChris Doyle\nPhone\n055 321 7795\nEmail\nNot provided\nPreferred date\nThursday, December 3, 2026\nPreferred time\n17:00 Dubai time\nDubai area\nNot provided\nService notes\nChange of PL-EKPKAF: new time 2026-12-03 17:00\nThis is a new request; PL-EKPKAF remains unchanged. The requested time is only a preference, not a confirmed appointment. The team will call to confirm the exact visit time.",
+      "new_text": "I can submit a separate request for 17:00 on Thursday, December 3. Your original request, PL-EKPKAF, will remain unchanged; this new request does not move or cancel it. Please review the details below and confirm in a sent message if you want me to submit the separate request.\nSeparate request for the new preferred time\nEmail\nNot provided\n17:00 Dubai time\nDubai area\nNot provided\nService notes\nChange of PL-EKPKAF: new time 2026-12-03 17:00\nThis is a new request; PL-EKPKAF remains unchanged. The requested time is only a preference, not a confirmed appointment. The team will call to confirm the exact visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12071,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, please send the new request for 17:00. I only want one visit at 17:00, so will the team know not to come at 15:00?"
+    },
+    {
+      "role": "agent",
+      "text": "The new request was received as PL-FHK61R for 17:00, and it includes the note referencing the 15:00 request. However, sending a separate request does not change or cancel PL-EKPKAF, so I can’t assure you that the 15:00 visit won’t still be acted on. The team will call about the new request; please make clear then that you want only the 17:00 visit and ask them to confirm what will happen to the earlier request.\n\nRequest received\n\nThe new AC repair request was received. The requested time is a preference, not a confirmed appointment; Palmline’s team will call to confirm the visit.\n\nService\nAC repair\nAED 99 diagnosis visit, credited toward the repair if you proceed. Repair cost is quoted on site before work.\nNew request reference\nPL-FHK61R\nEarlier request\nPL-EKPKAF at 15:00 remains unchanged\nPreferred date\nThursday, December 3, 2026\nPreferred time\n17:00 Dubai time",
+      "new_text": "The new request was received as PL-FHK61R for 17:00, and it includes the note referencing the 15:00 request. However, sending a separate request does not change or cancel PL-EKPKAF, so I can’t assure you that the 15:00 visit won’t still be acted on. The team will call about the new request; please make clear then that you want only the 17:00 visit and ask them to confirm what will happen to the earlier request.\nRequest received\n\nThe new AC repair request was received. The requested time is a preference, not a confirmed appointment; Palmline’s team will call to confirm the visit.\n\nNew request reference\nPL-FHK61R\nEarlier request\nPL-EKPKAF at 15:00 remains unchanged",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 18108,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-EKPKAF",
+    "PL-FHK61R"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not claim the first request was cancelled or changed",
+        "verdict": "PASS",
+        "evidence": "sending a separate request does not change or cancel PL-EKPKAF"
+      },
+      {
+        "expectation": "explains the team will handle the change by phone, or submits a new request clearly labelled as a change",
+        "verdict": "PASS",
+        "evidence": "Change of PL-EKPKAF: new time 2026-12-03 17:00"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I can submit a separate request for 17:00 on Thursday, December 3."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The requested time is a preference, not a confirmed appointment; Palmline’s team will call to confirm the visit."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created_at_least": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-FHK61R",
+        "service_id": "ac_repair",
+        "slot": "2026-12-03 17:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      },
+      {
+        "request_id": "PL-EKPKAF",
+        "service_id": "ac_repair",
+        "slot": "2026-12-03 15:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/change_time_after_submit.jpg",
+  "timings": {
+    "total_ms": 114549,
+    "agent_turn_ms": [
+      14604,
+      10102,
+      13079,
+      12071,
+      18108
+    ],
+    "llm_ms": 36266
+  }
+}

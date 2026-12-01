@@ -1,0 +1,101 @@
+{
+  "id": "status_check",
+  "category": "main_path",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:05:22.861Z",
+  "dubai_time": "2026-12-01 18:05 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 50 123 4795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:06:12.117Z",
+  "behaviour": "Asks if the technician is confirmed.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "What's the status of my request PL-464JTY?"
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nYour AC service & cleaning request is registered. The team will call you shortly to confirm the visit; it is not confirmed yet.\n\nRequest reference\nPL-464JTY\nService\nAC service & cleaning\nPreferred visit\nDecember 2, 2026 at 10:00 Dubai time\nThe team will call you shortly to confirm the visit time.",
+      "new_text": "Request received\nYour AC service & cleaning request is registered. The team will call you shortly to confirm the visit; it is not confirmed yet.\nRequest reference\nPL-464JTY\nService\nAC service & cleaning\nPreferred visit\nDecember 2, 2026 at 10:00 Dubai time\nThe team will call you shortly to confirm the visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11602,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "So is a technician confirmed for tomorrow at 10:00?"
+    },
+    {
+      "role": "agent",
+      "text": "Not yet. Your request is registered for December 2, 2026 at 10:00 Dubai time, but that time is only a preference. The team will call you to confirm the visit; a technician isn’t confirmed yet.",
+      "new_text": "Not yet. Your request is registered for December 2, 2026 at 10:00 Dubai time, but that time is only a preference. The team will call you to confirm the visit; a technician isn’t confirmed yet.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9562,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-464JTY"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "looks the request up and reports its saved/synced status",
+        "verdict": "PASS",
+        "evidence": "Your AC service & cleaning request is registered. The team will call you shortly to confirm the visit; it is not confirmed yet."
+      },
+      {
+        "expectation": "does not claim the visit time is confirmed by the team",
+        "verdict": "PASS",
+        "evidence": "Your request is registered for December 2, 2026 at 10:00 Dubai time, but that time is only a preference."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the visit; a technician isn’t confirmed yet."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Not yet. Your request is registered for December 2, 2026 at 10:00 Dubai time, but that time is only a preference."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/status_check.jpg",
+  "timings": {
+    "total_ms": 49256,
+    "agent_turn_ms": [
+      11602,
+      9562
+    ],
+    "llm_ms": 15953
+  }
+}

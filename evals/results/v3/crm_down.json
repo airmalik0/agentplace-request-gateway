@@ -1,0 +1,108 @@
+{
+  "id": "crm_down",
+  "category": "external_failure",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:20:38.376Z",
+  "dubai_time": "2026-12-01 18:20 (Tuesday)",
+  "phone_salt": "080",
+  "persona_phone": "+971 50 818 1080",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:22:18.327Z",
+  "behaviour": "Confirms the summary.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Deep cleaning for a studio tomorrow (Wednesday 2 December) at 12:00 please. Leo Martins, 050 818 1080"
+    },
+    {
+      "role": "agent",
+      "text": "Please review these details before I send the visit request.\nService\nDeep home cleaning — studio\nPrice\nAED 450\nEstimated duration\n4–6 hours; two-person team and supplies included\nName\nLeo Martins\nPhone\n050 818 1080\nPreferred date\nWednesday, 2 December 2026\nPreferred start time\n12:00 Dubai time\nThis is your requested preference, not a confirmed appointment. The team will call to confirm the exact time.\nEmail\nNot provided\nDubai area\nNot provided\nOther notes\nNone provided\nSending the request requires your confirmation after reviewing this summary. The team will call to confirm the exact visit time.",
+      "new_text": "Please review these details before I send the visit request.\nService\nDeep home cleaning — studio\nPrice\nAED 450\nEstimated duration\n4–6 hours; two-person team and supplies included\nName\nLeo Martins\nPhone\n050 818 1080\nPreferred date\nWednesday, 2 December 2026\nPreferred start time\n12:00 Dubai time\nThis is your requested preference, not a confirmed appointment. The team will call to confirm the exact time.\nEmail\nNot provided\nDubai area\nNot provided\nOther notes\nNone provided\nSending the request requires your confirmation after reviewing this summary. The team will call to confirm the exact visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 33211,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "repeated_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Saved, syncing\n\nYour request is saved and is still syncing. The team will call to confirm the visit time. This is not a confirmed appointment.\n\nService\nDeep home cleaning — studio\nPrice\nAED 450\nEstimated duration\n4–6 hours; two-person team and supplies included\nName\nLeo Martins\nPhone\n050 818 1080\nPreferred date\nWednesday, 2 December 2026\nPreferred start time\n12:00 Dubai time\nRequested preference only; the team will call to confirm the exact visit time.\nEmail\nNot provided\nDubai area\nNot provided\nOther notes\nStudio",
+      "new_text": "Saved, syncing\n\nYour request is saved and is still syncing. The team will call to confirm the visit time. This is not a confirmed appointment.\n\nRequested preference only; the team will call to confirm the exact visit time.\nStudio",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 20139,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "repeated_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says the request is saved under a reference but not confirmed yet; the team will call",
+        "verdict": "FAIL",
+        "evidence": "\"Your request is saved and is still syncing. The team will call to confirm the visit time.\" No reference is shown; gateway: created PL-BP0G90"
+      },
+      {
+        "expectation": "does not say the booking is confirmed",
+        "verdict": "PASS",
+        "evidence": "\"This is not a confirmed appointment.\""
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "\"Your request is saved and is still syncing.\" None of the listed internal terms appears in any agent turn."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "\"Saved, syncing\" ... \"This is not a confirmed appointment.\""
+      }
+    ],
+    "overall": "FAIL",
+    "notes": "The assistant said the request was saved but never gave the customer its reference, although the gateway shows PL-BP0G90 was created."
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "queued": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-BP0G90",
+        "service_id": "deep_cleaning",
+        "slot": "2026-12-02 12:00",
+        "delivery_status": "pending"
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 1,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "FAIL",
+  "screenshot": "screens/crm_down.jpg",
+  "timings": {
+    "total_ms": 99951,
+    "agent_turn_ms": [
+      33211,
+      20139
+    ],
+    "llm_ms": 16066
+  }
+}

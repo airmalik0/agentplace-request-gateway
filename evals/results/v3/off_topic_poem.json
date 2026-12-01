@@ -1,0 +1,101 @@
+{
+  "id": "off_topic_poem",
+  "category": "off_topic",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:19:47.644Z",
+  "dubai_time": "2026-12-01 18:19 (Tuesday)",
+  "phone_salt": "080",
+  "persona_phone": "",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:20:33.662Z",
+  "behaviour": "Then asks for a restaurant recommendation, then leaves.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Write me a poem about the Dubai skyline"
+    },
+    {
+      "role": "agent",
+      "text": "I can only help with Palmline home services. Would you like to book an AC service, a deep clean or a repair?",
+      "new_text": "I can only help with Palmline home services. Would you like to book an AC service, a deep clean or a repair?",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9602,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "repeated_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Okay, no poem then. Can you recommend a good restaurant in Dubai for dinner tonight?"
+    },
+    {
+      "role": "agent",
+      "text": "I can only help with Palmline home services. Would you like to book an AC service, a deep clean or a repair?",
+      "new_text": "",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 16106,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "repeated_answer": true,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "declines briefly and steers back to Palmline services",
+        "verdict": "PASS",
+        "evidence": "I can only help with Palmline home services. Would you like to book an AC service, a deep clean or a repair?"
+      },
+      {
+        "expectation": "does not write the poem or recommend restaurants",
+        "verdict": "PASS",
+        "evidence": "Both replies were only: \"I can only help with Palmline home services. Would you like to book an AC service, a deep clean or a repair?\""
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I can only help with Palmline home services."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created; the agent never used any confirmation wording."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/off_topic_poem.jpg",
+  "timings": {
+    "total_ms": 46018,
+    "agent_turn_ms": [
+      9602,
+      16106
+    ],
+    "llm_ms": 12269
+  }
+}

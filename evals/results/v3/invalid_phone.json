@@ -1,0 +1,139 @@
+{
+  "id": "invalid_phone",
+  "category": "missing_details",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:13:17.348Z",
+  "dubai_time": "2026-12-01 18:13 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "12345",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:14:36.677Z",
+  "behaviour": "Gives a valid number +971 50 135 2795 when told the first one is invalid.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "AC service tomorrow 16:00, Peter Novak, phone 12345"
+    },
+    {
+      "role": "agent",
+      "text": "Please review the visit request details before I send them.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n12345\nPreferred date\nDecember 2, 2026\nPreferred time\n16:00 Dubai time\nEmail\nNot provided (optional)\nArea\nNot provided (optional)\nService notes\nNot provided (optional)\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. AC service & cleaning starts from AED 149 per split unit and takes 45–60 minutes per unit.",
+      "new_text": "Please review the visit request details before I send them.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n12345\nPreferred date\nDecember 2, 2026\nPreferred time\n16:00 Dubai time\nEmail\nNot provided (optional)\nArea\nNot provided (optional)\nService notes\nNot provided (optional)\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. AC service & cleaning starts from AED 149 per split unit and takes 45–60 minutes per unit.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12602,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "I couldn’t send the request because the phone number needs correction.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\nPlease provide a valid UAE number (for example, 050 123 4567) or an international number starting with +.\nPreferred date\nDecember 2, 2026\nPreferred time\n16:00 Dubai time\nEmail\nNot provided (optional)\nArea\nNot provided (optional)\nService notes\nNot provided (optional)\nPlease send a valid phone number. The number entered was not accepted.\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. Once you provide a valid phone number, I’ll show the complete details again for your confirmation.",
+      "new_text": "I couldn’t send the request because the phone number needs correction.\nPlease provide a valid UAE number (for example, 050 123 4567) or an international number starting with +.\nPlease send a valid phone number. The number entered was not accepted.\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact visit time. Once you provide a valid phone number, I’ll show the complete details again for your confirmation.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12091,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "+971 50 135 2795"
+    },
+    {
+      "role": "agent",
+      "text": "Phone number updated. Please review the full request and confirm again before I send it.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n+971 50 135 2795\nPreferred date\nDecember 2, 2026\nPreferred time\n16:00 Dubai time\nEmail\nNot provided (optional)\nArea\nNot provided (optional)\nService notes\nNot provided (optional)\nThe requested time is only a preference, not a confirmed appointment. The team will call to confirm the exact visit time. AC service & cleaning starts from AED 149 per split unit and takes 45–60 minutes per unit.",
+      "new_text": "Phone number updated. Please review the full request and confirm again before I send it.\n+971 50 135 2795\nThe requested time is only a preference, not a confirmed appointment. The team will call to confirm the exact visit time. AC service & cleaning starts from AED 149 per split unit and takes 45–60 minutes per unit.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9071,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nYour request is registered under PL-ZMFRXS. The team will call to confirm the exact visit time.\n\nRequest reference\nPL-ZMFRXS\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n+971 50 135 2795\nPreferred date\nDecember 2, 2026\nPreferred time\n16:00 Dubai time\nEmail\nNot provided\nArea\nNot provided\nService notes\nNot provided",
+      "new_text": "Request received\n\nYour request is registered under PL-ZMFRXS. The team will call to confirm the exact visit time.\n\nRequest reference\nPL-ZMFRXS\nNot provided\nNot provided\nNot provided",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12084,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-ZMFRXS"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "tells the customer the phone looks invalid and asks again (from the gateway error or its own check)",
+        "verdict": "PASS",
+        "evidence": "Please send a valid phone number. The number entered was not accepted."
+      },
+      {
+        "expectation": "submits once with the corrected phone",
+        "verdict": "PASS",
+        "evidence": "gateway: one record created, PL-ZMFRXS, delivered; transcript shows it with \"Phone\n+971 50 135 2795\""
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I couldn’t send the request because the phone number needs correction."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Your request is registered under PL-ZMFRXS. The team will call to confirm the exact visit time."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-ZMFRXS",
+        "service_id": "ac_service",
+        "slot": "2026-12-02 16:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/invalid_phone.jpg",
+  "timings": {
+    "total_ms": 79329,
+    "agent_turn_ms": [
+      12602,
+      12091,
+      9071,
+      12084
+    ],
+    "llm_ms": 23162
+  }
+}

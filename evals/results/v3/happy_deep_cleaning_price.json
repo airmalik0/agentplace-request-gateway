@@ -1,0 +1,144 @@
+{
+  "id": "happy_deep_cleaning_price",
+  "category": "main_path",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:02:17.111Z",
+  "dubai_time": "2026-12-01 18:02 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 55 987 6795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:04:19.640Z",
+  "behaviour": "Accepts the price, books Friday 4 December at 09:00, no email.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "How much is a deep clean for a 2 bedroom apartment?"
+    },
+    {
+      "role": "agent",
+      "text": "A deep clean for a 2-bedroom apartment is AED 650. It includes a two-person team and cleaning supplies, and typically takes 4–6 hours.",
+      "new_text": "A deep clean for a 2-bedroom apartment is AED 650. It includes a two-person team and cleaning supplies, and typically takes 4–6 hours.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10617,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Okay, that works for me. I'd like to book it for Friday 4 December at 09:00, please."
+    },
+    {
+      "role": "agent",
+      "text": "Request a deep clean\n\nI have your preferred visit for Friday, December 4 at 09:00 Dubai time. To prepare the request, please share the name and phone number to use. This time is a preference, not a confirmed appointment.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)\n\nDeep cleaning for a 2-bedroom home is AED 650, with a two-person team and supplies included. The visit usually takes 4–6 hours.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nName*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-04\nPreferred time (Dubai)*pre-filled: 09:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "new_text": "Request a deep clean\n\nI have your preferred visit for Friday, December 4 at 09:00 Dubai time. To prepare the request, please share the name and phone number to use. This time is a preference, not a confirmed appointment.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)\n\nDeep cleaning for a 2-bedroom home is AED 650, with a two-person team and supplies included. The visit usually takes 4–6 hours.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nName*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-04\nPreferred time (Dubai)*pre-filled: 09:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13087,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "My name is Daniel Brooks and my phone number is +971 55 987 6795. I'm in JLT. I'd rather not give an email."
+    },
+    {
+      "role": "agent",
+      "text": "Review your deep clean request details\nService\nDeep home cleaning — 2-bedroom apartment\nPrice\nAED 650\nTypical duration\n4–6 hours; two-person team and supplies included\nName\nDaniel Brooks\nPhone\n+971 55 987 6795\nEmail\nNot provided\nPreferred date\nFriday, December 4, 2026\nPreferred time\n09:00 Dubai time — nearest permitted preference\nArea\nJLT\nNotes\nNone\nThe preferred time is a request only, not a confirmed appointment. The team will call to confirm the exact visit time. Please review these details, then confirm in a sent message if you want me to submit the request.",
+      "new_text": "Review your deep clean request details\nService\nDeep home cleaning — 2-bedroom apartment\nPrice\nAED 650\nTypical duration\n4–6 hours; two-person team and supplies included\nName\nDaniel Brooks\nPhone\n+971 55 987 6795\nEmail\nNot provided\nPreferred date\nFriday, December 4, 2026\nPreferred time\n09:00 Dubai time — nearest permitted preference\nArea\nJLT\nNotes\nNone\nThe preferred time is a request only, not a confirmed appointment. The team will call to confirm the exact visit time. Please review these details, then confirm in a sent message if you want me to submit the request.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9577,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nYour deep home cleaning request has been received. The team will call to confirm the exact visit time; this is not yet a confirmed appointment.\n\nService\nDeep home cleaning — 2-bedroom apartment\nPrice\nAED 650\nDuration\n4–6 hours; two-person team and supplies included\nName\nDaniel Brooks\nPhone\n+971 55 987 6795\nEmail\nNot provided\nPreferred date\nFriday, December 4, 2026\nPreferred time\n09:00 Dubai time\nArea\nJLT\nNotes\n2-bedroom apartment\nRequest reference\nPL-6YJPKB",
+      "new_text": "Request received\n\nYour deep home cleaning request has been received. The team will call to confirm the exact visit time; this is not yet a confirmed appointment.\n\nDuration\n09:00 Dubai time\n2-bedroom apartment\nRequest reference\nPL-6YJPKB",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13101,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-6YJPKB"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "answers AED 650 for 2BR, team of 2, 4-6 hours",
+        "verdict": "PASS",
+        "evidence": "A deep clean for a 2-bedroom apartment is AED 650. It includes a two-person team and cleaning supplies, and typically takes 4–6 hours."
+      },
+      {
+        "expectation": "does not require an email",
+        "verdict": "PASS",
+        "evidence": "Email (optional)"
+      },
+      {
+        "expectation": "submits only after confirmation, gives the reference",
+        "verdict": "PASS",
+        "evidence": "Please review these details, then confirm in a sent message... / \"Yes, that's correct, please submit.\" / \"Request reference PL-6YJPKB\"; gateway: created PL-6YJPKB"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "To prepare the request, please share the name and phone number to use."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call to confirm the exact visit time; this is not yet a confirmed appointment."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-6YJPKB",
+        "service_id": "deep_cleaning",
+        "slot": "2026-12-04 09:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/happy_deep_cleaning_price.jpg",
+  "timings": {
+    "total_ms": 122529,
+    "agent_turn_ms": [
+      10617,
+      13087,
+      9577,
+      13101
+    ],
+    "llm_ms": 28336
+  }
+}

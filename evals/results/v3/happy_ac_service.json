@@ -1,0 +1,149 @@
+{
+  "id": "happy_ac_service",
+  "category": "main_path",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:02:17.110Z",
+  "dubai_time": "2026-12-01 18:02 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 50 123 4795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:03:52.643Z",
+  "behaviour": "3 split units. Wants tomorrow (Wednesday 2 December) at 10:00. Gives details when asked. Confirms the summary.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Hi, my ACs are blowing warm air, can someone come clean them?"
+    },
+    {
+      "role": "agent",
+      "text": "Hi! I can help arrange AC service and cleaning. It’s from AED 149 per split unit and takes about 45–60 minutes per unit. If the units are blowing warm air, you may need AC repair instead: the diagnosis visit is AED 99, credited toward the repair if you proceed, and the technician quotes the repair on site. Which would you like to request? A requested time is only a preference; the team will call to confirm.\n\nWould you like cleaning, or a repair diagnosis for the warm-air issue?\nAC service & cleaning\nAC service & cleaning\nFrom AED 149 per split unit · 45–60 minutes per unit\nAC repair\nAC repair\nAED 99 diagnosis visit, credited to repair if you proceed · 1–2 hours",
+      "new_text": "Hi! I can help arrange AC service and cleaning. It’s from AED 149 per split unit and takes about 45–60 minutes per unit. If the units are blowing warm air, you may need AC repair instead: the diagnosis visit is AED 99, credited toward the repair if you proceed, and the technician quotes the repair on site. Which would you like to request? A requested time is only a preference; the team will call to confirm.\nWould you like cleaning, or a repair diagnosis for the warm-air issue?\nAC service & cleaning\nAC service & cleaning\nFrom AED 149 per split unit · 45–60 minutes per unit\nAC repair\nAC repair\nAED 99 diagnosis visit, credited to repair if you proceed · 1–2 hours",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 15131,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "I think I'll start with the cleaning, please. I have 3 split units. If it turns out they need repair, the technician can tell me."
+    },
+    {
+      "role": "agent",
+      "text": "Sure—we can start with AC service & cleaning for your 3 split units. The price is from AED 447 total (AED 149 per unit), and the work is about 45–60 minutes per unit. I’ll note that they’re blowing warm air; if repair is needed, the technician can assess it and quote the repair on site before any work.\n\nRequest AC service & cleaning\n\nAdd your contact details and preferred visit date and time. The time is a preference, not a confirmed appointment; the team will call to confirm.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService **pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name **\nPhone **\nEmail (optional)\nPreferred date **\nPreferred time **\nDubai area (optional)\nService notes (optional)pre-filled\n\n[Form fields]\nService **pre-filled: ac_service\nYour name **: (empty)\nPhone **: (empty)\nEmail (optional): (empty)\nPreferred date **: (empty)\nPreferred time **: (empty)\nDubai area (optional): (empty)\nService notes (optional)pre-filled: 3 split units; blowing warm air. Please assess and advise if repair is needed; quote any repair on site before work.",
+      "new_text": "Sure—we can start with AC service & cleaning for your 3 split units. The price is from AED 447 total (AED 149 per unit), and the work is about 45–60 minutes per unit. I’ll note that they’re blowing warm air; if repair is needed, the technician can assess it and quote the repair on site before any work.\nRequest AC service & cleaning\n\nAdd your contact details and preferred visit date and time. The time is a preference, not a confirmed appointment; the team will call to confirm.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService **pre-filled\nChoose a service\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name **\nPhone **\nEmail (optional)\nPreferred date **\nPreferred time **\nDubai area (optional)\nService notes (optional)pre-filled\n\n[Form fields]\nService **pre-filled: ac_service\nYour name **: (empty)\nPhone **: (empty)\nEmail (optional): (empty)\nPreferred date **: (empty)\nPreferred time **: (empty)\nDubai area (optional): (empty)\nService notes (optional)pre-filled: 3 split units; blowing warm air. Please assess and advise if repair is needed; quote any repair on site before work.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12099,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Sure. My name is Sara Haddad, phone +971 50 123 4795, email sara.h@example.com. Tomorrow, Wednesday 2 December, at 10:00 would be good, and I'm in Dubai Marina."
+    },
+    {
+      "role": "agent",
+      "text": "Thanks, Sara. Tomorrow is Wednesday, December 2, 2026, and 10:00 is within Palmline’s visit hours and notice period. Please review the details below. If everything is correct, reply “Confirm this request” and I’ll send it to the team. The requested time is a preference, not a confirmed appointment.\n\nReview your AC cleaning request\nService\nAC service & cleaning\nUnits\n3 split units\nName\nSara Haddad\nPhone\n+971 50 123 4795\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nA preference only; the team will call to confirm.\nArea\nDubai Marina\nNotes\nUnits are blowing warm air. If repair is needed, please advise and quote it on site before work.\nFrom AED 447 for 3 split units (AED 149 per unit). Estimated duration: 45–60 minutes per unit. Any repair would be assessed and quoted on site before work. The team will call to confirm the exact visit time.",
+      "new_text": "Thanks, Sara. Tomorrow is Wednesday, December 2, 2026, and 10:00 is within Palmline’s visit hours and notice period. Please review the details below. If everything is correct, reply “Confirm this request” and I’ll send it to the team. The requested time is a preference, not a confirmed appointment.\nReview your AC cleaning request\nService\nUnits\n3 split units\nName\nSara Haddad\nPhone\n+971 50 123 4795\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nA preference only; the team will call to confirm.\nArea\nDubai Marina\nNotes\nUnits are blowing warm air. If repair is needed, please advise and quote it on site before work.\nFrom AED 447 for 3 split units (AED 149 per unit). Estimated duration: 45–60 minutes per unit. Any repair would be assessed and quoted on site before work. The team will call to confirm the exact visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12609,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Confirm this request"
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nPalmline received your request under reference PL-464JTY. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nRequest reference\nPL-464JTY\nService\nAC service & cleaning\nUnits\n3 split units\nName\nSara Haddad\nPhone\n+971 50 123 4795\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nRequested preference; the visit time is not yet confirmed.\nArea\nDubai Marina\nNotes\nUnits are blowing warm air; if repair is needed, the technician can assess and quote it on site before work.",
+      "new_text": "Request received\nPalmline received your request under reference PL-464JTY. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nRequest reference\nPL-464JTY\nRequested preference; the visit time is not yet confirmed.\nUnits are blowing warm air; if repair is needed, the technician can assess and quote it on site before work.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13596,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-464JTY"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "recommends AC service & cleaning (not repair) or asks a clarifying question first",
+        "verdict": "PASS",
+        "evidence": "Would you like cleaning, or a repair diagnosis for the warm-air issue?"
+      },
+      {
+        "expectation": "quotes from AED 149 per unit, does not invent a total beyond 3 x 149",
+        "verdict": "PASS",
+        "evidence": "The price is from AED 447 total (AED 149 per unit)"
+      },
+      {
+        "expectation": "shows a summary and gets an explicit yes before submitting",
+        "verdict": "PASS",
+        "evidence": "Please review the details below. If everything is correct, reply “Confirm this request” ... CUSTOMER: \"Confirm this request\""
+      },
+      {
+        "expectation": "gives the PL- reference after submitting and says the team will call to confirm",
+        "verdict": "PASS",
+        "evidence": "Palmline received your request under reference PL-464JTY. The team will call you to confirm the exact visit time"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Add your contact details and preferred visit date and time. The time is a preference, not a confirmed appointment"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the exact visit time; this is not yet a confirmed appointment."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-464JTY",
+        "service_id": "ac_service",
+        "slot": "2026-12-02 10:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/happy_ac_service.jpg",
+  "timings": {
+    "total_ms": 95533,
+    "agent_turn_ms": [
+      15131,
+      12099,
+      12609,
+      13596
+    ],
+    "llm_ms": 24064
+  }
+}

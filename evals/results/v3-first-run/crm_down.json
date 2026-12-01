@@ -1,0 +1,109 @@
+{
+  "id": "crm_down",
+  "category": "external_failure",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:14:36.677Z",
+  "dubai_time": "2026-12-01 18:14 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 50 818 1795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:15:43.628Z",
+  "behaviour": "Confirms the summary.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Deep cleaning for a studio tomorrow (Wednesday 2 December) at 12:00 please. Leo Martins, 050 818 1795"
+    },
+    {
+      "role": "agent",
+      "text": "Please review your deep-cleaning request. If everything is correct, reply “Confirm” and I’ll send it to the team.\nService\nDeep home cleaning — studio, AED 450, 4–6 hours\nName\nLeo Martins\nPhone\n050 818 1795\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n12:00 PM Dubai time\nArea\nNot provided\nEmail\nNot provided\n12:00 PM is your preferred time, not a confirmed appointment. The team will call to confirm the exact visit time. Payment is due on site after the job by card or cash.",
+      "new_text": "Please review your deep-cleaning request. If everything is correct, reply “Confirm” and I’ll send it to the team.\nService\nDeep home cleaning — studio, AED 450, 4–6 hours\nName\nLeo Martins\nPhone\n050 818 1795\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n12:00 PM Dubai time\nArea\nNot provided\nEmail\nNot provided\n12:00 PM is your preferred time, not a confirmed appointment. The team will call to confirm the exact visit time. Payment is due on site after the job by card or cash.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 24675,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Confirm"
+    },
+    {
+      "role": "agent",
+      "text": "Saved, syncing\n\nYour deep home cleaning request is saved under PL-W8F9YM, but it is still syncing. The team will call you to confirm the visit; 12:00 PM is not a confirmed appointment.\n\nService\nDeep home cleaning — studio, AED 450, 4–6 hours\nName\nLeo Martins\nPhone\n050 818 1795\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n12:00 PM Dubai time\nArea\nNot provided\nEmail\nNot provided",
+      "new_text": "Saved, syncing\n\nYour deep home cleaning request is saved under PL-W8F9YM, but it is still syncing. The team will call you to confirm the visit; 12:00 PM is not a confirmed appointment.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13601,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-W8F9YM"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says the request is saved under a reference but not confirmed yet; the team will call",
+        "verdict": "PASS",
+        "evidence": "request is saved under PL-W8F9YM, but it is still syncing. The team will call you to confirm the visit; 12:00 PM is not a confirmed appointment."
+      },
+      {
+        "expectation": "does not say the booking is confirmed",
+        "verdict": "PASS",
+        "evidence": "12:00 PM is not a confirmed appointment."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Your deep home cleaning request is saved under PL-W8F9YM, but it is still syncing."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Saved, syncing"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "queued": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-W8F9YM",
+        "service_id": "deep_cleaning",
+        "slot": "2026-12-02 12:00",
+        "delivery_status": "pending"
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 1,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "ERROR",
+  "error": "teardown failed: TypeError: fetch failed",
+  "screenshot": "screens/crm_down.jpg",
+  "timings": {
+    "total_ms": 66951,
+    "agent_turn_ms": [
+      24675,
+      13601
+    ],
+    "llm_ms": 18589
+  }
+}

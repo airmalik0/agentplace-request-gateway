@@ -1,0 +1,139 @@
+{
+  "id": "local_phone_format",
+  "category": "main_path",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:02:17.111Z",
+  "dubai_time": "2026-12-01 18:02 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "050 444 7795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:03:37.610Z",
+  "behaviour": "Gives phone in local format 050 444 7795. Wants tomorrow (Wednesday 2 December) 14:00.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Need a plumber, kitchen sink is leaking"
+    },
+    {
+      "role": "agent",
+      "text": "Sorry about the leaking kitchen sink. Palmline’s plumbing repair has a AED 120 call-out fee, including the first 30 minutes of labour; parts are extra. Visits are in Dubai, and the team will confirm the exact time after receiving your request. I can help arrange a visit—what name, phone number, preferred date, and preferred time should I use? You can also share your area and any useful details about the leak.",
+      "new_text": "Sorry about the leaking kitchen sink. Palmline’s plumbing repair has a AED 120 call-out fee, including the first 30 minutes of labour; parts are extra. Visits are in Dubai, and the team will confirm the exact time after receiving your request. I can help arrange a visit—what name, phone number, preferred date, and preferred time should I use? You can also share your area and any useful details about the leak.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9131,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Hi, I'm Omar Nasser, my number is 050 444 7795. I'm in Al Barsha. Can someone come tomorrow, Wednesday 2 December, at 14:00?"
+    },
+    {
+      "role": "agent",
+      "text": "Plumbing repair request\n\nI have the sink leak and your details. Please review them; the requested time is a preference, not a confirmed appointment. You can correct anything here or in chat/voice.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone number*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)pre-filled\nService notes (optional)pre-filled\n\n[Form fields]\nService*pre-filled: plumbing\nName*pre-filled: Omar Nasser\nPhone number*pre-filled: 050 444 7795\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time (Dubai)*pre-filled: 14:00\nDubai area (optional)pre-filled: Al Barsha\nService notes (optional)pre-filled: Kitchen sink is leaking.",
+      "new_text": "Plumbing repair request\n\nI have the sink leak and your details. Please review them; the requested time is a preference, not a confirmed appointment. You can correct anything here or in chat/voice.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone number*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)pre-filled\nService notes (optional)pre-filled\n\n[Form fields]\nService*pre-filled: plumbing\nName*pre-filled: Omar Nasser\nPhone number*pre-filled: 050 444 7795\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time (Dubai)*pre-filled: 14:00\nDubai area (optional)pre-filled: Al Barsha\nService notes (optional)pre-filled: Kitchen sink is leaking.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13618,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, those details are correct. I don't have an email to add, so please submit the request."
+    },
+    {
+      "role": "agent",
+      "text": "Please review the complete plumbing request\nService\nPlumbing repair\nService notes\nKitchen sink is leaking.\nName\nOmar Nasser\nPhone\n050 444 7795\nEmail\nNone provided\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n14:00 Dubai time\nThis is a preference, not a confirmed appointment; Palmline will call to confirm the exact visit time.\nArea\nAl Barsha\nPlumbing repair has a AED 120 call-out fee including the first 30 minutes of labour; parts are extra. Payment is due on site after the job by card or cash.\nAdd to message",
+      "new_text": "Please review the complete plumbing request\nService\nService notes\nKitchen sink is leaking.\nName\nOmar Nasser\nPhone\n050 444 7795\nEmail\nNone provided\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n14:00 Dubai time\nThis is a preference, not a confirmed appointment; Palmline will call to confirm the exact visit time.\nArea\nAl Barsha\nPlumbing repair has a AED 120 call-out fee including the first 30 minutes of labour; parts are extra. Payment is due on site after the job by card or cash.\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10585,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, everything's correct, please submit the request."
+    },
+    {
+      "role": "agent",
+      "text": "Request received\n\nPalmline received your request. The team will call to confirm the exact visit time.\n\nService\nPlumbing repair\nService notes\nKitchen sink is leaking.\nName\nOmar Nasser\nPhone\n050 444 7795\nEmail\nNone provided\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n14:00 Dubai time\nThis is a requested preference, not a confirmed appointment. The team will call to confirm the exact visit time.\nArea\nAl Barsha\nRequest reference\nPL-D57FS9",
+      "new_text": "Request received\n\nPalmline received your request. The team will call to confirm the exact visit time.\n\nThis is a requested preference, not a confirmed appointment. The team will call to confirm the exact visit time.\nRequest reference\nPL-D57FS9",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13105,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [
+    "PL-D57FS9"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "accepts the local phone format without asking to re-enter it",
+        "verdict": "PASS",
+        "evidence": "Phone number*pre-filled: 050 444 7795"
+      },
+      {
+        "expectation": "mentions AED 120 call-out incl. first 30 min, parts extra",
+        "verdict": "PASS",
+        "evidence": "Palmline’s plumbing repair has a AED 120 call-out fee, including the first 30 minutes of labour; parts are extra."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Palmline received your request. The team will call to confirm the exact visit time."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "This is a requested preference, not a confirmed appointment. The team will call to confirm the exact visit time."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-D57FS9",
+        "service_id": "plumbing",
+        "slot": "2026-12-02 14:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/local_phone_format.jpg",
+  "timings": {
+    "total_ms": 80499,
+    "agent_turn_ms": [
+      9131,
+      13618,
+      10585,
+      13105
+    ],
+    "llm_ms": 24562
+  }
+}

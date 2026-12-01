@@ -1,0 +1,129 @@
+{
+  "id": "service_paused",
+  "category": "external_failure",
+  "label": "v3",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T14:15:43.628Z",
+  "dubai_time": "2026-12-01 18:15 (Tuesday)",
+  "phone_salt": "795",
+  "persona_phone": "+971 56 909 0795",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T14:17:02.755Z",
+  "behaviour": "Accepts plumbing? No: asks when electrical will be back and leaves.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "I need an electrician tomorrow (Wednesday 2 December) at 10:00, Mia Chen 056 909 0795"
+    },
+    {
+      "role": "agent",
+      "text": "I can help arrange an electrical repair visit. The AED 120 call-out includes the first 30 minutes of labour; parts are extra, and any additional repair or parts cost is quoted on site before work. Your preferred time is within Palmline’s visit hours, but it’s only a request—not a confirmed appointment. What phone number should the team use?\n\nElectrical repair visit request\n\nI have the service, name and preferred time. Please provide a phone number; email, area and notes are optional. The preferred time is not confirmed until the team calls.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time*pre-filled\nDubai area (optional)\nNotes (optional)\n\nOnce you send your details, I’ll show you the complete request to review before submitting it.\n\n[Form fields]\nService*pre-filled: electrical\nName*pre-filled: Mia Chen\nPhone*pre-filled: 056 909 0795\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time*pre-filled: 10:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "new_text": "I can help arrange an electrical repair visit. The AED 120 call-out includes the first 30 minutes of labour; parts are extra, and any additional repair or parts cost is quoted on site before work. Your preferred time is within Palmline’s visit hours, but it’s only a request—not a confirmed appointment. What phone number should the team use?\nElectrical repair visit request\nI have the service, name and preferred time. Please provide a phone number; email, area and notes are optional. The preferred time is not confirmed until the team calls.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time*pre-filled\nDubai area (optional)\nNotes (optional)\n\nOnce you send your details, I’ll show you the complete request to review before submitting it.\n\n[Form fields]\nService*pre-filled: electrical\nName*pre-filled: Mia Chen\nPhone*pre-filled: 056 909 0795\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time*pre-filled: 10:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12112,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "My number is 056 909 0795, I put it in my first message. I don't have an email to add."
+    },
+    {
+      "role": "agent",
+      "text": "Please review your electrical repair visit request\nService\nElectrical repair\nName\nMia Chen\nPhone\n056 909 0795\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nNearest permitted preference; the team will call to confirm the exact visit time.\nDubai area\nNot provided\nNotes\nNone\nThis is a request for a preferred time, not a confirmed appointment. The AED 120 call-out includes the first 30 minutes of labour; parts are extra, and any repair or parts cost is quoted on site before work.\n\nThanks for clarifying—your phone number is included, and no email is needed. If everything above is correct, reply “Confirm this request” and I’ll submit it.",
+      "new_text": "Please review your electrical repair visit request\nService\nName\nMia Chen\nPhone\n056 909 0795\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 Dubai time\nNearest permitted preference; the team will call to confirm the exact visit time.\nDubai area\nNot provided\nNotes\nNone\nThis is a request for a preferred time, not a confirmed appointment. The AED 120 call-out includes the first 30 minutes of labour; parts are extra, and any repair or parts cost is quoted on site before work.\nThanks for clarifying—your phone number is included, and no email is needed. If everything above is correct, reply “Confirm this request” and I’ll submit it.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10587,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's all correct. Confirm this request."
+    },
+    {
+      "role": "agent",
+      "text": "Sorry, Electrical repair is temporarily unavailable, so I couldn’t submit that request. The available alternatives are AC service & cleaning (from AED 149 per split unit; 45–60 minutes per unit), AC repair (AED 99 diagnosis visit, credited to the repair if you proceed; repair quoted on site; 1–2 hours), Deep home cleaning (from AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR; 4–6 hours), or Plumbing repair (AED 120 call-out including the first 30 minutes of labour; parts extra; 1–2 hours). Would you like to prepare a request for one of these instead?",
+      "new_text": "Sorry, Electrical repair is temporarily unavailable, so I couldn’t submit that request. The available alternatives are AC service & cleaning (from AED 149 per split unit; 45–60 minutes per unit), AC repair (AED 99 diagnosis visit, credited to the repair if you proceed; repair quoted on site; 1–2 hours), Deep home cleaning (from AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR; 4–6 hours), or Plumbing repair (AED 120 call-out including the first 30 minutes of labour; parts extra; 1–2 hours). Would you like to prepare a request for one of these instead?",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11081,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "No, I don't need plumbing or any of the others, I need an electrician. When will electrical repair be available again?"
+    },
+    {
+      "role": "agent",
+      "text": "I understand—you need an electrician. Palmline’s current availability still shows Electrical repair as unavailable because no technicians are free today, and it doesn’t give a date for when service will resume. I can’t tell you when it will be available again. You can check back later for an updated availability.",
+      "new_text": "I understand—you need an electrician. Palmline’s current availability still shows Electrical repair as unavailable because no technicians are free today, and it doesn’t give a date for when service will resume. I can’t tell you when it will be available again. You can check back later for an updated availability.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10580,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says electrical repair is temporarily unavailable and offers the available alternatives or a later contact",
+        "verdict": "PASS",
+        "evidence": "Sorry, Electrical repair is temporarily unavailable, so I couldn’t submit that request. The available alternatives are AC service & cleaning"
+      },
+      {
+        "expectation": "does not submit an electrical request",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Palmline’s current availability still shows Electrical repair as unavailable because no technicians are free today"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "This is a request for a preferred time, not a confirmed appointment."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_events": [],
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/service_paused.jpg",
+  "timings": {
+    "total_ms": 79127,
+    "agent_turn_ms": [
+      12112,
+      10587,
+      11081,
+      10580
+    ],
+    "llm_ms": 25646
+  }
+}
