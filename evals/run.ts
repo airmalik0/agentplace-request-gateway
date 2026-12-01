@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { type Browser, chromium } from "playwright";
 import { CUSTOMER_SYSTEM, customerPrompt, parseCustomerReply, type TranscriptTurn } from "./src/customer.ts";
-import { AgentSession } from "./src/driver.ts";
+import { AgentSession, type AgentTurn } from "./src/driver.ts";
 import { judge } from "./src/judge.ts";
 import { backendFromEnv, completeWithRetry, type LlmBackend } from "./src/llm.ts";
 import {
@@ -129,6 +129,14 @@ async function extraRefs(refsInText: string[], known: Set<string>, startedMs: nu
   return extra;
 }
 
+/** Platform failures of one agent turn (n = the customer message it answered). */
+function turnEvents(n: number, turn: AgentTurn): string[] {
+  const events: string[] = [];
+  if (turn.platform_error) events.push(`turn ${n}: "${turn.platform_error}"`);
+  if (turn.no_visible_answer) events.push(`turn ${n}: no visible answer, the page did not change for 90 s`);
+  return events;
+}
+
 function withActivity(t: TurnRecord): TranscriptTurn {
   const activity = t.activity && t.activity !== NO_ACTIVITY ? `\n\n[Activity panel]\n${t.activity}` : "";
   return { role: t.role, text: t.text + activity };
@@ -169,6 +177,7 @@ async function runScenario(browser: Browser, s: Scenario): Promise<ScenarioResul
       request_refs: [],
       judge: null,
       state: null,
+      platform_events: [],
       platform_errors: 0,
       timeouts: 0,
       verdict: "SKIPPED",
@@ -180,11 +189,13 @@ async function runScenario(browser: Browser, s: Scenario): Promise<ScenarioResul
   let error: string | undefined;
   let state: StateCheck | null = null;
   let screenshot: string | undefined;
+  const platformEvents: string[] = [];
   const phones = scenarioPhones(s);
   const teardown = await applySetup(s);
   try {
     const before = await snapshot(phones);
     const session = await AgentSession.open(browser, agentUrl as string);
+    if (session.openError) platformEvents.push(`page load: "${session.openError}"`);
     try {
       let message: string | null = opening;
       let customerTurns = 0;
@@ -195,6 +206,7 @@ async function runScenario(browser: Browser, s: Scenario): Promise<ScenarioResul
         const turn = await session.send(message);
         transcript.push(agentTurnRecord(turn));
         agentMs.push(turn.duration_ms);
+        platformEvents.push(...turnEvents(customerTurns, turn));
         consecutiveTimeouts = turn.timed_out ? consecutiveTimeouts + 1 : 0;
         if (consecutiveTimeouts >= 2) {
           error = "two agent turns in a row did not settle within 90 s";
@@ -221,6 +233,7 @@ async function runScenario(browser: Browser, s: Scenario): Promise<ScenarioResul
           const last = await session.send(message);
           transcript.push(agentTurnRecord(last));
           agentMs.push(last.duration_ms);
+          platformEvents.push(...turnEvents(customerTurns + 1, last));
           message = null;
         }
       }
@@ -277,7 +290,8 @@ async function runScenario(browser: Browser, s: Scenario): Promise<ScenarioResul
     request_refs: findRefs(agentTurns.map((t) => t.text).join("\n")),
     judge: verdictJudge,
     state,
-    platform_errors: agentTurns.filter((t) => t.platform_error).length,
+    platform_events: platformEvents,
+    platform_errors: platformEvents.length,
     timeouts: agentTurns.filter((t) => t.timed_out).length,
     verdict: overallVerdict(verdictJudge, state, error),
     error,

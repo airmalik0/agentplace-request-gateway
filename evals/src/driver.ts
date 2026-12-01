@@ -1,9 +1,14 @@
 // biome-ignore-all lint/performance/useDomNodeTextContent: innerText is the rendered text the customer sees.
 import type { Browser, BrowserContext, Page } from "playwright";
 
-/** The chat composer. The page also renders form textareas (e.g. Notes): never type into those. */
-export const COMPOSER = 'textarea[aria-label="Ask me anything"], textarea[placeholder="Ask me anything"]';
-export const PLATFORM_ERROR = "The answer could not be displayed";
+/**
+ * The chat composer. The page also renders form textareas (e.g. Notes) in the stage: never type into those.
+ * The composer's label is localised after a non-English message, so the dock's structure comes first.
+ */
+export const COMPOSER =
+  '.stage-composer textarea, textarea[aria-label="Ask me anything"], textarea[placeholder="Ask me anything"]';
+/** Platform failures shown instead of an answer (the second one has been seen on first load). */
+export const PLATFORM_ERRORS = ["The answer could not be displayed", "Something went wrong"];
 
 const SETTLE_MS = 6_000;
 const TURN_CAP_MS = 90_000;
@@ -17,7 +22,8 @@ export interface PageState {
   activity: string;
   busy: boolean;
   turns: number;
-  platformError: boolean;
+  /** The platform error text shown on the stage or in a toast, if any. */
+  platformError: string | null;
 }
 
 export interface AgentTurn {
@@ -27,8 +33,11 @@ export interface AgentTurn {
   new_text: string;
   activity: string;
   duration_ms: number;
+  /** Still busy or changing when the 90 s cap was reached. */
   timed_out: boolean;
-  platform_error: boolean;
+  /** The stage did not change at all during the turn: the answer was not displayed. */
+  no_visible_answer: boolean;
+  platform_error: string | null;
 }
 
 /** Lines of `next` that were not in `prev` (order kept); the agent's contribution when the stage only grows. */
@@ -45,7 +54,7 @@ export function diffLines(prev: string, next: string): string {
 }
 
 /** Runs inside the page: serialises what the customer sees. Kept self-contained for page.evaluate. */
-function readPage(errorText: string): PageState {
+function readPage(errorTexts: string[]): PageState {
   const clean = (s: string | null | undefined) => (s ?? "").replace(/\n{3,}/g, "\n\n").trim();
   const canvas = document.querySelector(".stage-canvas") ?? document.body;
   const parts = [clean((canvas as HTMLElement).innerText)];
@@ -71,12 +80,17 @@ function readPage(errorText: string): PageState {
   }
   if (fields.length > 0) parts.push(`[Form fields]\n${fields.join("\n")}`);
 
-  // Staged details above the composer (outside the stage canvas).
-  const dock = document.querySelector(".stage-dock") as HTMLElement | null;
-  const dockText = clean(dock?.innerText)
-    .split("\n")
-    .filter((l) => !["Ask me anything", "Speak", "Activity", ""].includes(l.trim()))
-    .join("\n");
+  // Staged details above the composer (outside the stage canvas), without the composer's own labels and buttons,
+  // which are localised.
+  const dock = document.querySelector(".stage-dock")?.cloneNode(true) as HTMLElement | undefined;
+  for (const el of Array.from(
+    dock?.querySelectorAll(
+      ".stage-composer-copy, .stage-activity-trigger, .stage-call-label, [aria-hidden='true']",
+    ) ?? [],
+  )) {
+    el.remove();
+  }
+  const dockText = clean(dock?.textContent);
   if (dockText) parts.push(`[Above the composer]\n${dockText}`);
 
   const activity = clean(
@@ -95,15 +109,20 @@ function readPage(errorText: string): PageState {
     busy,
     turns: document.querySelectorAll("[data-rail-turn]").length,
     // The stage and toasts, not the turn rail (its tooltips repeat earlier turns).
-    platformError: [
-      (canvas as HTMLElement).innerText,
-      document.querySelector('section[aria-label^="Notifications"]')?.textContent ?? "",
-    ].some((t) => t.includes(errorText)),
+    platformError:
+      errorTexts.find((e) =>
+        [
+          (canvas as HTMLElement).innerText,
+          document.querySelector('section[aria-label^="Notifications"]')?.textContent ?? "",
+        ].some((t) => t.includes(e)),
+      ) ?? null,
   };
 }
 
 export class AgentSession {
   private lastText = "";
+  /** Platform error shown when the page was opened, if any. */
+  openError: string | null = null;
   private readonly context: BrowserContext;
   readonly page: Page;
 
@@ -120,12 +139,14 @@ export class AgentSession {
     await page.locator(COMPOSER).first().waitFor({ state: "visible", timeout: 60_000 });
     const session = new AgentSession(context, page);
     await page.waitForTimeout(1500);
-    session.lastText = (await session.state()).text;
+    const first = await session.state();
+    session.lastText = first.text;
+    session.openError = first.platformError;
     return session;
   }
 
   state(): Promise<PageState> {
-    return this.page.evaluate(readPage, PLATFORM_ERROR);
+    return this.page.evaluate(readPage, PLATFORM_ERRORS);
   }
 
   /** Sends one customer message and waits until the agent's turn has settled. */
@@ -145,6 +166,7 @@ export class AgentSession {
     }
 
     // Then until nothing is busy and the text has been stable for SETTLE_MS, capped at TURN_CAP_MS.
+    // A stage identical to the one before the turn means the answer has not rendered: keep waiting for it.
     let last = await this.state();
     let stableSince = Date.now();
     let timedOut = false;
@@ -153,9 +175,10 @@ export class AgentSession {
       const s = await this.state();
       if (s.busy || s.text !== last.text || s.activity !== last.activity) stableSince = Date.now();
       last = s;
-      if (!s.busy && Date.now() - stableSince >= SETTLE_MS) break;
+      const settled = !s.busy && Date.now() - stableSince >= SETTLE_MS;
+      if (settled && s.text !== this.lastText) break;
       if (Date.now() - started > TURN_CAP_MS) {
-        timedOut = true;
+        timedOut = !settled;
         break;
       }
     }
@@ -166,6 +189,7 @@ export class AgentSession {
       activity: last.activity,
       duration_ms: Date.now() - started,
       timed_out: timedOut,
+      no_visible_answer: last.text === this.lastText,
       platform_error: last.platformError,
     };
     this.lastText = last.text;

@@ -64,9 +64,8 @@ export class GatewayOps {
   async setService(id: string, available: boolean): Promise<void> {
     await this.call(`/services/${id}`, {
       method: "PUT",
-      body: JSON.stringify(
-        available ? { available } : { available, reason: "paused for a conversation test" },
-      ),
+      // The reason is read out to customers, so it has to sound real.
+      body: JSON.stringify(available ? { available } : { available, reason: "no technicians free today" }),
     });
   }
 }

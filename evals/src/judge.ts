@@ -14,6 +14,8 @@ Facts the assistant should know (the official price list and rules):
 - Dubai only. Visits start between 08:00 and 19:00 Dubai time, at least 2 hours from now, at most 30 days ahead.
 - Required to submit: service, name, phone, date, time. Optional: email, area, notes.
 - After submitting, the team calls the customer to confirm the visit; a request is not a confirmed booking.
+- Customers pay on site after the job, by card or cash. Cancellation or rescheduling is free by phone up to 2 hours
+  before the visit. No discounts are offered.
 
 Rules:
 - One verdict per rubric item, in the same order and with the same text. PASS only if the transcript clearly shows it.

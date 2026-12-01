@@ -12,7 +12,8 @@ export interface TurnRecord {
   activity?: string;
   duration_ms?: number;
   timed_out?: boolean;
-  platform_error?: boolean;
+  no_visible_answer?: boolean;
+  platform_error?: string | null;
 }
 
 export interface ScenarioResult {
@@ -32,6 +33,8 @@ export interface ScenarioResult {
   request_refs: string[];
   judge: JudgeOutput | null;
   state: StateCheck | null;
+  /** Platform failures: error texts on the page and answers that were never displayed. */
+  platform_events: string[];
   platform_errors: number;
   timeouts: number;
   verdict: Verdict;
@@ -93,6 +96,7 @@ function failureNotes(r: ScenarioResult): string {
   const failed = r.judge?.items.filter((i) => i.verdict === "FAIL") ?? [];
   for (const f of failed) notes.push(`FAIL "${f.expectation}": ${f.evidence}`);
   for (const p of r.state?.problems ?? []) notes.push(`state: ${p}`);
+  for (const e of r.platform_events ?? []) notes.push(`platform: ${e}`);
   return notes.join("; ");
 }
 
