@@ -4,7 +4,7 @@ flowchart LR
 
   subgraph agentplace["Agentplace (hosted agent builder)"]
     agent["<b>Palmline agent</b><br/>LLM: GPT-6 Luna<br/>instructions + knowledge (services, prices, rules)<br/>decides: which service, what is missing, when to submit"]
-    tool["<b>Custom API tool</b><br/>POST /v1/service-requests<br/>flat JSON, Bearer key kept as a secret"]
+    tool["<b>3 custom API tools</b><br/>TypeScript in the agent's server<br/>submit · status lookup · services<br/>Bearer key from Environment (secret)"]
     agent -->|"tool call"| tool
   end
 
@@ -23,14 +23,14 @@ flowchart LR
   ops(["Customer's ops team<br/>/ops API + runbook"])
 
   customer <-->|"chat"| agent
-  tool -->|"HTTPS JSON"| gateway
+  tool -->|"HTTPS JSON, tool mode"| gateway
   gateway -->|"inline: 2 tries, 8 s budget<br/>circuit breaker"| crm
   cron -->|"lookup by external_ref first,<br/>then create"| crm
   ops --> gateway
 
   subgraph quality["Where quality is checked"]
-    q1["Conversation evals<br/>in Agentplace"]
-    q2["82 tests: real workerd + D1<br/>+ the real CRM worker"]
+    q1["Conversation evals: 25 dialogues<br/>through the published web UI,<br/>LLM judge + gateway state"]
+    q2["84 tests: real workerd + D1<br/>+ the real CRM worker"]
     q3["Live e2e script<br/>against deployed URLs"]
   end
   q1 -.-> agent

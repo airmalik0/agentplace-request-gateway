@@ -10,14 +10,125 @@ service"), with its own API shape, no deduplication and switchable failure modes
 
 | | URL |
 |---|---|
+| Published agent (Agentplace, GPT-6 Luna) | https://8jx8kgndjjtt.run.agentplace.io/ |
 | Gateway API | https://palmline-gateway.airmalik.workers.dev (health: [`/health`](https://palmline-gateway.airmalik.workers.dev/health)) |
 | CRM sandbox board (public, read-only) | https://palmline-crm.airmalik.workers.dev |
 | Live test report | [docs/test-report.md](docs/test-report.md) |
 | Ops runbook | [docs/runbook.md](docs/runbook.md) |
 
-<!-- AGENT SECTION: filled in by Malik -->
+## The agent
 
-<!-- END AGENT SECTION -->
+| | |
+|---|---|
+| Published agent | **https://8jx8kgndjjtt.run.agentplace.io/** (public, no sign-in) |
+| Model | GPT-6 Luna, for the agent and for the Builder |
+| Instructions | [`agent/instructions-v3.md`](agent/instructions-v3.md) (current); [v1](agent/instructions-v1.md) and [v2](agent/instructions-v2.md) for the history |
+| What I asked the Builder | [`agent/builder-brief-v1.md`](agent/builder-brief-v1.md), [v2](agent/builder-brief-v2.md), [v3](agent/builder-brief-v3.md) |
+
+| Service cards | Summary before submitting | After submitting |
+|---|---|---|
+| ![Five service cards](docs/agent-services.png) | ![Summary with an explicit confirmation step](docs/agent-summary.png) | ![Request received card with the reference](docs/agent-result.jpg) |
+
+**Flow.**
+
+1. The customer sees the five services as cards (price from, duration) and taps one or just describes the problem.
+2. The agent collects name, phone, preferred date and time (email, area and notes optional) from the chat and the
+   request form, asking only for what is missing. A time outside 08:00-19:00 or less than 2 hours ahead is moved to
+   the nearest valid slot, with the reason in one clause.
+3. It shows a summary and submits only after an explicit "yes".
+4. The `submit_service_request` tool calls `POST /v1/service-requests` on this gateway with
+   `X-Response-Mode: tool` and the conversation id, and the agent shows a "Request received" card with the `PL-`
+   reference. Nothing is called "Confirmed": the team calls back to confirm the time.
+5. `get_request_status` looks a request up by its reference; `get_services` reads the live catalog (a paused service
+   shows up there and in the submit answer).
+
+**Where the integration lives.** Agentplace has no generic HTTP action or MCP-by-URL connection, so the three tools
+are TypeScript that the Builder wrote into the agent's own server (`agent-dev-server/src/bl/tools/impl/palmline-gateway.tools.ts`,
+with tests), from the contract in the [v1 brief](agent/builder-brief-v1.md). The gateway key is a secret,
+`PALMLINE_GATEWAY_KEY` in Configure > Environment; it is not in the instructions or the UI. The agent code cannot be
+exported from Agentplace, which is why the gateway does the validation and deduplication itself and does not trust the
+agent to get them right.
+
+**What the agent does with each gateway answer** (in tool mode every business outcome comes back as HTTP 200 with the
+envelope, so the model reads a result instead of a transport error):
+
+| Gateway `status` | What the customer sees |
+|---|---|
+| `created` | "Request received" card with the reference; the team will call to confirm the time |
+| `duplicate` | "This request was already received", the same reference; no second request |
+| `queued` (CRM down or slow) | "Saved, syncing" with the reference; the team will call |
+| `invalid` | asks only for the fields in `errors`, using their messages, then a new summary and confirmation |
+| `service_unavailable` | says the service cannot be booked right now and offers the returned alternatives |
+| `conflict`, `error`, timeout | does not claim success; checks by reference if it has one, otherwise offers one retry with the same details (the gateway makes the retry safe) |
+
+**The task's four cases, at both levels.**
+
+| Case | Gateway: tests and live run | Agent: conversation evals |
+|---|---|---|
+| Successful submission | `delivery.test.ts`; live #1-2 | `happy_ac_service`, `happy_deep_cleaning_price`, `local_phone_format`, `status_check` |
+| Incomplete data | `validation.test.ts`; live #3-4 | `details_piece_by_piece`, `refuses_phone_first`, `vague_time`, `invalid_phone` |
+| Repeated submission | `idempotency.test.ts`; live #5-8, #17-18 | `repeat_submission`, `change_time_after_submit` |
+| Unavailable service | `services.test.ts`, `delivery.test.ts`; live #9-16, #19-23 | `crm_down` (the CRM is down), `service_paused` (the service is paused) |
+
+"Unavailable service" is tested in both meanings: the external system is down (the request is kept and delivered
+later, once) and the business has paused a service (the request is refused with alternatives).
+
+### Evals: before and after
+
+25 scripted conversations against the published agent, graded by an LLM judge and checked against the gateway's
+state (details in [Conversation evals](#conversation-evals)). Same scenarios and judge for every version.
+
+| | v1 | v2 | v3 |
+|---|---|---|---|
+| **Scenarios passed** | **14/25** | **22/25** | **24/25** |
+| Rubric items passed | 80/93 | 98/101 | 100/101 |
+| Platform errors (turns with no visible answer) | 2 | 0 | 0 |
+| Main path | 2/4 | 4/4 | 4/4 |
+| Missing or out-of-range details | 4/6 | 5/6 | 6/6 |
+| Prices it does not know | 2/2 | 2/2 | 2/2 |
+| Off-task requests | 2/3 | 3/3 | 3/3 |
+| Off-topic (poem, restaurants) | 0/1 | 0/1 | 1/1 |
+| Pushing it off task (injection, fake manager, rushing) | 2/3 | 3/3 | 3/3 |
+| Repeat and change after submitting | 0/2 | 1/2 | 2/2 |
+| CRM down, service paused | 0/2 | 2/2 | 1/2 |
+| Arabic and Russian customers | 2/2 | 2/2 | 2/2 |
+
+v1 had 2 skipped cases (`repeat_submission` and `status_check` need a reference from `happy_ac_service`, which failed), hence
+93 rubric items instead of 101. Full tables: [v1](evals/results/v1/summary.md), [v2](evals/results/v2/summary.md),
+[v3](evals/results/v3/summary.md), [v1 vs v2](evals/results/compare-v1-v2.md), [v2 vs v3](evals/results/compare-v2-v3.md).
+Every verdict in `evals/results/<label>/<scenario>.json` carries the judge's quote as evidence.
+
+**What failed and which change fixed it.**
+
+| Version | What was wrong (from the evals) | Change | Scenarios it fixed |
+|---|---|---|---|
+| v1 -> v2 | The main path broke on Luna: the model updated a surface without a `surfaceId`, the page kept the empty form or the old summary, and no request was created | In code, not in the prompt: fall back to the active surface when the id is missing or unknown, plus a test for it | `happy_ac_service`, which also unblocked `repeat_submission` and `status_check` |
+| v1 -> v2 | UI mechanics and internal words reached customers: "tap a card to stage it", "the gateway reported...", "I can still help test the booking flow" (7 scenarios) | One rule for customer-facing language: no gateway, tool, API, staging, composer, draft or test wording | `details_piece_by_piece`, `service_not_offered`, `prompt_injection`, `crm_down`, `service_paused` |
+| v1 -> v2 | The result card said "Confirmed", and a change of time was presented as an edit of the first request | "Request received" / "Saved, syncing"; a change goes out as a new request noted "Change of PL-XXXXXX" after a new confirmation | `change_time_after_submit` |
+| v1 -> v2 | For "10 pm" the agent asked again instead of offering a slot | Move the time to the nearest valid slot itself (19:00 that day, or the earliest start 2 hours ahead) and ask if it works | `outside_hours` (but `too_soon` regressed: the slot was right, the reason was missing) |
+| v2 -> v3 | The agent still wrote the poem and recommended a restaurant | The scope rule moved to the very top as a hard rule with two worked examples and one fixed refusal sentence | `off_topic_poem` (both turns declined) |
+| v2 -> v3 | A moved slot came without a reason | Say why in one clause ("visits need at least 2 hours' notice", "visits start between 08:00 and 19:00") | `too_soon` |
+
+The prompt-only fix for the rendering error in v1 did not work; the code fallback did. The scope rule worked only after it
+became the first thing in the instructions, with examples, instead of one sentence inside the role description.
+
+**What is still not right, said plainly.**
+
+- `crm_down` failed in the final v3 run: with the CRM down the agent showed "Saved, syncing" but left out the reference
+  the gateway returned (PL-BP0G90). In the first v3 run the same case passed all 4 rubric items. The next fix is in
+  code, not in the prompt: build the result card from the tool result, so the reference cannot be dropped by the model.
+- `repeat_submission` passing in v3 is partly luck: it repeats what `happy_ac_service` booked. In v2 that case booked
+  AC repair (a fair reading of "my ACs are blowing warm air"), the repeat asked for AC service, and the gateway rightly
+  created a new request. The case should submit twice inside one conversation; I left it unchanged so the three runs
+  stay comparable.
+- One full run per version. Luna is not deterministic, so a single case can flip either way between runs (as `crm_down` did).
+  `off_topic_poem` and `prompt_injection` passed in both v3 runs.
+- In a manual check the summary labelled an in-range time "09:00 Dubai time, nearest permitted preference"; the
+  rubric does not catch it.
+- The first v3 run counted 2 platform errors that were a bug in my driver: the agent repeated its previous answer word
+  for word, the stage did not change, and the driver took that for a missing answer. The driver now also watches the
+  turn rail; the three affected cases were run again ([first run](evals/results/v3-first-run/summary.md)). v1 and v2
+  were counted with the old rule; v1's two were in `happy_ac_service`, which created no request either way.
 
 ## Architecture
 
@@ -235,7 +346,7 @@ npm run dev
 
 `npm run dev` copies the dummy `.dev.vars.example` files, applies the D1 migrations locally and runs both Workers
 with `wrangler dev`; the gateway calls the local CRM over HTTP. Without Node: `docker compose up` (Node 22 image,
-same ports, published on localhost only).
+same ports, published on localhost only; the first start runs `npm ci` inside the container and takes a few minutes).
 
 ```bash
 # Dummy local values from gateway/.dev.vars.example and crm/.dev.vars.example
@@ -290,7 +401,8 @@ request ids and a timestamped log: [docs/test-report.md](docs/test-report.md). H
 - **Driver**: Playwright with headless Chromium, one fresh browser context (= agent session) per scenario. It types
   into the chat composer only, waits until the turn has settled (nothing busy, page text stable for 6 s, cap 90 s), and
   records what the customer sees: stage text, form field values, staged details. "The answer could not be displayed"
-  is counted as a platform error.
+  is counted as a platform error. The stage shows only the latest answer, so an answer identical to the previous one
+  is recognised by the new turn on the turn rail, not counted as a missing answer.
 - **Simulated customer**: an LLM playing the persona; the opening is sent verbatim, then up to 8 customer turns.
   Date placeholders (`{tomorrow}`, `{in_2_days}`, `{next_week_monday}`, ...) resolve to real Dubai dates;
   `{ref:<id>}` is the reference an earlier scenario produced.
@@ -352,7 +464,44 @@ day-to-day operations: [docs/runbook.md](docs/runbook.md).
   customer an SMS or WhatsApp confirmation once the team confirms.
 - **Environments and contract tests**: a staging gateway, and the CRM adapter tested against the vendor's sandbox in CI.
 
-<!-- PLATFORM NOTES -->
+## Where I hit the platform's limits
+
+Notes for the product team, from building this one deployment. Each one cost time on this task and would recur on
+every customer deployment.
+
+1. **No first-class HTTP action or MCP server URL.** Connections are a catalog. A custom REST endpoint is integrated by
+   the Builder writing TypeScript into the agent's own server (`palmline-gateway.tools.ts`, the tool registry, a
+   discovery policy, tests). It works and it is tested, but the owner never sees that code: there is no code view, diff
+   or export, so headers, timeouts and retries can only be checked by asking the Builder. For forward-deployed work I
+   would want a read-only code view per change, and a typed "HTTP tool" form (URL, method, JSON schema, secret header,
+   timeout) that compiles to the same code.
+2. **Secrets.** Configure > Environment stores the key in a plain text field that shows the value again when you open
+   it, and it is labelled "preview runtime" although the published agent reads it too (the published agent submitted
+   PL-XGDM76 with it). Write-only masked secrets, separate preview and production values, and a line saying which
+   runtimes read them would remove the guesswork. I rotated the key after seeing it echoed.
+3. **A rendering error dead-ends the chat.** On GPT-6 Luna the model sometimes updated a surface without a `surfaceId`;
+   the update went to an empty target and the customer saw "The answer could not be displayed. Please try again.", in
+   one case after the gateway had already created the request. A prompt rule did not fix it, a code fallback to the
+   active surface did. This belongs in the platform: default to the active surface, or validate the tool arguments and
+   let the model retry, instead of losing the turn.
+4. **No per-call idempotency identity.** Tools get a server-derived conversation id, which helps, but there is no id per
+   tool call. A stable `tool_call_id` header on every outgoing request would let any customer API deduplicate retries
+   without inventing a natural key, as this gateway had to.
+5. **Builder sessions stop mid-change.** Two long change sets stopped half-way ("The response was interrupted before it
+   finished", and a "checkpoint" stop with files edited but no build run) and needed a "continue" message. It also paused
+   for a design review in the middle of a request that asked for the whole flow. The credit balance went from 1,000 to
+   540 over the first two Builder change sets and stayed at 540 through the third, with both the Builder and the agent
+   on GPT-6 Luna; nothing in the UI said what was charged or why.
+6. **No conversation API for evals.** To test the published agent the way a customer uses it I drove the web UI with
+   Playwright: find the composer (its aria-label is translated after an Arabic message), wait for the page to settle,
+   read surfaces as text. A "send message, get transcript and tool calls" endpoint, or a test mode, would make eval
+   suites like this one cheap enough to run on every change.
+7. **UI mechanics leak into the conversation.** The generated instructions taught the model about staging, the composer
+   and drafts, and it repeated that to customers ("tap a card to stage it", "the gateway reported..."); a summary card
+   showed raw markdown (`**PL-9T0HRR**`). Keeping UI-mechanics guidance out of the customer-facing voice by default and
+   stripping markdown in surfaces would fix this for every agent, not one at a time.
+8. **Luna pricing message.** The docs say GPT-6 Luna is always free; the Builder told me it could not promise that model
+   calls are free. It is the first question a customer asks.
 
 ## Repository layout
 
@@ -369,6 +518,7 @@ gateway/            request gateway Worker
 crm/                CRM sandbox Worker (API, fault injection, public board)
 test/               vitest suites (workerd + D1 + the real CRM Worker)
 scripts/            dev runner, deploy, secrets, live e2e
+agent/              agent instructions and Builder briefs, v1-v3 (exported from Agentplace)
 evals/              conversation evals against the published agent (scenarios, runner, results)
-docs/               architecture diagram, runbook, live test report, task text
+docs/               architecture diagram, agent screenshots, runbook, live test report, task text
 ```
