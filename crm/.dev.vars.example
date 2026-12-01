@@ -1,0 +1,3 @@
+# Local development only. Copy to crm/.dev.vars (npm run dev does it for you). Dummy values.
+CRM_API_KEY=dev-crm-key
+ADMIN_TOKEN=dev-admin-token

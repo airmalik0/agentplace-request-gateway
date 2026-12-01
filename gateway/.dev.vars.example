@@ -1,0 +1,5 @@
+# Local development only. Copy to gateway/.dev.vars (npm run dev does it for you). Dummy values.
+GATEWAY_API_KEY=dev-gateway-key
+OPS_TOKEN=dev-ops-token
+CRM_API_KEY=dev-crm-key
+CRM_BASE_URL=http://127.0.0.1:8788
