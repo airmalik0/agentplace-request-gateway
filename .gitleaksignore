@@ -1,0 +1,3 @@
+# False positives: dummy local-development values (dev-gateway-key, dev-admin-token) in README curl examples
+9eb57b18372d7e8a1e18c6d49e535d3334019eab:README.md:curl-auth-header:241
+9eb57b18372d7e8a1e18c6d49e535d3334019eab:README.md:curl-auth-header:244

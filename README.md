@@ -237,11 +237,13 @@ with `wrangler dev`; the gateway calls the local CRM over HTTP. Without Node: `d
 same ports, published on localhost only).
 
 ```bash
+# Dummy local values from gateway/.dev.vars.example and crm/.dev.vars.example
+KEY=dev-gateway-key; ADMIN=dev-admin-token
 D=$(date -v+2d +%Y-%m-%d 2>/dev/null || date -d '+2 days' +%Y-%m-%d)
-curl -s -X POST localhost:8787/v1/service-requests -H 'Authorization: Bearer dev-gateway-key' \
+curl -s -X POST localhost:8787/v1/service-requests -H "Authorization: Bearer $KEY" \
   -H 'Content-Type: application/json' \
   -d "{\"service_id\":\"plumbing\",\"customer_name\":\"Omar\",\"phone\":\"050 123 4567\",\"preferred_date\":\"$D\",\"preferred_time\":\"12:00\"}"
-curl -s -X POST localhost:8788/admin/fault -H 'X-Admin-Token: dev-admin-token' -d '{"mode":"down","ttl_seconds":60}'
+curl -s -X POST localhost:8788/admin/fault -H "X-Admin-Token: $ADMIN" -d '{"mode":"down","ttl_seconds":60}'
 curl -s 'localhost:8787/__scheduled?cron=*+*+*+*+*'      # run the retry cron once
 ```
 
