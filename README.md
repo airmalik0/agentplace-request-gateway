@@ -265,7 +265,17 @@ npm run e2e:live    # live checks against the deployed URLs, prints a PASS/FAIL 
 
 ## Live test results
 
-<!-- LIVE RESULTS -->
+Last run: 2026-12-01, 12:14-12:17 UTC, against the deployed Workers: **25 checks, 25 passed**. Full table with
+request ids and a timestamped log: [docs/test-report.md](docs/test-report.md). Highlights:
+
+- Success: `201 created`, one lead on the CRM board.
+- Missing phone + past date: `422` with both errors in one answer.
+- Repeat, also with the phone as `050 322 0628` instead of `+971503220628`: `200 duplicate` with the original id; still one lead.
+- CRM down: `202 queued`; after recovery the request was delivered once, both by a manual drain and by the cron alone (~2 min).
+- Slow CRM (lead written, answer after 10 s): the 4 s timeout fired, the inline lookup found the lead, `201`, no duplicate.
+- Paused service: `409 service_unavailable` with 4 alternatives; accepted again after resume.
+- 10 identical requests in parallel: 1 created, 9 duplicates, 1 lead.
+- CRM 429 with `Retry-After: 300`: queued, next attempt scheduled 298 s later.
 
 ## Deploy
 
