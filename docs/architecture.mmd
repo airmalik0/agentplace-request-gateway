@@ -1,0 +1,38 @@
+%%{init: {"flowchart": {"wrappingWidth": 260, "nodeSpacing": 40, "rankSpacing": 60}}}%%
+flowchart LR
+  customer(["Customer<br/>(web chat)"])
+
+  subgraph agentplace["Agentplace (hosted agent builder)"]
+    agent["<b>Palmline agent</b><br/>LLM: GPT-6 Luna<br/>instructions + knowledge (services, prices, rules)<br/>decides: which service, what is missing, when to submit"]
+    tool["<b>Custom API tool</b><br/>POST /v1/service-requests<br/>flat JSON, Bearer key kept as a secret"]
+    agent -->|"tool call"| tool
+  end
+
+  subgraph ours["Our code: Cloudflare Workers + D1"]
+    gateway["<b>Request gateway</b><br/>auth · validation (all errors at once)<br/>dedupe key + Idempotency-Key<br/>store first, then deliver"]
+    db[("D1<br/>requests = outbox<br/>attempt log · breaker")]
+    cron["<b>Cron, every minute</b><br/>retries with backoff, 24 h,<br/>then dead letter"]
+    gateway <--> db
+    cron <--> db
+  end
+
+  subgraph external["External test service"]
+    crm["<b>Palmline CRM sandbox</b><br/>own API shape + validation<br/>no dedupe · fault injection<br/>public board of leads"]
+  end
+
+  ops(["Customer's ops team<br/>/ops API + runbook"])
+
+  customer <-->|"chat"| agent
+  tool -->|"HTTPS JSON"| gateway
+  gateway -->|"inline: 2 tries, 8 s budget<br/>circuit breaker"| crm
+  cron -->|"lookup by external_ref first,<br/>then create"| crm
+  ops --> gateway
+
+  subgraph quality["Where quality is checked"]
+    q1["Conversation evals<br/>in Agentplace"]
+    q2["82 tests: real workerd + D1<br/>+ the real CRM worker"]
+    q3["Live e2e script<br/>against deployed URLs"]
+  end
+  q1 -.-> agent
+  q2 -.-> gateway
+  q3 -.-> crm

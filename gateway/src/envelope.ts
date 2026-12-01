@@ -81,7 +81,7 @@ export function createdMessage(row: RequestRow, delivery: Delivery, now = Date.n
 
 export function duplicateMessage(row: RequestRow, differences: string[], now = Date.now()): string {
   const service = getService(row.service_id).name;
-  const base = `You already have a ${service} request for ${when(row, now)} under ${row.id}, so we did not create a second one.`;
+  const base = `${service} is already requested for ${when(row, now)} under ${row.id}, so we did not create a second one.`;
   return differences.length > 0
     ? `${base} We kept the details of the original request; our team can update them when they call.`
     : base;
