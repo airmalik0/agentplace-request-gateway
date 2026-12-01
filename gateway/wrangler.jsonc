@@ -1,0 +1,25 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  // Request gateway between the Agentplace agent (custom API tool) and the CRM.
+  "name": "palmline-gateway",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  // The CRM is an external system reached over public HTTPS, even though it is also a Worker on this account.
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  // Drains the outbox (retries) every minute.
+  "triggers": { "crons": ["* * * * *"] },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "palmline-gateway-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "CRM_BASE_URL": "https://palmline-crm.airmalik.workers.dev"
+  }
+  // Secrets (wrangler secret put): GATEWAY_API_KEY, OPS_TOKEN, CRM_API_KEY
+}

@@ -1,0 +1,35 @@
+{
+  "name": "palmline-request-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Request gateway between an Agentplace agent and an external CRM, plus a mock CRM to test against.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "db:migrate:local": "wrangler d1 migrations apply palmline-crm-db --local -c crm/wrangler.jsonc && wrangler d1 migrations apply palmline-gateway-db --local -c gateway/wrangler.jsonc",
+    "secrets": "bash scripts/secrets.sh",
+    "deploy": "bash scripts/deploy.sh",
+    "e2e:live": "bash scripts/e2e-live.sh"
+  },
+  "dependencies": {
+    "hono": "^4.13.23",
+    "libphonenumber-js": "^1.13.17",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@cloudflare/vitest-plugin": "1.8.5",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^5.9.3",
+    "vitest": "5.1.0",
+    "wrangler": "^4.169.1"
+  }
+}
