@@ -13,6 +13,8 @@ export interface TurnRecord {
   duration_ms?: number;
   timed_out?: boolean;
   no_visible_answer?: boolean;
+  /** Same text as the previous stage, but a new turn on the rail: the agent repeated itself. */
+  repeated_answer?: boolean;
   platform_error?: string | null;
 }
 

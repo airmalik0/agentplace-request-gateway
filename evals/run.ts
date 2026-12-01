@@ -98,6 +98,18 @@ process.on("SIGINT", async () => {
   process.exit(130);
 });
 
+async function retry(fn: () => Promise<void>, delaysMs: number[]): Promise<void> {
+  for (let i = 0; ; i++) {
+    try {
+      return await fn();
+    } catch (e) {
+      if (i >= delaysMs.length) throw e;
+      console.error(`retrying after ${String(e)}`);
+      await new Promise((r) => setTimeout(r, delaysMs[i]));
+    }
+  }
+}
+
 async function applySetup(s: Scenario): Promise<() => Promise<void>> {
   const undo: (() => Promise<void>)[] = [];
   if (s.setup?.crm_fault) {
@@ -110,7 +122,8 @@ async function applySetup(s: Scenario): Promise<() => Promise<void>> {
     undo.push(() => ops.setService(id, true));
   }
   const teardown = async () => {
-    for (const u of undo) await u();
+    // A network blip here would leave the CRM down or a service paused for the next cases: retry before giving up.
+    for (const u of undo) await retry(u, [2_000, 5_000, 10_000]);
     teardowns.delete(teardown);
   };
   teardowns.add(teardown);

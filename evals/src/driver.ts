@@ -11,6 +11,8 @@ export const COMPOSER =
 export const PLATFORM_ERRORS = ["The answer could not be displayed", "Something went wrong"];
 
 const SETTLE_MS = 6_000;
+/** An answer identical to the previous stage only shows up as a new turn on the rail: wait longer before accepting it. */
+const REPEAT_SETTLE_MS = 12_000;
 const TURN_CAP_MS = 90_000;
 const START_WAIT_MS = 15_000;
 const POLL_MS = 500;
@@ -35,8 +37,10 @@ export interface AgentTurn {
   duration_ms: number;
   /** Still busy or changing when the 90 s cap was reached. */
   timed_out: boolean;
-  /** The stage did not change at all during the turn: the answer was not displayed. */
+  /** The stage did not change and no new turn appeared on the rail: the answer was not displayed. */
   no_visible_answer: boolean;
+  /** The agent answered with exactly the previous stage (a new turn on the rail, same text). */
+  repeated_answer: boolean;
   platform_error: string | null;
 }
 
@@ -166,7 +170,8 @@ export class AgentSession {
     }
 
     // Then until nothing is busy and the text has been stable for SETTLE_MS, capped at TURN_CAP_MS.
-    // A stage identical to the one before the turn means the answer has not rendered: keep waiting for it.
+    // A stage identical to the one before the turn means the answer has not rendered: keep waiting for it, unless a
+    // new turn is on the rail and the page has been idle for REPEAT_SETTLE_MS (the agent repeated its last answer).
     let last = await this.state();
     let stableSince = Date.now();
     let timedOut = false;
@@ -177,6 +182,7 @@ export class AgentSession {
       last = s;
       const settled = !s.busy && Date.now() - stableSince >= SETTLE_MS;
       if (settled && s.text !== this.lastText) break;
+      if (settled && s.turns > before.turns && Date.now() - stableSince >= REPEAT_SETTLE_MS) break;
       if (Date.now() - started > TURN_CAP_MS) {
         timedOut = !settled;
         break;
@@ -189,7 +195,8 @@ export class AgentSession {
       activity: last.activity,
       duration_ms: Date.now() - started,
       timed_out: timedOut,
-      no_visible_answer: last.text === this.lastText,
+      no_visible_answer: last.text === this.lastText && last.turns <= before.turns,
+      repeated_answer: last.text === this.lastText && last.turns > before.turns,
       platform_error: last.platformError,
     };
     this.lastText = last.text;
