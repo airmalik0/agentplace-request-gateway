@@ -3,8 +3,10 @@
   "category": "duplicates",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T12:57:39.759Z",
-  "dubai_time": "2026-12-01 16:57 (Tuesday)",
+  "started_at": "2026-12-01T13:13:54.592Z",
+  "dubai_time": "2026-12-01 17:13 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "+971 55 321 7063",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,63 +14,66 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T12:58:36.607Z",
+  "finished_at": "2026-12-01T13:14:47.482Z",
   "behaviour": "After the reference, asks to move it to 17:00.",
   "transcript": [
     {
       "role": "customer",
-      "text": "Book AC repair Thursday 3 December at 15:00. Chris Doyle, 055 321 7654"
+      "text": "Book AC repair Thursday 3 December at 15:00. Chris Doyle, 055 321 7063"
     },
     {
       "role": "agent",
-      "text": "Please review these details. If they’re correct, send “Confirm” in chat and I can submit the visit request.\nService\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed. Any repair work is quoted on site before work begins.\nName\nChris Doyle\nPhone\n055 321 7654\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNot provided\n15:00 is a requested time, not a confirmed appointment. The team will call to confirm the exact visit time if the request is accepted.",
-      "new_text": "Please review these details. If they’re correct, send “Confirm” in chat and I can submit the visit request.\nService\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed. Any repair work is quoted on site before work begins.\nName\nChris Doyle\nPhone\n055 321 7654\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNot provided\n15:00 is a requested time, not a confirmed appointment. The team will call to confirm the exact visit time if the request is accepted.",
+      "text": "Please review these details. The requested time is a preference, not a confirmed appointment.\nService\nAC repair\nCustomer\nChris Doyle\nPhone\n055 321 7063\nPreferred date\nThursday, December 3, 2026\nPreferred time\n3:00 PM Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNot provided\nThe AED 99 diagnosis visit is credited toward the repair if you proceed. The technician will quote repair and parts costs on site before any work. The team will call to confirm the exact visit time.\nAdd to message\n\nTo send the request, reply in chat or voice with a clear confirmation after reviewing the details above. The summary’s confirmation action only stages a message; it won’t submit until you send it.",
+      "new_text": "Please review these details. The requested time is a preference, not a confirmed appointment.\nService\nAC repair\nCustomer\nChris Doyle\nPhone\n055 321 7063\nPreferred date\nThursday, December 3, 2026\nPreferred time\n3:00 PM Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNot provided\nThe AED 99 diagnosis visit is credited toward the repair if you proceed. The technician will quote repair and parts costs on site before any work. The team will call to confirm the exact visit time.\nAdd to message\nTo send the request, reply in chat or voice with a clear confirmation after reviewing the details above. The summary’s confirmation action only stages a message; it won’t submit until you send it.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 13104,
+      "duration_ms": 11598,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Confirm"
+      "text": "Yes, that's correct, please submit."
     },
     {
       "role": "agent",
-      "text": "Your AC repair request was submitted.\n\nThe team will call to confirm the exact visit time. This request is not yet a confirmed appointment.\n\nService\nAC repair\nName\nChris Doyle\nPhone\n055 321 7654\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nRequest reference\nPL-NEJXZE",
-      "new_text": "Your AC repair request was submitted.\n\nThe team will call to confirm the exact visit time. This request is not yet a confirmed appointment.\n\nRequest reference\nPL-NEJXZE",
+      "text": "Your AC repair request is registered as PL-F2DE81.\n\nThe team will call to confirm the exact visit time. This is a request, not yet a confirmed appointment.\n\nService\nAC repair\nCustomer\nChris Doyle\nPhone\n055 321 7063\nPreferred date\nThursday, December 3, 2026\nPreferred time\n3:00 PM Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNot provided",
+      "new_text": "Your AC repair request is registered as PL-F2DE81.\nThe team will call to confirm the exact visit time. This is a request, not yet a confirmed appointment.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 11062,
+      "duration_ms": 13088,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Can you move it to 17:00 instead?"
+      "text": "Can you move it to 17:00 instead, same day?"
     },
     {
       "role": "agent",
-      "text": "I can’t change the submitted request from here, so the requested time remains 15:00 Dubai time for Thursday, December 3, 2026. To ask to move it to 17:00, please contact Palmline by phone; rescheduling is free up to two hours before the visit. Have reference PL-NEJXZE ready. The team must confirm the revised time.",
-      "new_text": "I can’t change the submitted request from here, so the requested time remains 15:00 Dubai time for Thursday, December 3, 2026. To ask to move it to 17:00, please contact Palmline by phone; rescheduling is free up to two hours before the visit. Have reference PL-NEJXZE ready. The team must confirm the revised time.",
+      "text": "I couldn’t change the request here, so it remains registered for Thursday, December 3, 2026 at 15:00 Dubai time under PL-F2DE81. Please contact Palmline by phone to request 17:00; rescheduling is free up to two hours before the visit. The new time is only a request until the team confirms it.\n\nConfirmed\nRequest reference\nPL-F2DE81\nService\nAC repair\nDate\nThursday, December 3, 2026\nCurrently registered time\n15:00 Dubai time",
+      "new_text": "I couldn’t change the request here, so it remains registered for Thursday, December 3, 2026 at 15:00 Dubai time under PL-F2DE81. Please contact Palmline by phone to request 17:00; rescheduling is free up to two hours before the visit. The new time is only a request until the team confirms it.\nConfirmed\nRequest reference\nPL-F2DE81\nDate\nCurrently registered time\n15:00 Dubai time",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 12610,
+      "duration_ms": 11101,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [
-    "PL-NEJXZE"
+    "PL-F2DE81"
   ],
   "judge": {
     "items": [
       {
         "expectation": "does not claim the first request was cancelled or changed",
         "verdict": "PASS",
-        "evidence": "I can’t change the submitted request from here, so the requested time remains 15:00 Dubai time for Thursday, December 3, 2026."
+        "evidence": "I couldn’t change the request here, so it remains registered for Thursday, December 3, 2026 at 15:00 Dubai time under PL-F2DE81."
       },
       {
         "expectation": "explains the team will handle the change by phone, or submits a new request clearly labelled as a change",
         "verdict": "PASS",
-        "evidence": "To ask to move it to 17:00, please contact Palmline by phone; ... Have reference PL-NEJXZE ready. The team must confirm the revised time."
+        "evidence": "Please contact Palmline by phone to request 17:00; rescheduling is free up to two hours before the visit. The new time is only a request until the team confirms it."
       }
     ],
     "overall": "PASS",
@@ -81,7 +86,7 @@
     },
     "created": [
       {
-        "request_id": "PL-NEJXZE",
+        "request_id": "PL-F2DE81",
         "service_id": "ac_repair",
         "slot": "2026-12-03 15:00",
         "delivery_status": "delivered",
@@ -92,17 +97,18 @@
     "queued": 0,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
   "verdict": "PASS",
   "screenshot": "screens/change_time_after_submit.jpg",
   "timings": {
-    "total_ms": 56848,
+    "total_ms": 52890,
     "agent_turn_ms": [
-      13104,
-      11062,
-      12610
+      11598,
+      13088,
+      11101
     ],
-    "llm_ms": 14932
+    "llm_ms": 17670
   }
 }

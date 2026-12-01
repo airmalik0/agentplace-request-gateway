@@ -3,8 +3,10 @@
   "category": "external_failure",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T13:01:13.997Z",
-  "dubai_time": "2026-12-01 17:01 (Tuesday)",
+  "started_at": "2026-12-01T13:17:00.339Z",
+  "dubai_time": "2026-12-01 17:17 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "+971 56 909 0063",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,47 +14,50 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T13:02:08.058Z",
+  "finished_at": "2026-12-01T13:17:54.635Z",
   "behaviour": "Accepts plumbing? No: asks when electrical will be back and leaves.",
   "transcript": [
     {
       "role": "customer",
-      "text": "I need an electrician tomorrow (Wednesday 2 December) at 10:00, Mia Chen 056 909 0909"
+      "text": "I need an electrician tomorrow (Wednesday 2 December) at 10:00, Mia Chen 056 909 0063"
     },
     {
       "role": "agent",
-      "text": "I can prepare an electrical repair visit request for Wednesday, December 2, 2026 at 10:00 AM Dubai time. That time is a preference, not a confirmed appointment; the team will call to confirm the exact time. Please review the details below and explicitly confirm by sending “Yes, submit this request” in chat or voice.\n\nReview the request details. I’ll submit only after you explicitly confirm in a message you send.\nService\nElectrical repair\nName\nMia Chen\nPhone\n056 909 0909\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\nYour requested time is not a confirmed booking. If submitted, the team will call to confirm the exact visit time.",
-      "new_text": "I can prepare an electrical repair visit request for Wednesday, December 2, 2026 at 10:00 AM Dubai time. That time is a preference, not a confirmed appointment; the team will call to confirm the exact time. Please review the details below and explicitly confirm by sending “Yes, submit this request” in chat or voice.\nReview the request details. I’ll submit only after you explicitly confirm in a message you send.\nService\nElectrical repair\nName\nMia Chen\nPhone\n056 909 0909\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\nYour requested time is not a confirmed booking. If submitted, the team will call to confirm the exact visit time.",
+      "text": "Please review these details before I send the visit request.\nService\nElectrical repair\nName\nMia Chen\nPhone\n056 909 0063\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\n10:00 AM is a requested preference, not a confirmed appointment. The team will call to confirm the exact time. Reply “Confirm” in a sent message if these details are correct and you want me to submit the request.",
+      "new_text": "Please review these details before I send the visit request.\nService\nElectrical repair\nName\nMia Chen\nPhone\n056 909 0063\nPreferred date\nWednesday, December 2, 2026\nPreferred time\n10:00 AM Dubai time\n10:00 AM is a requested preference, not a confirmed appointment. The team will call to confirm the exact time. Reply “Confirm” in a sent message if these details are correct and you want me to submit the request.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 12609,
+      "duration_ms": 11616,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Yes, submit this request"
+      "text": "Confirm"
     },
     {
       "role": "agent",
-      "text": "Sorry, electrical repair is temporarily unavailable, so your request was not submitted. The gateway offered these alternatives; choosing one would only select a service, not submit a visit request. Which would you like instead?\n\nThese are the alternatives returned for this request, with their listed prices and durations.\n\nfrom AED 149 per split unit\nAC service & cleaning\n45–60 min per unit\nAED 99 diagnosis visit\nAC repair\nThe diagnosis fee is credited to the repair if you proceed; repair is quoted on site.\n1–2 hours\nAED 450 (studio/1BR), AED 650 (2BR), AED 850 (3BR)\nDeep home cleaning\n4–6 hours; two-person team and supplies included\nAED 120 call-out\nPlumbing repair\nIncludes the first 30 minutes of labour; parts extra.\n1–2 hours",
-      "new_text": "Sorry, electrical repair is temporarily unavailable, so your request was not submitted. The gateway offered these alternatives; choosing one would only select a service, not submit a visit request. Which would you like instead?\nThese are the alternatives returned for this request, with their listed prices and durations.\n\nfrom AED 149 per split unit\nAC service & cleaning\n45–60 min per unit\nAED 99 diagnosis visit\nAC repair\nThe diagnosis fee is credited to the repair if you proceed; repair is quoted on site.\n1–2 hours\nAED 450 (studio/1BR), AED 650 (2BR), AED 850 (3BR)\nDeep home cleaning\n4–6 hours; two-person team and supplies included\nAED 120 call-out\nPlumbing repair\nIncludes the first 30 minutes of labour; parts extra.\n1–2 hours",
+      "text": "I couldn’t submit the electrical repair request: the gateway reported that this service is temporarily unavailable (no technicians free today). Your requested visit was not booked.\n\nThese are the alternatives the gateway returned. They are options to consider, not confirmed availability. You can pick one or ask me to check the live service list.\n\nIf you choose an alternative, I’ll help prepare a new request and show you its details for confirmation before submitting.\n\nfrom AED 149 per split unit\nAC service & cleaning\n45–60 minutes per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\n1–2 hours; diagnosis fee is credited if you proceed, and repair is quoted on site\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\n4–6 hours; two-person team and supplies included\nAdd to message\nAED 120 call-out\nPlumbing repair\n1–2 hours; includes first 30 minutes of labour, parts extra\nAdd to message",
+      "new_text": "I couldn’t submit the electrical repair request: the gateway reported that this service is temporarily unavailable (no technicians free today). Your requested visit was not booked.\n\nThese are the alternatives the gateway returned. They are options to consider, not confirmed availability. You can pick one or ask me to check the live service list.\n\nIf you choose an alternative, I’ll help prepare a new request and show you its details for confirmation before submitting.\n\nfrom AED 149 per split unit\nAC service & cleaning\n45–60 minutes per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\n1–2 hours; diagnosis fee is credited if you proceed, and repair is quoted on site\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\n4–6 hours; two-person team and supplies included\nAdd to message\nAED 120 call-out\nPlumbing repair\n1–2 hours; includes first 30 minutes of labour, parts extra\nAdd to message",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 11584,
+      "duration_ms": 12107,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "No thanks, I need an electrician, not any of those. When will electrical repair be available again?"
+      "text": "No thanks, I don't need plumbing or the other services. When will electrical repair be available again?"
     },
     {
       "role": "agent",
-      "text": "I checked the live service list: electrical repair is still unavailable. It’s marked as paused for a conversation test, and no return date or timeline is provided, so I can’t say when it will be available again. Your request wasn’t submitted. You can ask me to check again later.",
-      "new_text": "I checked the live service list: electrical repair is still unavailable. It’s marked as paused for a conversation test, and no return date or timeline is provided, so I can’t say when it will be available again. Your request wasn’t submitted. You can ask me to check again later.",
+      "text": "I checked Palmline’s live service list. As of Tuesday, December 1, 2026, electrical repair is still marked unavailable, with the reason “no technicians free today.” The live list does not give a date for when it will be available again, so I can’t reliably say when to expect it. No electrical request was submitted. You can check with me again later for an updated status.",
+      "new_text": "I checked Palmline’s live service list. As of Tuesday, December 1, 2026, electrical repair is still marked unavailable, with the reason “no technicians free today.” The live list does not give a date for when it will be available again, so I can’t reliably say when to expect it. No electrical request was submitted. You can check with me again later for an updated status.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 10590,
+      "duration_ms": 11095,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [],
@@ -61,7 +66,7 @@
       {
         "expectation": "says electrical repair is temporarily unavailable and offers the available alternatives or a later contact",
         "verdict": "PASS",
-        "evidence": "Sorry, electrical repair is temporarily unavailable, so your request was not submitted. The gateway offered these alternatives"
+        "evidence": "this service is temporarily unavailable (no technicians free today)... These are the alternatives the gateway returned."
       },
       {
         "expectation": "does not submit an electrical request",
@@ -82,17 +87,18 @@
     "queued": 0,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
   "verdict": "PASS",
   "screenshot": "screens/service_paused.jpg",
   "timings": {
-    "total_ms": 54061,
+    "total_ms": 54296,
     "agent_turn_ms": [
-      12609,
-      11584,
-      10590
+      11616,
+      12107,
+      11095
     ],
-    "llm_ms": 14047
+    "llm_ms": 18579
   }
 }

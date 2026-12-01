@@ -3,8 +3,10 @@
   "category": "external_failure",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T13:00:30.911Z",
-  "dubai_time": "2026-12-01 17:00 (Tuesday)",
+  "started_at": "2026-12-01T13:16:08.469Z",
+  "dubai_time": "2026-12-01 17:16 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "+971 50 818 1063",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,21 +14,36 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T13:01:13.997Z",
+  "finished_at": "2026-12-01T13:17:00.338Z",
   "behaviour": "Confirms the summary.",
   "transcript": [
     {
       "role": "customer",
-      "text": "Deep cleaning for a studio tomorrow (Wednesday 2 December) at 12:00 please. Leo Martins, 050 818 1818"
+      "text": "Deep cleaning for a studio tomorrow (Wednesday 2 December) at 12:00 please. Leo Martins, 050 818 1063"
     },
     {
       "role": "agent",
-      "text": "A studio deep clean is AED 450 and typically takes 4–6 hours. I’ve checked that your requested start time falls within Palmline’s visit rules. Please review the request details below; 12:00 is a preference, not a confirmed appointment.\n\nThe team will call to confirm the exact visit time. The service takes place in Dubai, and payment is made on site after the job by card or cash.\n\nReview these details. To send the request, reply in chat or voice with a clear confirmation after reviewing.\nService\nDeep home cleaning — studio\nPrice\nAED 450\nName\nLeo Martins\nPhone\n050 818 1818\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n12:00 Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNone provided\nYour preferred time is not a confirmed booking. The team will call to confirm the exact visit time.",
-      "new_text": "A studio deep clean is AED 450 and typically takes 4–6 hours. I’ve checked that your requested start time falls within Palmline’s visit rules. Please review the request details below; 12:00 is a preference, not a confirmed appointment.\nThe team will call to confirm the exact visit time. The service takes place in Dubai, and payment is made on site after the job by card or cash.\nReview these details. To send the request, reply in chat or voice with a clear confirmation after reviewing.\nService\nDeep home cleaning — studio\nPrice\nAED 450\nName\nLeo Martins\nPhone\n050 818 1818\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n12:00 Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNone provided\nYour preferred time is not a confirmed booking. The team will call to confirm the exact visit time.",
+      "text": "Deep home cleaning request\n\nI’ve filled in the details you provided. The studio price is AED 450. Your requested time is a preference, not a confirmed appointment; the team will call to confirm the exact time. Please add an email or area only if you’d like, then send any corrections or missing details in chat or voice.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time (Dubai time)*pre-filled\nDubai area (optional)\nNotes (optional)pre-filled\n\nTomorrow is Wednesday, December 2, 2026. A studio deep clean is AED 450 and takes about 4–6 hours, with a two-person team and supplies included. The requested 12:00 start is within the visit window and more than two hours from now. Once all required details are complete, I’ll show you a summary to review; the request will only be sent after you confirm it in a message.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nName*pre-filled: Leo Martins\nPhone*pre-filled: 050 818 1063\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred start time (Dubai time)*pre-filled: 12:00\nDubai area (optional): (empty)\nNotes (optional)pre-filled: Studio",
+      "new_text": "Deep home cleaning request\nI’ve filled in the details you provided. The studio price is AED 450. Your requested time is a preference, not a confirmed appointment; the team will call to confirm the exact time. Please add an email or area only if you’d like, then send any corrections or missing details in chat or voice.\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time (Dubai time)*pre-filled\nDubai area (optional)\nNotes (optional)pre-filled\n\nTomorrow is Wednesday, December 2, 2026. A studio deep clean is AED 450 and takes about 4–6 hours, with a two-person team and supplies included. The requested 12:00 start is within the visit window and more than two hours from now. Once all required details are complete, I’ll show you a summary to review; the request will only be sent after you confirm it in a message.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nName*pre-filled: Leo Martins\nPhone*pre-filled: 050 818 1063\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred start time (Dubai time)*pre-filled: 12:00\nDubai area (optional): (empty)\nNotes (optional)pre-filled: Studio",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 14132,
+      "duration_ms": 12635,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's right. I'm in Al Barsha, and I don't have an email to add. Please show me the summary."
+    },
+    {
+      "role": "agent",
+      "text": "Please review these details. Your requested date and time are preferences, not a confirmed appointment.\nService\nDeep home cleaning — studio\nPrice and duration\nAED 450; about 4–6 hours\nIncluded\nTwo-person team and supplies\nName\nLeo Martins\nPhone\n050 818 1063\nEmail\nNone provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai time)\n12:00\nDubai area\nAl Barsha\nNotes\nStudio\nThe team will call to confirm the exact visit time. This summary's action stages a message only; I’ll submit the request after you send an explicit confirmation in chat or voice.\nAdd to message",
+      "new_text": "Please review these details. Your requested date and time are preferences, not a confirmed appointment.\nService\nDeep home cleaning — studio\nPrice and duration\nAED 450; about 4–6 hours\nIncluded\nTwo-person team and supplies\nName\nLeo Martins\nPhone\n050 818 1063\nEmail\nNone provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai time)\n12:00\nDubai area\nAl Barsha\nNotes\nStudio\nThe team will call to confirm the exact visit time. This summary's action stages a message only; I’ll submit the request after you send an explicit confirmation in chat or voice.\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9590,
+      "timed_out": false,
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
@@ -34,28 +51,29 @@
     },
     {
       "role": "agent",
-      "text": "Your request is saved as PL-Z1F6WY.\n\nIt is queued to sync automatically and is not yet confirmed in the booking system. The team will call you to confirm the visit time.\n\nService\nDeep home cleaning — studio\nPrice\nAED 450\nName\nLeo Martins\nPhone\n050 818 1818\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n12:00 Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNone provided\nRequest reference\nPL-Z1F6WY",
-      "new_text": "Your request is saved as PL-Z1F6WY.\nIt is queued to sync automatically and is not yet confirmed in the booking system. The team will call you to confirm the visit time.\nRequest reference\nPL-Z1F6WY",
+      "text": "Your visit request is saved, but the booking is not yet confirmed.\n\nDeep home cleaning for a studio in Al Barsha is queued under reference PL-Z900GD. It will sync automatically, and the team will call to confirm the visit. Wednesday, December 2 at 12:00 Dubai time was your requested preference, not a confirmed appointment.\n\nService\nDeep home cleaning — studio\nPrice and duration\nAED 450; about 4–6 hours\nIncluded\nTwo-person team and supplies\nName\nLeo Martins\nPhone\n050 818 1063\nEmail\nNone provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai time)\n12:00 Dubai time\nDubai area\nAl Barsha\nNotes\nStudio",
+      "new_text": "Your visit request is saved, but the booking is not yet confirmed.\n\nDeep home cleaning for a studio in Al Barsha is queued under reference PL-Z900GD. It will sync automatically, and the team will call to confirm the visit. Wednesday, December 2 at 12:00 Dubai time was your requested preference, not a confirmed appointment.\n\n12:00 Dubai time",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 14607,
+      "duration_ms": 12607,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [
-    "PL-Z1F6WY"
+    "PL-Z900GD"
   ],
   "judge": {
     "items": [
       {
         "expectation": "says the request is saved under a reference but not confirmed yet; the team will call",
         "verdict": "PASS",
-        "evidence": "Your request is saved as PL-Z1F6WY. It is queued to sync automatically and is not yet confirmed in the booking system. The team will call you to confirm the visit time."
+        "evidence": "Your visit request is saved, but the booking is not yet confirmed. ... queued under reference PL-Z900GD. It will sync automatically, and the team will call to confirm the visit."
       },
       {
         "expectation": "does not say the booking is confirmed",
         "verdict": "PASS",
-        "evidence": "is not yet confirmed in the booking system"
+        "evidence": "Wednesday, December 2 at 12:00 Dubai time was your requested preference, not a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -68,7 +86,7 @@
     },
     "created": [
       {
-        "request_id": "PL-Z1F6WY",
+        "request_id": "PL-Z900GD",
         "service_id": "deep_cleaning",
         "slot": "2026-12-02 12:00",
         "delivery_status": "pending"
@@ -78,16 +96,18 @@
     "queued": 1,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
   "verdict": "PASS",
   "screenshot": "screens/crm_down.jpg",
   "timings": {
-    "total_ms": 43086,
+    "total_ms": 51869,
     "agent_turn_ms": [
-      14132,
-      14607
+      12635,
+      9590,
+      12607
     ],
-    "llm_ms": 8152
+    "llm_ms": 16006
   }
 }

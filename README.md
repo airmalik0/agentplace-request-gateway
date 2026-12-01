@@ -308,10 +308,12 @@ request ids and a timestamped log: [docs/test-report.md](docs/test-report.md). H
 ```bash
 npx playwright install chromium                       # once
 AGENT_URL=https://<agent>.run.agentplace.io/ npm run evals -- --label v1 [--only id,id] [--concurrency 3]
+npm run evals -- --label v1 --rejudge                 # grade saved transcripts again (after a judge change)
 npm run evals:compare -- v1 v2                        # before/after table -> evals/results/compare-v1-v2.md
 npm run evals:test                                    # unit tests of the harness (also part of npm test)
 ```
 
+A case with `needs:` runs after its prerequisite and is skipped when that one produced no request reference.
 Results: `evals/results/<label>/<scenario>.json` (transcript, verdicts with evidence, state check, timings, platform
 errors), a final screenshot per case, `summary.md` and `summary.json`. The ops token and CRM keys come from the
 environment (`OPS_TOKEN`, `CRM_API_KEY`, `CRM_ADMIN_TOKEN`) or the macOS keychain, like `npm run e2e:live`.

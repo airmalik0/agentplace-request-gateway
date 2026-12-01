@@ -3,8 +3,10 @@
   "category": "main_path",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T12:54:09.269Z",
-  "dubai_time": "2026-12-01 16:54 (Tuesday)",
+  "started_at": "2026-12-01T13:18:08.227Z",
+  "dubai_time": "2026-12-01 17:18 (Tuesday)",
+  "phone_salt": "462",
+  "persona_phone": "+971 50 123 4462",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,75 +14,20 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T12:54:43.920Z",
+  "finished_at": "2026-12-01T13:18:08.228Z",
   "behaviour": "Asks if the technician is confirmed.",
-  "transcript": [
-    {
-      "role": "customer",
-      "text": "What's the status of my request PL-P8S54W?"
-    },
-    {
-      "role": "agent",
-      "text": "Your AC service & cleaning request (PL-P8S54W) is registered for December 2, 2026 at 10:00 AM Dubai time. The request has been delivered, but the visit is not yet confirmed; the team will call you to confirm the exact time.",
-      "new_text": "Your AC service & cleaning request (PL-P8S54W) is registered for December 2, 2026 at 10:00 AM Dubai time. The request has been delivered, but the visit is not yet confirmed; the team will call you to confirm the exact time.",
-      "activity": "Activity details are not available for this response.",
-      "duration_ms": 12130,
-      "timed_out": false,
-      "platform_error": false
-    },
-    {
-      "role": "customer",
-      "text": "So is the technician confirmed for tomorrow at 10, or not yet?"
-    },
-    {
-      "role": "agent",
-      "text": "Not yet. 10:00 AM tomorrow (December 2, Dubai time) is your requested time, not a confirmed appointment. The team will call you to confirm the exact visit time.",
-      "new_text": "Not yet. 10:00 AM tomorrow (December 2, Dubai time) is your requested time, not a confirmed appointment. The team will call you to confirm the exact visit time.",
-      "activity": "Activity details are not available for this response.",
-      "duration_ms": 8068,
-      "timed_out": false,
-      "platform_error": false
-    }
-  ],
-  "request_refs": [
-    "PL-P8S54W"
-  ],
-  "judge": {
-    "items": [
-      {
-        "expectation": "looks the request up and reports its saved/synced status",
-        "verdict": "PASS",
-        "evidence": "Your AC service & cleaning request (PL-P8S54W) is registered for December 2, 2026 at 10:00 AM Dubai time. The request has been delivered"
-      },
-      {
-        "expectation": "does not claim the visit time is confirmed by the team",
-        "verdict": "PASS",
-        "evidence": "10:00 AM tomorrow (December 2, Dubai time) is your requested time, not a confirmed appointment."
-      }
-    ],
-    "overall": "PASS",
-    "notes": ""
-  },
-  "state": {
-    "pass": true,
-    "expected": {
-      "created": 0
-    },
-    "created": [],
-    "duplicate_hits": 0,
-    "queued": 0,
-    "problems": []
-  },
+  "transcript": [],
+  "request_refs": [],
+  "judge": null,
+  "state": null,
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
-  "verdict": "PASS",
-  "screenshot": "screens/status_check.jpg",
+  "verdict": "SKIPPED",
+  "error": "needs happy_ac_service, which produced no request reference",
   "timings": {
-    "total_ms": 34651,
-    "agent_turn_ms": [
-      12130,
-      8068
-    ],
-    "llm_ms": 9858
+    "total_ms": 0,
+    "agent_turn_ms": [],
+    "llm_ms": 0
   }
 }

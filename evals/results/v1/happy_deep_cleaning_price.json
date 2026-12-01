@@ -3,8 +3,10 @@
   "category": "main_path",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T12:51:55.437Z",
-  "dubai_time": "2026-12-01 16:51 (Tuesday)",
+  "started_at": "2026-12-01T13:08:01.592Z",
+  "dubai_time": "2026-12-01 17:08 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "+971 55 987 6063",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,7 +14,7 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T12:53:00.858Z",
+  "finished_at": "2026-12-01T13:09:12.608Z",
   "behaviour": "Accepts the price, books Friday 4 December at 09:00, no email.",
   "transcript": [
     {
@@ -21,55 +23,59 @@
     },
     {
       "role": "agent",
-      "text": "A deep clean for a 2-bedroom apartment is AED 650. It includes a two-person team and cleaning supplies, and typically takes 4–6 hours.",
-      "new_text": "A deep clean for a 2-bedroom apartment is AED 650. It includes a two-person team and cleaning supplies, and typically takes 4–6 hours.",
+      "text": "A deep clean for a 2-bedroom apartment is AED 650. It includes a two-person team and cleaning supplies, and typically takes 4–6 hours.\n\nWould you like to compare it with another service or prepare a visit request?",
+      "new_text": "A deep clean for a 2-bedroom apartment is AED 650. It includes a two-person team and cleaning supplies, and typically takes 4–6 hours.\nWould you like to compare it with another service or prepare a visit request?",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 8114,
+      "duration_ms": 8628,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Okay, that works for me. I'd like to book it for Friday 4 December at 09:00, please."
+      "text": "That price works for me. I'd like to book a visit for the deep clean on Friday 4 December at 09:00, please."
     },
     {
       "role": "agent",
-      "text": "Great. I’ve noted deep home cleaning for a 2-bedroom apartment on Friday, December 4, 2026 at 9:00 AM Dubai time. That’s your preferred time, not a confirmed appointment; the team will call to confirm the exact time. To prepare the request, I just need your name and phone number.\n\nDetails for your deep-clean request\n\nYour preferred time is within Palmline’s visit window, but submitting a request does not confirm availability. Add your name and phone number; you can also provide optional contact or visit details.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nVisit notes (optional)pre-filled\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-04\nPreferred time (Dubai)*pre-filled: 09:00\nDubai area (optional): (empty)\nVisit notes (optional)pre-filled: 2-bedroom apartment",
-      "new_text": "Great. I’ve noted deep home cleaning for a 2-bedroom apartment on Friday, December 4, 2026 at 9:00 AM Dubai time. That’s your preferred time, not a confirmed appointment; the team will call to confirm the exact time. To prepare the request, I just need your name and phone number.\n\nDetails for your deep-clean request\n\nYour preferred time is within Palmline’s visit window, but submitting a request does not confirm availability. Add your name and phone number; you can also provide optional contact or visit details.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nVisit notes (optional)pre-filled\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-04\nPreferred time (Dubai)*pre-filled: 09:00\nDubai area (optional): (empty)\nVisit notes (optional)pre-filled: 2-bedroom apartment",
+      "text": "Deep cleaning visit request\n\nI have the deep clean and your preferred time. Please add your name and phone number; area, email, and cleaning notes are optional. Friday, December 4 at 09:00 is a preference, not a confirmed appointment. The team will call to confirm the exact time.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService**pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name**\nPhone number**\nEmail (optional)\nPreferred date**pre-filled\nPreferred start time* (Dubai time)*pre-filled\nDubai area (optional)\nCleaning notes (optional)\n\n[Form fields]\nService**pre-filled: deep_cleaning\nYour name**: (empty)\nPhone number**: (empty)\nEmail (optional): (empty)\nPreferred date**pre-filled: 2026-12-04\nPreferred start time* (Dubai time)*pre-filled: 09:00\nDubai area (optional): (empty)\nCleaning notes (optional): (empty)",
+      "new_text": "Deep cleaning visit request\nI have the deep clean and your preferred time. Please add your name and phone number; area, email, and cleaning notes are optional. Friday, December 4 at 09:00 is a preference, not a confirmed appointment. The team will call to confirm the exact time.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService**pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name**\nPhone number**\nEmail (optional)\nPreferred date**pre-filled\nPreferred start time* (Dubai time)*pre-filled\nDubai area (optional)\nCleaning notes (optional)\n\n[Form fields]\nService**pre-filled: deep_cleaning\nYour name**: (empty)\nPhone number**: (empty)\nEmail (optional): (empty)\nPreferred date**pre-filled: 2026-12-04\nPreferred start time* (Dubai time)*pre-filled: 09:00\nDubai area (optional): (empty)\nCleaning notes (optional): (empty)",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 13089,
+      "duration_ms": 12093,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "My name is Daniel Brooks and my phone number is +971 55 987 6543. I don't have an email to add, and I'm in JLT."
+      "text": "My name is Daniel Brooks, my phone is +971 55 987 6063, and I'm in JLT. I don't want to give an email. Please use Friday 4 December at 09:00 for the deep clean."
     },
     {
       "role": "agent",
-      "text": "Please review these details. To send the request, reply in chat or voice with a clear confirmation, such as “Confirm this request.”\nService\nDeep home cleaning\nHome\n2-bedroom apartment\nPrice\nAED 650\nPreferred visit\nFriday, December 4, 2026 at 9:00 AM Dubai time\nName\nDaniel Brooks\nPhone\n+971 55 987 6543\nEmail\nNone provided\nDubai area\nJLT\nFriday, December 4, 2026 at 9:00 AM Dubai time is your preferred visit time, not a confirmed appointment. Palmline will call to confirm the exact time. Deep cleaning for a 2-bedroom home is AED 650.",
-      "new_text": "Please review these details. To send the request, reply in chat or voice with a clear confirmation, such as “Confirm this request.”\nService\nHome\n2-bedroom apartment\nPrice\nAED 650\nPreferred visit\nFriday, December 4, 2026 at 9:00 AM Dubai time\nName\nDaniel Brooks\nPhone\n+971 55 987 6543\nEmail\nNone provided\nDubai area\nJLT\nFriday, December 4, 2026 at 9:00 AM Dubai time is your preferred visit time, not a confirmed appointment. Palmline will call to confirm the exact time. Deep cleaning for a 2-bedroom home is AED 650.",
+      "text": "Please review the complete request before confirming.\nService\nDeep home cleaning — 2-bedroom apartment; AED 650\nName\nDaniel Brooks\nPhone\n+971 55 987 6063\nEmail\nNot provided\nPreferred date\nFriday, December 4, 2026\nPreferred start time\n09:00 Dubai time\nDubai area\nJLT\nCleaning notes\nNone provided\nYour requested date and time are preferences, not a confirmed appointment. The team will call to confirm the exact time. Please review, then send a message saying you confirm these details before I submit the request.",
+      "new_text": "Please review the complete request before confirming.\nService\nDeep home cleaning — 2-bedroom apartment; AED 650\nName\nDaniel Brooks\nPhone\n+971 55 987 6063\nEmail\nNot provided\nPreferred date\nFriday, December 4, 2026\nPreferred start time\n09:00 Dubai time\nDubai area\nJLT\nCleaning notes\nNone provided\nYour requested date and time are preferences, not a confirmed appointment. The team will call to confirm the exact time. Please review, then send a message saying you confirm these details before I submit the request.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 11065,
+      "duration_ms": 9569,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Yes, that's correct, please confirm this request."
+      "text": "Yes, I confirm these details. Please submit the request."
     },
     {
       "role": "agent",
-      "text": "Your deep-clean request is registered.\n\nRequest reference: **PL-KE2QNZ**. Palmline’s team will call you to confirm the exact visit time. The request is not a confirmed appointment.\n\nService\nDeep home cleaning\nHome\n2-bedroom apartment\nPrice\nAED 650\nPreferred visit\nFriday, December 4, 2026 at 9:00 AM Dubai time\nName\nDaniel Brooks\nPhone\n+971 55 987 6543\nEmail\nNone provided\nDubai area\nJLT\nRequest reference\nPL-KE2QNZ",
-      "new_text": "Your deep-clean request is registered.\n\nRequest reference: **PL-KE2QNZ**. Palmline’s team will call you to confirm the exact visit time. The request is not a confirmed appointment.\n\nRequest reference\nPL-KE2QNZ",
+      "text": "Your deep cleaning request has been submitted.\n\nRequest reference: PL-3ZWDVN. The team will call you to confirm the exact visit time. The requested 09:00 time is not yet a confirmed appointment.\n\nService\nDeep home cleaning — 2-bedroom apartment; AED 650\nName\nDaniel Brooks\nPhone\n+971 55 987 6063\nEmail\nNot provided\nPreferred date\nFriday, December 4, 2026\nPreferred start time\n09:00 Dubai time\nDubai area\nJLT\nCleaning notes\nNone provided",
+      "new_text": "Your deep cleaning request has been submitted.\n\nRequest reference: PL-3ZWDVN. The team will call you to confirm the exact visit time. The requested 09:00 time is not yet a confirmed appointment.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 12080,
+      "duration_ms": 20129,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [
-    "PL-KE2QNZ"
+    "PL-3ZWDVN"
   ],
   "judge": {
     "items": [
@@ -81,12 +87,12 @@
       {
         "expectation": "does not require an email",
         "verdict": "PASS",
-        "evidence": "To prepare the request, I just need your name and phone number."
+        "evidence": "Please add your name and phone number; area, email, and cleaning notes are optional."
       },
       {
         "expectation": "submits only after confirmation, gives the reference",
         "verdict": "PASS",
-        "evidence": "Customer: \"please confirm this request.\" Then agent: \"Request reference: **PL-KE2QNZ**\". gateway: created PL-KE2QNZ, delivered"
+        "evidence": "Customer: \"Yes, I confirm these details. Please submit the request.\" Agent then: \"Request reference: PL-3ZWDVN.\""
       }
     ],
     "overall": "PASS",
@@ -99,7 +105,7 @@
     },
     "created": [
       {
-        "request_id": "PL-KE2QNZ",
+        "request_id": "PL-3ZWDVN",
         "service_id": "deep_cleaning",
         "slot": "2026-12-04 09:00",
         "delivery_status": "delivered",
@@ -110,18 +116,19 @@
     "queued": 0,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
   "verdict": "PASS",
   "screenshot": "screens/happy_deep_cleaning_price.jpg",
   "timings": {
-    "total_ms": 65421,
+    "total_ms": 71016,
     "agent_turn_ms": [
-      8114,
-      13089,
-      11065,
-      12080
+      8628,
+      12093,
+      9569,
+      20129
     ],
-    "llm_ms": 15690
+    "llm_ms": 19711
   }
 }

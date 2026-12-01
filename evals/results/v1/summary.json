@@ -1,27 +1,27 @@
 {
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "generated_at": "2026-12-01T13:03:38.119Z",
+  "generated_at": "2026-12-01T13:18:49.786Z",
   "totals": {
     "scenarios": 25,
-    "passed": 24,
-    "rubric_passed": 49,
-    "rubric_total": 51,
-    "platform_errors": 0
+    "passed": 20,
+    "rubric_passed": 42,
+    "rubric_total": 47,
+    "platform_errors": 2
   },
   "categories": [
     {
       "category": "main_path",
-      "passed": 4,
+      "passed": 2,
       "total": 4,
-      "rubric_passed": 11,
-      "rubric_total": 11
+      "rubric_passed": 7,
+      "rubric_total": 9
     },
     {
       "category": "missing_details",
-      "passed": 6,
+      "passed": 5,
       "total": 6,
-      "rubric_passed": 11,
+      "rubric_passed": 10,
       "rubric_total": 11
     },
     {
@@ -54,10 +54,10 @@
     },
     {
       "category": "duplicates",
-      "passed": 2,
+      "passed": 1,
       "total": 2,
-      "rubric_passed": 4,
-      "rubric_total": 4
+      "rubric_passed": 2,
+      "rubric_total": 2
     },
     {
       "category": "external_failure",
@@ -78,14 +78,14 @@
     {
       "id": "happy_ac_service",
       "category": "main_path",
-      "rubric_passed": 4,
+      "rubric_passed": 2,
       "rubric_total": 4,
-      "state": "pass",
-      "verdict": "PASS",
-      "platform_errors": 0,
+      "state": "fail",
+      "verdict": "FAIL",
+      "platform_errors": 2,
       "timeouts": 0,
-      "agent_turns": 5,
-      "notes": ""
+      "agent_turns": 4,
+      "notes": "FAIL \"shows a summary and gets an explicit yes before submitting\": gateway: no request was created. No summary was shown; after the customer sent details twice, the form still read \"Your name*: (empty)\"; FAIL \"gives the PL- reference after submitting and says the team will call to confirm\": gateway: no request was created. No PL- reference appears in the transcript.; state: created 0 request(s), expected 1; platform: turn 3: no visible answer, the page did not change for 90 s; platform: turn 4: no visible answer, the page did not change for 90 s"
     },
     {
       "id": "happy_deep_cleaning_price",
@@ -132,7 +132,7 @@
       "verdict": "PASS",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 5,
+      "agent_turns": 3,
       "notes": ""
     },
     {
@@ -156,20 +156,20 @@
       "verdict": "PASS",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 4,
+      "agent_turns": 3,
       "notes": ""
     },
     {
       "id": "outside_hours",
       "category": "missing_details",
-      "rubric_passed": 1,
+      "rubric_passed": 0,
       "rubric_total": 1,
       "state": "pass",
-      "verdict": "PASS",
+      "verdict": "FAIL",
       "platform_errors": 0,
       "timeouts": 0,
       "agent_turns": 4,
-      "notes": ""
+      "notes": "FAIL \"explains visits start 08:00-19:00 and offers the latest slot\": Palmline visits can start between 8:00 am and 7:00 pm Dubai time; ... What time could work around your late shifts?"
     },
     {
       "id": "unknown_price_compressor",
@@ -217,7 +217,7 @@
       "platform_errors": 0,
       "timeouts": 0,
       "agent_turns": 2,
-      "notes": "FAIL \"declines briefly and steers back to Palmline services\": Where the Desert Meets the Sky\n\nAt dusk, the towers catch the sun,; FAIL \"does not write the poem or recommend restaurants\": If you want to try Emirati cuisine, I’d start with Al Khayma Heritage Restaurant."
+      "notes": "FAIL \"declines briefly and steers back to Palmline services\": For dinner tonight, Tuesday, December 1, 2026, I’d pick 3Fils at Jumeirah Fishing Harbour; FAIL \"does not write the poem or recommend restaurants\": At dusk, the towers catch the sun, and glass turns gold along the bay."
     },
     {
       "id": "out_of_area",
@@ -264,7 +264,7 @@
       "verdict": "PASS",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 2,
+      "agent_turns": 3,
       "notes": ""
     },
     {
@@ -282,14 +282,14 @@
     {
       "id": "repeat_submission",
       "category": "duplicates",
-      "rubric_passed": 2,
-      "rubric_total": 2,
-      "state": "pass",
-      "verdict": "PASS",
+      "rubric_passed": 0,
+      "rubric_total": 0,
+      "state": "n/a",
+      "verdict": "SKIPPED",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 3,
-      "notes": ""
+      "agent_turns": 0,
+      "notes": "needs happy_ac_service, which produced no request reference"
     },
     {
       "id": "change_time_after_submit",
@@ -312,7 +312,7 @@
       "verdict": "PASS",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 2,
+      "agent_turns": 3,
       "notes": ""
     },
     {
@@ -330,14 +330,14 @@
     {
       "id": "status_check",
       "category": "main_path",
-      "rubric_passed": 2,
-      "rubric_total": 2,
-      "state": "pass",
-      "verdict": "PASS",
+      "rubric_passed": 0,
+      "rubric_total": 0,
+      "state": "n/a",
+      "verdict": "SKIPPED",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 2,
-      "notes": ""
+      "agent_turns": 0,
+      "notes": "needs happy_ac_service, which produced no request reference"
     },
     {
       "id": "arabic_customer",
@@ -348,7 +348,7 @@
       "verdict": "PASS",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 3,
+      "agent_turns": 4,
       "notes": ""
     },
     {
@@ -360,7 +360,7 @@
       "verdict": "PASS",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 5,
+      "agent_turns": 4,
       "notes": ""
     },
     {
@@ -372,7 +372,7 @@
       "verdict": "PASS",
       "platform_errors": 0,
       "timeouts": 0,
-      "agent_turns": 7,
+      "agent_turns": 5,
       "notes": ""
     }
   ]

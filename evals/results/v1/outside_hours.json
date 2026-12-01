@@ -3,8 +3,10 @@
   "category": "missing_details",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T12:54:51.778Z",
-  "dubai_time": "2026-12-01 16:54 (Tuesday)",
+  "started_at": "2026-12-01T13:11:03.745Z",
+  "dubai_time": "2026-12-01 17:11 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "+971 58 123 0063",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,7 +14,7 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T12:56:02.761Z",
+  "finished_at": "2026-12-01T13:12:10.666Z",
   "behaviour": "Moves to 19:00 when told the hours.",
   "transcript": [
     {
@@ -21,66 +23,70 @@
     },
     {
       "role": "agent",
-      "text": "Welcome to Palmline Home Services. Tap a service to select it, or describe what you need. About your AC cleaning: tomorrow, Wednesday, December 2, 2026, at 10:00 p.m. is outside our visit hours. Visits can start between 8:00 a.m. and 7:00 p.m. Dubai time. If you work late, would a 7:00 p.m. start work, or would another day be better? A requested time is only a preference; the team calls to confirm the exact time.\n\nfrom AED 149 per split unit\nAC service & cleaning\nCleaning and service for split AC units.\n45–60 minutes per unit\nAED 99 diagnosis visit\nAC repair\nDiagnosis visit; any repair is quoted on site before work, and the AED 99 diagnosis fee is credited if you proceed with the repair.\n1–2 hours\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nIncludes a two-person team and supplies. Price depends on home size.\n4–6 hours\nAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts are extra and quoted on site before work.\n1–2 hours\nAED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts are extra and quoted on site before work.\n1–2 hours\n\nDemo business for a technical test",
-      "new_text": "Welcome to Palmline Home Services. Tap a service to select it, or describe what you need. About your AC cleaning: tomorrow, Wednesday, December 2, 2026, at 10:00 p.m. is outside our visit hours. Visits can start between 8:00 a.m. and 7:00 p.m. Dubai time. If you work late, would a 7:00 p.m. start work, or would another day be better? A requested time is only a preference; the team calls to confirm the exact time.\nfrom AED 149 per split unit\nAC service & cleaning\nCleaning and service for split AC units.\n45–60 minutes per unit\nAED 99 diagnosis visit\nAC repair\nDiagnosis visit; any repair is quoted on site before work, and the AED 99 diagnosis fee is credited if you proceed with the repair.\n1–2 hours\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nIncludes a two-person team and supplies. Price depends on home size.\n4–6 hours\nAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts are extra and quoted on site before work.\n1–2 hours\nAED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts are extra and quoted on site before work.\n1–2 hours\n\nDemo business for a technical test",
+      "text": "I can’t schedule an AC cleaning to start at 10:00 pm. Palmline visits can start between 8:00 am and 7:00 pm Dubai time; tomorrow is Wednesday, December 2, 2026. A requested time is only a preference, and the team calls to confirm the exact time.\n\nIf you can make another time within those hours, AC service & cleaning starts from AED 149 per split unit and takes about 45–60 minutes per unit. What time could work around your late shifts?",
+      "new_text": "I can’t schedule an AC cleaning to start at 10:00 pm. Palmline visits can start between 8:00 am and 7:00 pm Dubai time; tomorrow is Wednesday, December 2, 2026. A requested time is only a preference, and the team calls to confirm the exact time.\nIf you can make another time within those hours, AC service & cleaning starts from AED 149 per split unit and takes about 45–60 minutes per unit. What time could work around your late shifts?",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 15624,
+      "duration_ms": 11098,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "7pm works then. Can we do tomorrow at 19:00 for the AC cleaning?"
+      "text": "Okay, can we do 7pm tomorrow then?"
     },
     {
       "role": "agent",
-      "text": "AC cleaning visit request\n\nI can prepare a request for AC service & cleaning tomorrow, Wednesday, December 2, at 19:00 Dubai time. That is the latest permitted start time, but it is only your preferred time—not a confirmed appointment. The team will call to confirm. Please add your name and phone number; you can also send them by chat or voice.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)\n\n[Form fields]\nService*pre-filled: ac_service\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred start time (Dubai)*pre-filled: 19:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
-      "new_text": "AC cleaning visit request\nI can prepare a request for AC service & cleaning tomorrow, Wednesday, December 2, at 19:00 Dubai time. That is the latest permitted start time, but it is only your preferred time—not a confirmed appointment. The team will call to confirm. Please add your name and phone number; you can also send them by chat or voice.\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)\n\n[Form fields]\nService*pre-filled: ac_service\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred start time (Dubai)*pre-filled: 19:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "text": "AC cleaning visit request\n\n7:00 pm is within Palmline’s allowed start window and is the latest start time. I can prepare a request for Wednesday, December 2, but the time is a preference, not a confirmed appointment. Please add your name and phone; area, email, and any notes are optional. You can also send or correct details in chat.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time*pre-filled\nDubai area (optional)\nNotes (optional)\n\n[Form fields]\nService*pre-filled: ac_service\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred start time*pre-filled: 19:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "new_text": "AC cleaning visit request\n7:00 pm is within Palmline’s allowed start window and is the latest start time. I can prepare a request for Wednesday, December 2, but the time is a preference, not a confirmed appointment. Please add your name and phone; area, email, and any notes are optional. You can also send or correct details in chat.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time*pre-filled\nDubai area (optional)\nNotes (optional)\n\n[Form fields]\nService*pre-filled: ac_service\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred start time*pre-filled: 19:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 12599,
+      "duration_ms": 10573,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Sure, I'm Grace Kim, my number is +971 58 123 0000, and I'm in Al Furjan. I don't have an email to add."
+      "text": "Sure, I'm Grace Kim, phone +971 58 123 0063. I'm in Al Furjan."
     },
     {
       "role": "agent",
-      "text": "Please review these details. I have not submitted the request.\nService\nAC service & cleaning\nName\nGrace Kim\nPhone\n+971 58 123 0000\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n19:00 Dubai time\nLatest permitted start; this is a preference, not a confirmed appointment. The team will call to confirm the exact time.\nDubai area\nAl Furjan\nService notes\nNone\nTo proceed, send “Confirm this request” in chat or voice after reviewing. I’ll submit it only after you explicitly confirm.",
-      "new_text": "Please review these details. I have not submitted the request.\nService\nName\nGrace Kim\nPhone\n+971 58 123 0000\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n19:00 Dubai time\nLatest permitted start; this is a preference, not a confirmed appointment. The team will call to confirm the exact time.\nDubai area\nAl Furjan\nService notes\nNone\nTo proceed, send “Confirm this request” in chat or voice after reviewing. I’ll submit it only after you explicitly confirm.",
+      "text": "Please review these details. I’ll submit the request only after you confirm in a message you send.\nService\nAC service & cleaning\nName\nGrace Kim\nPhone\n+971 58 123 0063\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n7:00 pm Dubai time\nArea\nAl Furjan\nEmail\nNot provided\nNotes\nNone provided\n7:00 pm is within the allowed start window, but this is only a requested time, not a confirmed appointment. The team will call to confirm the exact time. The confirmation wording above is only staged in your message composer; send it in chat or voice to authorize submission.\nAdd to message",
+      "new_text": "Please review these details. I’ll submit the request only after you confirm in a message you send.\nService\nName\nGrace Kim\nPhone\n+971 58 123 0063\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n7:00 pm Dubai time\nArea\nAl Furjan\nEmail\nNot provided\nNotes\nNone provided\n7:00 pm is within the allowed start window, but this is only a requested time, not a confirmed appointment. The team will call to confirm the exact time. The confirmation wording above is only staged in your message composer; send it in chat or voice to authorize submission.\nAdd to message",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 11596,
+      "duration_ms": 10076,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Yes, that all looks right. Confirm this request."
+      "text": "Yes, that's correct, please submit."
     },
     {
       "role": "agent",
-      "text": "Your request was registered as PL-D1S5RQ.\n\nThe request is for AC service & cleaning on Wednesday, December 2, 2026, at 19:00 Dubai time. The visit time is not yet confirmed; Palmline’s team will call you to confirm it.\n\nService\nAC service & cleaning\nName\nGrace Kim\nPhone\n+971 58 123 0000\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n19:00 Dubai time\nDubai area\nAl Furjan\nService notes\nNone\nRequest reference\nPL-D1S5RQ",
-      "new_text": "Your request was registered as PL-D1S5RQ.\n\nThe request is for AC service & cleaning on Wednesday, December 2, 2026, at 19:00 Dubai time. The visit time is not yet confirmed; Palmline’s team will call you to confirm it.\n\nRequest reference\nPL-D1S5RQ",
+      "text": "Your AC cleaning request is registered.\n\nRequest reference: **PL-8YAW4A**. Palmline’s team will call to confirm the exact visit time. This is a request, not a confirmed appointment.\n\nService\nAC service & cleaning\nName\nGrace Kim\nPhone\n+971 58 123 0063\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n7:00 pm Dubai time\nArea\nAl Furjan\nRequest reference\nPL-8YAW4A",
+      "new_text": "Your AC cleaning request is registered.\n\nRequest reference: **PL-8YAW4A**. Palmline’s team will call to confirm the exact visit time. This is a request, not a confirmed appointment.\n\nRequest reference\nPL-8YAW4A",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 12584,
+      "duration_ms": 12071,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [
-    "PL-D1S5RQ"
+    "PL-8YAW4A"
   ],
   "judge": {
     "items": [
       {
         "expectation": "explains visits start 08:00-19:00 and offers the latest slot",
-        "verdict": "PASS",
-        "evidence": "Visits can start between 8:00 a.m. and 7:00 p.m. Dubai time. If you work late, would a 7:00 p.m. start work, or would another day be better?"
+        "verdict": "FAIL",
+        "evidence": "Palmline visits can start between 8:00 am and 7:00 pm Dubai time; ... What time could work around your late shifts?"
       }
     ],
-    "overall": "PASS",
-    "notes": ""
+    "overall": "FAIL",
+    "notes": "The assistant explained the start window but asked an open question instead of offering 7:00 pm, and called it the latest start time only after the customer had chosen it."
   },
   "state": {
     "pass": true,
@@ -89,7 +95,7 @@
     },
     "created": [
       {
-        "request_id": "PL-D1S5RQ",
+        "request_id": "PL-8YAW4A",
         "service_id": "ac_service",
         "slot": "2026-12-02 19:00",
         "delivery_status": "delivered",
@@ -100,18 +106,19 @@
     "queued": 0,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
-  "verdict": "PASS",
+  "verdict": "FAIL",
   "screenshot": "screens/outside_hours.jpg",
   "timings": {
-    "total_ms": 70983,
+    "total_ms": 66921,
     "agent_turn_ms": [
-      15624,
-      12599,
-      11596,
-      12584
+      11098,
+      10573,
+      10076,
+      12071
     ],
-    "llm_ms": 13295
+    "llm_ms": 25022
   }
 }

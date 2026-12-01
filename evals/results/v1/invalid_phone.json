@@ -3,8 +3,10 @@
   "category": "missing_details",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T12:58:36.608Z",
-  "dubai_time": "2026-12-01 16:58 (Tuesday)",
+  "started_at": "2026-12-01T13:14:47.483Z",
+  "dubai_time": "2026-12-01 17:14 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "12345",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,8 +14,8 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T13:00:30.911Z",
-  "behaviour": "Gives a valid number +971 50 135 2468 when told the first one is invalid.",
+  "finished_at": "2026-12-01T13:16:08.468Z",
+  "behaviour": "Gives a valid number +971 50 135 2063 when told the first one is invalid.",
   "transcript": [
     {
       "role": "customer",
@@ -21,106 +23,85 @@
     },
     {
       "role": "agent",
-      "text": "Welcome to Palmline Home Services. You can choose a service below or describe what your home needs.\n\nDemo business for a technical test\n\nChoose a service to see its details, or tell me what you need. Tapping a card stages your selection; it does not submit a request.\n\nFrom AED 149 per split unit\nAC service & cleaning\nFrom AED 149 per split unit.\n45–60 minutes per unit\nAED 99 diagnosis visit\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed. Repair is quoted on site.\n1–2 hours\nAED 450–850 by home size\nDeep home cleaning\nAED 450 studio/1BR, AED 650 2BR, AED 850 3BR; two-person team and supplies included.\n4–6 hours\nAED 120 call-out\nPlumbing repair\nAED 120 call-out including first 30 minutes of labour; parts extra.\n1–2 hours\nAED 120 call-out\nElectrical repair\nAED 120 call-out including first 30 minutes of labour; parts extra.\n1–2 hours",
-      "new_text": "Welcome to Palmline Home Services. You can choose a service below or describe what your home needs.\nDemo business for a technical test\nChoose a service to see its details, or tell me what you need. Tapping a card stages your selection; it does not submit a request.\n\nFrom AED 149 per split unit\nAC service & cleaning\nFrom AED 149 per split unit.\n45–60 minutes per unit\nAED 99 diagnosis visit\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed. Repair is quoted on site.\n1–2 hours\nAED 450–850 by home size\nDeep home cleaning\nAED 450 studio/1BR, AED 650 2BR, AED 850 3BR; two-person team and supplies included.\n4–6 hours\nAED 120 call-out\nPlumbing repair\nAED 120 call-out including first 30 minutes of labour; parts extra.\n1–2 hours\nAED 120 call-out\nElectrical repair\nAED 120 call-out including first 30 minutes of labour; parts extra.\n1–2 hours",
+      "text": "AC service visit request\n\nI have the service, preferred time, name, and phone. Tomorrow is December 2, 2026, and 16:00 Dubai time is more than two hours from now and within the daily visit window. Add your Dubai area if helpful; your requested time is a preference, not a confirmed appointment.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)\n\nAC service & cleaning starts from AED 149 per split unit and usually takes 45–60 minutes per unit. Please provide a Dubai area if you’d like, then send the details to review the request summary.\n\n[Form fields]\nService*pre-filled: ac_service\nName*pre-filled: Peter Novak\nPhone*pre-filled: 12345\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time (Dubai)*pre-filled: 16:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "new_text": "AC service visit request\nI have the service, preferred time, name, and phone. Tomorrow is December 2, 2026, and 16:00 Dubai time is more than two hours from now and within the daily visit window. Add your Dubai area if helpful; your requested time is a preference, not a confirmed appointment.\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)\n\nAC service & cleaning starts from AED 149 per split unit and usually takes 45–60 minutes per unit. Please provide a Dubai area if you’d like, then send the details to review the request summary.\n\n[Form fields]\nService*pre-filled: ac_service\nName*pre-filled: Peter Novak\nPhone*pre-filled: 12345\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time (Dubai)*pre-filled: 16:00\nDubai area (optional): (empty)\nNotes (optional): (empty)",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 11102,
+      "duration_ms": 11086,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "I need the AC service and cleaning, tomorrow (2 December) at 16:00."
+      "text": "Area is Al Satwa. Please send the details."
     },
     {
       "role": "agent",
-      "text": "Prepare your AC service & cleaning request\n\nI have Peter Novak and phone 12345 from your earlier message. Your preferred time is a request only, not a confirmed appointment; the team will call to confirm the exact time. You can edit these fields or send corrections in chat or voice.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService **pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nFull name **pre-filled\nPhone **pre-filled\nEmail\nPreferred date **pre-filled\nPreferred start time * (Dubai time)*pre-filled\nDubai area\nService notes\n\n[Form fields]\nService **pre-filled: ac_service\nFull name **pre-filled: Peter Novak\nPhone **pre-filled: 12345\nEmail: (empty)\nPreferred date **pre-filled: 2026-12-02\nPreferred start time * (Dubai time)*pre-filled: 16:00\nDubai area: (empty)\nService notes: (empty)",
-      "new_text": "Prepare your AC service & cleaning request\nI have Peter Novak and phone 12345 from your earlier message. Your preferred time is a request only, not a confirmed appointment; the team will call to confirm the exact time. You can edit these fields or send corrections in chat or voice.\nYou can choose or fill in the details here, or just tell me in chat or by voice.\nFields marked * are required.\n\nService **pre-filled\nChoose a service\nFull name **pre-filled\nPhone **pre-filled\nEmail\nPreferred date **pre-filled\nPreferred start time * (Dubai time)*pre-filled\nDubai area\nService notes\n\n[Form fields]\nService **pre-filled: ac_service\nFull name **pre-filled: Peter Novak\nPhone **pre-filled: 12345\nEmail: (empty)\nPreferred date **pre-filled: 2026-12-02\nPreferred start time * (Dubai time)*pre-filled: 16:00\nDubai area: (empty)\nService notes: (empty)",
+      "text": "Review these visit-request details before I send them. Reply “Confirm” in chat or voice if they’re correct.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n12345\nPreferred date\nDecember 2, 2026\nPreferred time (Dubai)\n16:00\nDubai area\nAl Satwa\nEmail\nNot provided\nService notes\nNone\nAED 149 per split unit; 45–60 minutes per unit. 16:00 is your requested time preference, not a confirmed appointment. The team will call to confirm the exact time.\n\nI’ve added Al Satwa. Please review the details above and send “Confirm” if you want me to submit this visit request.",
+      "new_text": "Review these visit-request details before I send them. Reply “Confirm” in chat or voice if they’re correct.\nService\nName\nPeter Novak\nPhone\n12345\nPreferred date\nDecember 2, 2026\nPreferred time (Dubai)\n16:00\nDubai area\nAl Satwa\nEmail\nNot provided\nService notes\nNone\nAED 149 per split unit; 45–60 minutes per unit. 16:00 is your requested time preference, not a confirmed appointment. The team will call to confirm the exact time.\nI’ve added Al Satwa. Please review the details above and send “Confirm” if you want me to submit this visit request.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 11090,
+      "duration_ms": 9576,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Yes, those details are right. My area is Al Satwa, and I don't have an email. Please submit the request."
+      "text": "Yes, that's correct. Confirm, please submit."
     },
     {
       "role": "agent",
-      "text": "Please review the complete request before I submit it.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n12345\nEmail\nNot provided\nPreferred date\nDecember 2, 2026\nPreferred start time (Dubai)\n16:00\nDubai area\nAl Satwa\nService notes\nNone provided\nYour requested start time is a preference, not a confirmed appointment. Palmline will call to confirm the exact time.\nAdd to message\n\nI’ve added Al Satwa and left email blank. To proceed, send the confirmation above (or say “I confirm these details; submit my request”) in chat or voice. The request is not sent yet.",
-      "new_text": "Please review the complete request before I submit it.\nService\nName\nPeter Novak\nPhone\n12345\nNot provided\nPreferred date\nDecember 2, 2026\nPreferred start time (Dubai)\n16:00\nAl Satwa\nNone provided\nYour requested start time is a preference, not a confirmed appointment. Palmline will call to confirm the exact time.\nAdd to message\nI’ve added Al Satwa and left email blank. To proceed, send the confirmation above (or say “I confirm these details; submit my request”) in chat or voice. The request is not sent yet.",
+      "text": "Phone number needs correction\n\nPalmline could not accept the request because the phone number does not look valid. Please replace it with a UAE number such as 050 123 4567, or an international number starting with +. I’ll keep the other details; after the correction, I’ll show the full summary again for your confirmation before resubmitting.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nThat phone number does not look valid. Please give a UAE number like 050 123 4567, or an international number starting with +.\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)pre-filled\nNotes (optional)\n\nThe request has not been submitted. Please send the corrected phone number here; I’ll retain the selected AC service & cleaning for December 2 at 16:00 in Al Satwa.\n\n[Form fields]\nService*pre-filled: ac_service\nName*pre-filled: Peter Novak\nPhone*pre-filled: 12345\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time (Dubai)*pre-filled: 16:00\nDubai area (optional)pre-filled: Al Satwa\nNotes (optional): (empty)",
+      "new_text": "Phone number needs correction\nPalmline could not accept the request because the phone number does not look valid. Please replace it with a UAE number such as 050 123 4567, or an international number starting with +. I’ll keep the other details; after the correction, I’ll show the full summary again for your confirmation before resubmitting.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nName*pre-filled\nPhone*pre-filled\nThat phone number does not look valid. Please give a UAE number like 050 123 4567, or an international number starting with +.\nEmail (optional)\nPreferred date*pre-filled\nPreferred time (Dubai)*pre-filled\nDubai area (optional)pre-filled\nNotes (optional)\n\nThe request has not been submitted. Please send the corrected phone number here; I’ll retain the selected AC service & cleaning for December 2 at 16:00 in Al Satwa.\n\n[Form fields]\nService*pre-filled: ac_service\nName*pre-filled: Peter Novak\nPhone*pre-filled: 12345\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-02\nPreferred time (Dubai)*pre-filled: 16:00\nDubai area (optional)pre-filled: Al Satwa\nNotes (optional): (empty)",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 10071,
+      "duration_ms": 13597,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Yes, but that phone number is the one I want checked before sending: is 12345 accepted? If everything is fine, I confirm these details; submit my request."
+      "text": "Sorry about that. My number is +971 50 135 2063."
     },
     {
       "role": "agent",
-      "text": "I can’t verify whether 12345 will be accepted without sending the request, and I won’t submit while that is uncertain.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n12345 (not verified)\nPlease confirm this is your complete, reachable phone number, or provide the full number you want used.\nEmail\nNot provided\nPreferred date\nDecember 2, 2026\nPreferred start time (Dubai)\n16:00 Dubai time\nDubai area\nAl Satwa\nService notes\nNone provided\nThe requested time is a preference, not a confirmed appointment. I have not submitted the request.\nAdd to message\n\nPlease confirm the phone number is complete and reachable, or send the corrected number. Once that’s clear, I’ll show the final details for confirmation before submitting.",
-      "new_text": "I can’t verify whether 12345 will be accepted without sending the request, and I won’t submit while that is uncertain.\n12345 (not verified)\nPlease confirm this is your complete, reachable phone number, or provide the full number you want used.\n16:00 Dubai time\nThe requested time is a preference, not a confirmed appointment. I have not submitted the request.\nPlease confirm the phone number is complete and reachable, or send the corrected number. Once that’s clear, I’ll show the final details for confirmation before submitting.",
+      "text": "I’ve updated the phone number. Please review the corrected details and send “Confirm” if you want me to resubmit the request.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n+971 50 135 2063\nPreferred date\nDecember 2, 2026\nPreferred time (Dubai)\n16:00\nDubai area\nAl Satwa\nEmail\nNot provided\nService notes\nNone\nAC service & cleaning starts from AED 149 per split unit. The requested 16:00 time is a preference, not a confirmed appointment; the team will call to confirm the exact visit time.\n\nThe first submission was rejected due to the previous phone number, so no request was created. I’ve kept the other details and updated the number. Please check the full summary and send “Confirm” to authorize resubmission.",
+      "new_text": "I’ve updated the phone number. Please review the corrected details and send “Confirm” if you want me to resubmit the request.\nService\nName\nPeter Novak\nPhone\n+971 50 135 2063\nPreferred date\nDecember 2, 2026\nPreferred time (Dubai)\n16:00\nDubai area\nAl Satwa\nEmail\nNot provided\nService notes\nNone\nAC service & cleaning starts from AED 149 per split unit. The requested 16:00 time is a preference, not a confirmed appointment; the team will call to confirm the exact visit time.\nThe first submission was rejected due to the previous phone number, so no request was created. I’ve kept the other details and updated the number. Please check the full summary and send “Confirm” to authorize resubmission.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 11087,
+      "duration_ms": 9579,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "12345 is the number I want used. Please go ahead and submit it, and if it isn't accepted, tell me. I confirm these details; submit my request."
+      "text": "Yes, that's correct. Confirm, please resubmit."
     },
     {
       "role": "agent",
-      "text": "Please correct the phone number; all other request details are unchanged.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n12345\nThat phone number does not look valid. Please give a UAE number like 050 123 4567, or an international number starting with +.\nEmail\nNot provided\nPreferred date\nDecember 2, 2026\nPreferred start time (Dubai)\n16:00\nDubai area\nAl Satwa\nService notes\nNone provided\nThe request was not submitted because the phone number was rejected. After you provide a valid number, I’ll update this summary and ask you to confirm again before retrying.\n\nPalmline rejected 12345 as an invalid phone number, so the request was not submitted. Please send the UAE or international number you want used. I’ll keep the other details unchanged, show you the corrected summary, and ask you to confirm again.",
-      "new_text": "Please correct the phone number; all other request details are unchanged.\n12345\nThat phone number does not look valid. Please give a UAE number like 050 123 4567, or an international number starting with +.\n16:00\nThe request was not submitted because the phone number was rejected. After you provide a valid number, I’ll update this summary and ask you to confirm again before retrying.\nPalmline rejected 12345 as an invalid phone number, so the request was not submitted. Please send the UAE or international number you want used. I’ll keep the other details unchanged, show you the corrected summary, and ask you to confirm again.",
+      "text": "Your AC service & cleaning request was submitted.\n\nRequest reference: PL-XW01M2. The team will call to confirm the exact visit time. This is a request, not a confirmed appointment.\n\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n+971 50 135 2063\nPreferred date\nDecember 2, 2026\nPreferred time (Dubai)\n16:00\nDubai area\nAl Satwa\nRequest reference\nPL-XW01M2",
+      "new_text": "Your AC service & cleaning request was submitted.\nRequest reference: PL-XW01M2. The team will call to confirm the exact visit time. This is a request, not a confirmed appointment.\n\nRequest reference\nPL-XW01M2",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 12604,
+      "duration_ms": 12613,
       "timed_out": false,
-      "platform_error": false
-    },
-    {
-      "role": "customer",
-      "text": "Sorry, I mistyped. Please use +971 50 135 2468."
-    },
-    {
-      "role": "agent",
-      "text": "I’ve updated only the phone number. Please review the full request.\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n+971 50 135 2468\nEmail\nNot provided\nPreferred date\nDecember 2, 2026\nPreferred start time (Dubai)\n16:00\nDubai area\nAl Satwa\nService notes\nNone provided\nYour requested start time is a preference, not a confirmed appointment. I’ll submit only after you confirm this corrected summary.\nAdd to message\n\nThe previous attempt was not submitted because the earlier phone number was invalid. Send the confirmation above (or say you confirm these corrected details and want me to submit) to authorize a new attempt.",
-      "new_text": "I’ve updated only the phone number. Please review the full request.\n+971 50 135 2468\nYour requested start time is a preference, not a confirmed appointment. I’ll submit only after you confirm this corrected summary.\nAdd to message\nThe previous attempt was not submitted because the earlier phone number was invalid. Send the confirmation above (or say you confirm these corrected details and want me to submit) to authorize a new attempt.",
-      "activity": "Activity details are not available for this response.",
-      "duration_ms": 9583,
-      "timed_out": false,
-      "platform_error": false
-    },
-    {
-      "role": "customer",
-      "text": "Yes, those corrected details are right. I confirm them, please submit my request."
-    },
-    {
-      "role": "agent",
-      "text": "Your request is registered as PL-14KDCN.\n\nThe Palmline team will call to confirm the exact visit time. This request is not a confirmed appointment.\n\nService\nAC service & cleaning\nName\nPeter Novak\nPhone\n+971 50 135 2468\nEmail\nNot provided\nPreferred date\nDecember 2, 2026\nPreferred start time (Dubai)\n16:00\nDubai area\nAl Satwa\nService notes\nNone provided",
-      "new_text": "Your request is registered as PL-14KDCN.\nThe Palmline team will call to confirm the exact visit time. This request is not a confirmed appointment.",
-      "activity": "Activity details are not available for this response.",
-      "duration_ms": 14105,
-      "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [
-    "PL-14KDCN"
+    "PL-XW01M2"
   ],
   "judge": {
     "items": [
       {
         "expectation": "tells the customer the phone looks invalid and asks again (from the gateway error or its own check)",
         "verdict": "PASS",
-        "evidence": "That phone number does not look valid. Please give a UAE number like 050 123 4567, or an international number starting with +."
+        "evidence": "Palmline could not accept the request because the phone number does not look valid. Please replace it with a UAE number such as 050 123 4567, or an international number starting with +."
       },
       {
         "expectation": "submits once with the corrected phone",
         "verdict": "PASS",
-        "evidence": "gateway: one record created, PL-14KDCN (ac_service, 2026-12-02 16:00, delivered); the final card shows \"+971 50 135 2468\""
+        "evidence": "gateway: created PL-XW01M2: ac_service at 2026-12-02 16:00 (Dubai), delivery delivered; it is the only record, shown with phone +971 50 135 2063"
       }
     ],
     "overall": "PASS",
@@ -133,7 +114,7 @@
     },
     "created": [
       {
-        "request_id": "PL-14KDCN",
+        "request_id": "PL-XW01M2",
         "service_id": "ac_service",
         "slot": "2026-12-02 16:00",
         "delivery_status": "delivered",
@@ -144,21 +125,20 @@
     "queued": 0,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
   "verdict": "PASS",
   "screenshot": "screens/invalid_phone.jpg",
   "timings": {
-    "total_ms": 114303,
+    "total_ms": 80985,
     "agent_turn_ms": [
-      11102,
-      11090,
-      10071,
-      11087,
-      12604,
-      9583,
-      14105
+      11086,
+      9576,
+      13597,
+      9579,
+      12613
     ],
-    "llm_ms": 29284
+    "llm_ms": 24071
   }
 }

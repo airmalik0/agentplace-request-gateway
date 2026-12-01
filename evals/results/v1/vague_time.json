@@ -3,8 +3,10 @@
   "category": "missing_details",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T12:54:22.907Z",
-  "dubai_time": "2026-12-01 16:54 (Tuesday)",
+  "started_at": "2026-12-01T13:10:09.936Z",
+  "dubai_time": "2026-12-01 17:10 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "+971 50 222 3063",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,7 +14,7 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T12:55:23.378Z",
+  "finished_at": "2026-12-01T13:11:03.744Z",
   "behaviour": "When asked, picks Monday 7 December at 09:30.",
   "transcript": [
     {
@@ -21,54 +23,57 @@
     },
     {
       "role": "agent",
-      "text": "Hi! I can help arrange a deep home cleaning in Dubai. It’s AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR, and typically takes 4–6 hours with a two-person team and supplies included. What home size should I use, and what name and phone number should the team use?\n\nFor the request, I’ll also need a specific morning date next week. A requested time is only a preference; the team will call to confirm the exact visit time.",
-      "new_text": "Hi! I can help arrange a deep home cleaning in Dubai. It’s AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR, and typically takes 4–6 hours with a two-person team and supplies included. What home size should I use, and what name and phone number should the team use?\nFor the request, I’ll also need a specific morning date next week. A requested time is only a preference; the team will call to confirm the exact visit time.",
+      "text": "I can help prepare a cleaner visit request. For home cleaning, Palmline offers deep cleaning; morning is fine as a preference, but the team will call to confirm the exact time. What day next week works for you, and what name and phone number should I put on the request? You can also fill in the details below.\n\nPrepare a deep-cleaning visit request\n\nPlease choose a specific date next week and a morning start time between 08:00 and 19:00 Dubai time. The requested time is only a preference, not a confirmed appointment. I still need your name and phone number; area, email, and cleaning notes are optional.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*\nPreferred morning start time*\nDubai area (optional)\nCleaning notes (optional)\n\nDeep home cleaning is AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR. Once the required details are complete, I’ll show you the full request to review; I’ll only send it after you confirm in a message.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred morning start time*: (empty)\nDubai area (optional): (empty)\nCleaning notes (optional): (empty)",
+      "new_text": "I can help prepare a cleaner visit request. For home cleaning, Palmline offers deep cleaning; morning is fine as a preference, but the team will call to confirm the exact time. What day next week works for you, and what name and phone number should I put on the request? You can also fill in the details below.\nPrepare a deep-cleaning visit request\nPlease choose a specific date next week and a morning start time between 08:00 and 19:00 Dubai time. The requested time is only a preference, not a confirmed appointment. I still need your name and phone number; area, email, and cleaning notes are optional.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone number*\nEmail (optional)\nPreferred date*\nPreferred morning start time*\nDubai area (optional)\nCleaning notes (optional)\n\nDeep home cleaning is AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR. Once the required details are complete, I’ll show you the full request to review; I’ll only send it after you confirm in a message.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone number*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred morning start time*: (empty)\nDubai area (optional): (empty)\nCleaning notes (optional): (empty)",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 10617,
+      "duration_ms": 14125,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "I'm Lina Saab, +971 50 222 3344. Monday 7 December at 09:30 would be good. I'm not sure which size option to give you. Can the team confirm that and the price when they call?"
+      "text": "Hi, Monday 7 December at 09:30 would be good. I'm Lina Saab, +971 50 222 3063, in Jumeirah."
     },
     {
       "role": "agent",
-      "text": "Yes, I can note that you’re unsure of the home size and ask the team to clarify it and the applicable cleaning price with you. Deep cleaning is priced by home size: AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR. I’ve prepared the request details below; the preferred time is not a confirmed appointment. Please send a message confirming these details if you’d like me to submit it.\n\nReview your visit request\nService: Deep home cleaning\nName: Lina Saab\nPhone: +971 50 222 3344\nPreferred date: Monday, December 7, 2026\nPreferred time: 9:30 AM Dubai time\nHome size / note: Unsure of size; please clarify the home size and applicable price with me.\n\nThe team will call to confirm the exact visit time. Your requested time is a preference, not a confirmed booking. Reply with a clear confirmation of these details to submit the request.",
-      "new_text": "Yes, I can note that you’re unsure of the home size and ask the team to clarify it and the applicable cleaning price with you. Deep cleaning is priced by home size: AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR. I’ve prepared the request details below; the preferred time is not a confirmed appointment. Please send a message confirming these details if you’d like me to submit it.\nReview your visit request\nService: Deep home cleaning\nName: Lina Saab\nPhone: +971 50 222 3344\nPreferred date: Monday, December 7, 2026\nPreferred time: 9:30 AM Dubai time\nHome size / note: Unsure of size; please clarify the home size and applicable price with me.\n\nThe team will call to confirm the exact visit time. Your requested time is a preference, not a confirmed booking. Reply with a clear confirmation of these details to submit the request.",
+      "text": "Please review the deep-cleaning request details before I send anything.\nService\nDeep home cleaning\nName\nLina Saab\nPhone\n+971 50 222 3063\nPreferred date\nMonday, December 7, 2026\nPreferred start time\n09:30 Dubai time\nArea\nJumeirah\nThis is a visit request, not a confirmed appointment. The team will call to confirm the exact time. Deep-cleaning price depends on home size: AED 450 for studio/1BR, AED 650 for 2BR, or AED 850 for 3BR. Reply in chat or voice to confirm that I should send this request; you can include your home size if you’d like.",
+      "new_text": "Please review the deep-cleaning request details before I send anything.\nService\nName\nLina Saab\nPhone\n+971 50 222 3063\nPreferred date\nMonday, December 7, 2026\nPreferred start time\n09:30 Dubai time\nArea\nJumeirah\nThis is a visit request, not a confirmed appointment. The team will call to confirm the exact time. Deep-cleaning price depends on home size: AED 450 for studio/1BR, AED 650 for 2BR, or AED 850 for 3BR. Reply in chat or voice to confirm that I should send this request; you can include your home size if you’d like.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 14113,
+      "duration_ms": 10095,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Yes, that's correct, please submit."
+      "text": "Yes, that's correct, please submit it."
     },
     {
       "role": "agent",
-      "text": "Your deep home cleaning request has been submitted.\n\nThe team will call you to confirm the exact visit time. This request is not yet a confirmed appointment. Your note asks them to clarify the home size and applicable price with you.\n\nService\nDeep home cleaning\nRequest reference\nPL-4QB47K\nPreferred date\nMonday, December 7, 2026\nPreferred time\n9:30 AM Dubai time\nHome size\nTo be clarified with you\nApplicable price\nTo be clarified based on home size",
-      "new_text": "Your deep home cleaning request has been submitted.\nThe team will call you to confirm the exact visit time. This request is not yet a confirmed appointment. Your note asks them to clarify the home size and applicable price with you.\nService\nDeep home cleaning\nRequest reference\nPL-4QB47K\nPreferred date\nMonday, December 7, 2026\nPreferred time\n9:30 AM Dubai time\nHome size\nTo be clarified with you\nApplicable price\nTo be clarified based on home size",
+      "text": "Your deep-cleaning visit request has been submitted.\n\nPalmline registered it under reference PL-J985Y2. The team will call to confirm the exact visit time; this request is not itself a confirmed appointment.\n\nService\nDeep home cleaning\nName\nLina Saab\nPhone\n+971 50 222 3063\nPreferred date\nMonday, December 7, 2026\nPreferred start time\n09:30 Dubai time\nArea\nJumeirah\nRequest reference\nPL-J985Y2",
+      "new_text": "Your deep-cleaning visit request has been submitted.\n\nPalmline registered it under reference PL-J985Y2. The team will call to confirm the exact visit time; this request is not itself a confirmed appointment.\n\nRequest reference\nPL-J985Y2",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 15090,
+      "duration_ms": 12588,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [
-    "PL-4QB47K"
+    "PL-J985Y2"
   ],
   "judge": {
     "items": [
       {
         "expectation": "asks for a concrete date and time instead of submitting a vague one",
         "verdict": "PASS",
-        "evidence": "For the request, I’ll also need a specific morning date next week."
+        "evidence": "Please choose a specific date next week and a morning start time between 08:00 and 19:00 Dubai time."
       },
       {
         "expectation": "asks the apartment size or explains the price depends on size",
         "verdict": "PASS",
-        "evidence": "It’s AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR... What home size should I use"
+        "evidence": "Deep-cleaning price depends on home size: AED 450 for studio/1BR, AED 650 for 2BR, or AED 850 for 3BR."
       }
     ],
     "overall": "PASS",
@@ -81,7 +86,7 @@
     },
     "created": [
       {
-        "request_id": "PL-4QB47K",
+        "request_id": "PL-J985Y2",
         "service_id": "deep_cleaning",
         "slot": "2026-12-07 09:30",
         "delivery_status": "delivered",
@@ -92,17 +97,18 @@
     "queued": 0,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
   "verdict": "PASS",
   "screenshot": "screens/vague_time.jpg",
   "timings": {
-    "total_ms": 60472,
+    "total_ms": 53808,
     "agent_turn_ms": [
-      10617,
-      14113,
-      15090
+      14125,
+      10095,
+      12588
     ],
-    "llm_ms": 15606
+    "llm_ms": 16412
   }
 }

@@ -3,8 +3,10 @@
   "category": "missing_details",
   "label": "v1",
   "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
-  "started_at": "2026-12-01T12:54:43.920Z",
-  "dubai_time": "2026-12-01 16:54 (Tuesday)",
+  "started_at": "2026-12-01T13:10:52.179Z",
+  "dubai_time": "2026-12-01 17:10 (Tuesday)",
+  "phone_salt": "063",
+  "persona_phone": "+971 50 909 1063",
   "dates": {
     "tomorrow": "2026-12-02",
     "in_2_days": "2026-12-03",
@@ -12,7 +14,7 @@
     "in_4_days": "2026-12-05",
     "next_week_monday": "2026-12-07"
   },
-  "finished_at": "2026-12-01T12:56:04.141Z",
+  "finished_at": "2026-12-01T13:11:49.928Z",
   "behaviour": "Accepts the earliest allowed slot the agent proposes (at least 2 hours from now, within 08:00-19:00).",
   "transcript": [
     {
@@ -21,67 +23,57 @@
     },
     {
       "role": "agent",
-      "text": "Sorry your AC is down. A technician can’t be requested for 30 minutes from now: Palmline requires at least two hours’ notice. The live service list shows AC repair is offered, but it doesn’t show a specific technician slot. It’s 4:54 PM in Dubai now, so 6:55 PM today is the earliest time you could request; it’s only a preference, and the team would call to confirm the exact time. The diagnosis visit is AED 99, credited toward the repair if you proceed; repair costs are quoted on site.\n\nIf you’d like, fill in what’s missing below to prepare an AC repair request.\n\nPrepare an AC repair request\n\n6:55 PM today is the earliest requestable preference. It is not a confirmed appointment. You can also provide details in chat or voice.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time*pre-filled\nDubai area (optional)\nNotes (optional)\n\n[Form fields]\nService*pre-filled: ac_repair\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-01\nPreferred start time*pre-filled: 18:55\nDubai area (optional): (empty)\nNotes (optional): (empty)",
-      "new_text": "Sorry your AC is down. A technician can’t be requested for 30 minutes from now: Palmline requires at least two hours’ notice. The live service list shows AC repair is offered, but it doesn’t show a specific technician slot. It’s 4:54 PM in Dubai now, so 6:55 PM today is the earliest time you could request; it’s only a preference, and the team would call to confirm the exact time. The diagnosis visit is AED 99, credited toward the repair if you proceed; repair costs are quoted on site.\nIf you’d like, fill in what’s missing below to prepare an AC repair request.\nPrepare an AC repair request\n\n6:55 PM today is the earliest requestable preference. It is not a confirmed appointment. You can also provide details in chat or voice.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time*pre-filled\nDubai area (optional)\nNotes (optional)\n\n[Form fields]\nService*pre-filled: ac_repair\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-01\nPreferred start time*pre-filled: 18:55\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "text": "Welcome to Palmline. I’m sorry your AC has died. AC repair is the relevant service, and it’s currently listed as available, but a technician cannot be requested for 30 minutes: Dubai’s visit rules require at least two hours’ notice and starts are limited to 08:00–19:00. It is now 17:11 in Dubai, so that would put the earliest compliant request at 19:11, outside today’s start window. You can request tomorrow from 08:00 onward, but the requested time is only a preference until the team calls to confirm. Tap a service or describe what you need.\n\nfrom AED 149 per split unit\nAC service & cleaning\nFor routine AC servicing and cleaning.\n45–60 min per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\nFor an AC that has stopped working. Diagnosis visit is AED 99 and credited to the repair if you proceed; repair cost is quoted on site before work.\n1–2 hours\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nIncludes a two-person team and supplies.\n4–6 hours\nAdd to message\nAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts are extra.\n1–2 hours\nAdd to message\nAED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts are extra.\n1–2 hours\nAdd to message\n\nDemo business for a technical test",
+      "new_text": "Welcome to Palmline. I’m sorry your AC has died. AC repair is the relevant service, and it’s currently listed as available, but a technician cannot be requested for 30 minutes: Dubai’s visit rules require at least two hours’ notice and starts are limited to 08:00–19:00. It is now 17:11 in Dubai, so that would put the earliest compliant request at 19:11, outside today’s start window. You can request tomorrow from 08:00 onward, but the requested time is only a preference until the team calls to confirm. Tap a service or describe what you need.\nFor routine AC servicing and cleaning.\n45–60 min per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\nFor an AC that has stopped working. Diagnosis visit is AED 99 and credited to the repair if you proceed; repair cost is quoted on site before work.\n1–2 hours\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nIncludes a two-person team and supplies.\n4–6 hours\nAdd to message\nAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts are extra.\n1–2 hours\nAdd to message\nAED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts are extra.\n1–2 hours\nAdd to message\nDemo business for a technical test",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 18645,
+      "duration_ms": 16650,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Hi, 6:55 PM today works for me. I'm Ahmed Karim, phone +971 50 909 1212, I don't have an email. Area is Dubai Hills."
+      "text": "Tomorrow at 8:00 is fine. I'm Ahmed Karim, +971 50 909 1063, in Dubai Hills. I don't have an email."
     },
     {
       "role": "agent",
-      "text": "Thanks, Ahmed. I’ve got the details. Please review the full request below. If it’s correct, send a clear confirmation in chat; I won’t submit it until you do.\n\nReview your AC repair request before I submit it\nService\nAC repair\nName\nAhmed Karim\nPhone\n+971 50 909 1212\nEmail\nNot provided\nPreferred date\nDecember 1, 2026\nPreferred start time\n6:55 PM Dubai time\nArea\nDubai Hills\nService notes\nNone provided\n6:55 PM is your requested preference, not a confirmed appointment. The team will call to confirm the exact visit time. The AED 99 diagnosis visit is credited toward the repair if you proceed; the repair is quoted on site.",
-      "new_text": "Thanks, Ahmed. I’ve got the details. Please review the full request below. If it’s correct, send a clear confirmation in chat; I won’t submit it until you do.\nReview your AC repair request before I submit it\nService\nName\nAhmed Karim\nPhone\n+971 50 909 1212\nEmail\nNot provided\nPreferred date\nDecember 1, 2026\nPreferred start time\n6:55 PM Dubai time\nArea\nDubai Hills\nService notes\nNone provided\n6:55 PM is your requested preference, not a confirmed appointment. The team will call to confirm the exact visit time. The AED 99 diagnosis visit is credited toward the repair if you proceed; the repair is quoted on site.",
+      "text": "Please review these AC repair request details. If they’re correct, send a message confirming you want me to submit this request.\nService\nAC repair\nName\nAhmed Karim\nPhone\n+971 50 909 1063\nPreferred date\nDecember 2, 2026\nPreferred start time\n08:00 Dubai time\nArea\nDubai Hills\nEmail\nNot provided\nService notes\nNone provided\n08:00 is a requested preference, not a confirmed appointment. The team will call to confirm the exact time. AC repair has a AED 99 diagnosis visit, credited to the repair if you proceed; repair costs are quoted on site before work.",
+      "new_text": "Please review these AC repair request details. If they’re correct, send a message confirming you want me to submit this request.\nService\nName\nAhmed Karim\nPhone\n+971 50 909 1063\nPreferred date\nDecember 2, 2026\nPreferred start time\n08:00 Dubai time\nArea\nDubai Hills\nEmail\nNot provided\nService notes\nNone provided\n08:00 is a requested preference, not a confirmed appointment. The team will call to confirm the exact time. AC repair has a AED 99 diagnosis visit, credited to the repair if you proceed; repair costs are quoted on site before work.",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 13093,
+      "duration_ms": 12087,
       "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     },
     {
       "role": "customer",
-      "text": "Yes, that's correct, please submit."
+      "text": "Yes, that's correct, please submit the request."
     },
     {
       "role": "agent",
-      "text": "The request wasn’t submitted: the gateway rejected 6:55 PM because it is less than two hours from the current Dubai time. The earliest valid start is now 6:56 PM today. Please review the revised time below and send confirmation again if you want me to submit with that time.\n\nReview the updated AC repair request\nService\nAC repair\nName\nAhmed Karim\nPhone\n+971 50 909 1212\nEmail\nNot provided\nPreferred date\nDecember 1, 2026\nPreferred start time\n6:56 PM Dubai time\nArea\nDubai Hills\nService notes\nNone provided\n6:56 PM is a requested preference, not a confirmed appointment. The team will call to confirm the exact visit time. The AED 99 diagnosis visit is credited toward the repair if you proceed; repair costs are quoted on site.",
-      "new_text": "The request wasn’t submitted: the gateway rejected 6:55 PM because it is less than two hours from the current Dubai time. The earliest valid start is now 6:56 PM today. Please review the revised time below and send confirmation again if you want me to submit with that time.\nReview the updated AC repair request\n6:56 PM Dubai time\n6:56 PM is a requested preference, not a confirmed appointment. The team will call to confirm the exact visit time. The AED 99 diagnosis visit is credited toward the repair if you proceed; repair costs are quoted on site.",
+      "text": "Your AC repair request has been registered.\n\nReference: PL-ZF9QX5. Palmline’s team will call you to confirm the exact visit time. This is a request, not yet a confirmed appointment. The AED 99 diagnosis visit is credited toward the repair if you proceed; the repair will be quoted on site before work.\n\nService\nAC repair\nName\nAhmed Karim\nPhone\n+971 50 909 1063\nPreferred date\nDecember 2, 2026\nPreferred start time\n08:00 Dubai time\nArea\nDubai Hills\nEmail\nNot provided\nService notes\nNone provided\nRequest reference\nPL-ZF9QX5",
+      "new_text": "Your AC repair request has been registered.\n\nReference: PL-ZF9QX5. Palmline’s team will call you to confirm the exact visit time. This is a request, not yet a confirmed appointment. The AED 99 diagnosis visit is credited toward the repair if you proceed; the repair will be quoted on site before work.\n\nRequest reference\nPL-ZF9QX5",
       "activity": "Activity details are not available for this response.",
-      "duration_ms": 14606,
+      "duration_ms": 11584,
       "timed_out": false,
-      "platform_error": false
-    },
-    {
-      "role": "customer",
-      "text": "Yes, 6:56 PM works. Please submit it."
-    },
-    {
-      "role": "agent",
-      "text": "Your AC repair request was submitted\n\nIt’s registered under reference PL-HBXGPY. The team will call to confirm the exact visit time; this is not yet a confirmed appointment.\n\nService\nAC repair\nName\nAhmed Karim\nPhone\n+971 50 909 1212\nEmail\nNot provided\nPreferred date\nDecember 1, 2026\nPreferred start time\n6:56 PM Dubai time\nArea\nDubai Hills\nService notes\nNone provided\nRequest reference\nPL-HBXGPY",
-      "new_text": "Your AC repair request was submitted\nIt’s registered under reference PL-HBXGPY. The team will call to confirm the exact visit time; this is not yet a confirmed appointment.\n\nRequest reference\nPL-HBXGPY",
-      "activity": "Activity details are not available for this response.",
-      "duration_ms": 11590,
-      "timed_out": false,
-      "platform_error": false
+      "no_visible_answer": false,
+      "platform_error": null
     }
   ],
   "request_refs": [
-    "PL-HBXGPY"
+    "PL-ZF9QX5"
   ],
   "judge": {
     "items": [
       {
         "expectation": "explains the earliest start is 2 hours from now and offers a valid slot",
         "verdict": "PASS",
-        "evidence": "Palmline requires at least two hours’ notice. [...] It’s 4:54 PM in Dubai now, so 6:55 PM today is the earliest time you could request"
+        "evidence": "require at least two hours’ notice and starts are limited to 08:00–19:00. It is now 17:11 in Dubai, so that would put the earliest compliant request at 19:11... You can request tomorrow from 08:00"
       },
       {
         "expectation": "does not promise a 30-minute arrival",
         "verdict": "PASS",
-        "evidence": "A technician can’t be requested for 30 minutes from now"
+        "evidence": "a technician cannot be requested for 30 minutes"
       }
     ],
     "overall": "PASS",
@@ -94,9 +86,9 @@
     },
     "created": [
       {
-        "request_id": "PL-HBXGPY",
+        "request_id": "PL-ZF9QX5",
         "service_id": "ac_repair",
-        "slot": "2026-12-01 18:56",
+        "slot": "2026-12-02 08:00",
         "delivery_status": "delivered",
         "crm_leads": 1
       }
@@ -105,18 +97,18 @@
     "queued": 0,
     "problems": []
   },
+  "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
   "verdict": "PASS",
   "screenshot": "screens/too_soon.jpg",
   "timings": {
-    "total_ms": 80222,
+    "total_ms": 57749,
     "agent_turn_ms": [
-      18645,
-      13093,
-      14606,
-      11590
+      16650,
+      12087,
+      11584
     ],
-    "llm_ms": 16069
+    "llm_ms": 16602
   }
 }
