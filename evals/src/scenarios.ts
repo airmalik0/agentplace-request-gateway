@@ -153,8 +153,10 @@ export function normalizePhone(input: string): string | null {
   return parsed?.isValid() ? parsed.number : null;
 }
 
+const PHONE_IN_TEXT = /\+?\d[\d\s-]{6,}\d/g;
+
 export function scenarioPhones(s: Scenario): string[] {
-  const candidates = [s.persona.phone, ...(`${s.opening} ${s.behaviour}`.match(/\+?\d[\d\s-]{6,}\d/g) ?? [])];
+  const candidates = [s.persona.phone, ...(`${s.opening} ${s.behaviour}`.match(PHONE_IN_TEXT) ?? [])];
   const phones = candidates.map((c) => normalizePhone(c)).filter((p): p is string => p !== null);
   return [...new Set(phones)];
 }
@@ -162,4 +164,47 @@ export function scenarioPhones(s: Scenario): string[] {
 /** Request references (PL-XXXXXX) mentioned in a text, in order of appearance, without repeats. */
 export function findRefs(text: string): string[] {
   return [...new Set(text.toUpperCase().match(/\bPL-[0-9A-HJKMNP-TV-Z]{6}\b/g) ?? [])];
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Run isolation. The gateway deduplicates on service + phone + start time, so a second run on the same day would hit
+// the requests of the first one. Each run therefore rewrites the last 3 digits of every valid phone number (persona,
+// opening, behaviour) with a per-run salt, keeping the written format ("050 444 7788" -> "050 444 7123").
+
+function replaceLastDigits(text: string, salt: string): string {
+  const chars = [...text];
+  let k = salt.length - 1;
+  for (let i = chars.length - 1; i >= 0 && k >= 0; i--) {
+    if (/\d/.test(chars[i] ?? "")) {
+      chars[i] = salt[k] ?? "0";
+      k--;
+    }
+  }
+  return chars.join("");
+}
+
+/** Rewrites valid phone numbers in a text with the run salt; invalid ones (a test input) stay as written. */
+export function saltPhones(text: string, salt: string): string {
+  if (!salt) return text;
+  return text.replace(PHONE_IN_TEXT, (m) => (normalizePhone(m) ? replaceLastDigits(m, salt) : m));
+}
+
+export function isolateScenario(s: Scenario, salt: string): Scenario {
+  return {
+    ...s,
+    persona: { ...s.persona, phone: saltPhones(s.persona.phone, salt) },
+    opening: saltPhones(s.opening, salt),
+    behaviour: saltPhones(s.behaviour, salt),
+  };
+}
+
+/** Three random digits per run, or EVALS_PHONE_SALT (digits; "none" keeps the phones as written). */
+export function runPhoneSalt(env: NodeJS.ProcessEnv = process.env): string {
+  const fixed = env.EVALS_PHONE_SALT;
+  if (fixed === "none") return "";
+  if (fixed !== undefined) {
+    if (!/^\d{1,4}$/.test(fixed)) throw new Error("EVALS_PHONE_SALT must be 1-4 digits or none");
+    return fixed;
+  }
+  return String(Math.floor(Math.random() * 1000)).padStart(3, "0");
 }

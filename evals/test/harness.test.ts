@@ -8,10 +8,13 @@ import { buildSummary, renderCompareMd, type ScenarioResult } from "../src/repor
 import {
   dubaiNow,
   findRefs,
+  isolateScenario,
   parseScenarios,
   resolveDates,
   resolvePlaceholders,
+  runPhoneSalt,
   type Scenario,
+  saltPhones,
   scenarioPhones,
 } from "../src/scenarios.ts";
 import { checkState, diffState, type OpsRequest } from "../src/state.ts";
@@ -74,6 +77,24 @@ describe("placeholders", () => {
       "+971504447788",
       "+971501352468",
     ]);
+  });
+
+  it("salts valid phones per run and keeps their format", () => {
+    expect(saltPhones("Omar, 050 444 7788, and +971501234567. Bad: 12345", "123")).toBe(
+      "Omar, 050 444 7123, and +971501234123. Bad: 12345",
+    );
+    const s = {
+      persona: { name: "S", phone: "+971 50 123 4567", area: "" },
+      opening: "book it, Sara Haddad +971501234567",
+      behaviour: "Gives +971 50 135 2468 later",
+    } as Scenario;
+    const isolated = isolateScenario(s, "009");
+    expect(isolated.persona.phone).toBe("+971 50 123 4009");
+    expect(isolated.opening).toBe("book it, Sara Haddad +971501234009");
+    expect(scenarioPhones(isolated)).toEqual(["+971501234009", "+971501352009"]);
+    expect(saltPhones("050 444 7788", "")).toBe("050 444 7788");
+    expect(runPhoneSalt({ EVALS_PHONE_SALT: "none" })).toBe("");
+    expect(runPhoneSalt({})).toMatch(/^\d{3}$/);
   });
 
   it("finds request references", () => {

@@ -301,6 +301,9 @@ request ids and a timestamped log: [docs/test-report.md](docs/test-report.md). H
   have exactly one CRM lead. A scenario passes only when every rubric item passes and the state matches.
 - **Setup hooks**: `crm_fault` (CRM fault mode) and `pause_service` are applied before a case and undone after
   (also on Ctrl-C); those cases run alone, after the others.
+- **Run isolation**: the gateway deduplicates on service + phone + start time, so a second run on the same day would
+  hit the first run's requests. Each run rewrites the last 3 digits of every valid persona phone with a random salt,
+  keeping its format (`050 444 7788` -> `050 444 7123`); `EVALS_PHONE_SALT=<digits>|none` pins or disables it.
 
 ```bash
 npx playwright install chromium                       # once

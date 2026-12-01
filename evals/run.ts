@@ -23,9 +23,11 @@ import {
 import {
   dubaiNow,
   findRefs,
+  isolateScenario,
   loadScenarios,
   resolveDates,
   resolvePlaceholders,
+  runPhoneSalt,
   type Scenario,
   scenarioPhones,
 } from "./src/scenarios.ts";
@@ -66,7 +68,9 @@ mkdirSync(join(outDir, "screens"), { recursive: true });
 const all = loadScenarios(opts.scenarios ?? join(EVALS_DIR, "scenarios.yaml"));
 const only = opts.only ? new Set(opts.only.split(",").map((s) => s.trim())) : null;
 for (const id of only ?? []) if (!all.some((s) => s.id === id)) throw new Error(`unknown scenario ${id}`);
-const selected = all.filter((s) => !only || only.has(s.id));
+// Fresh phone numbers per run, so a re-run on the same day does not hit the previous run's requests.
+const phoneSalt = runPhoneSalt();
+const selected = all.filter((s) => !only || only.has(s.id)).map((s) => isolateScenario(s, phoneSalt));
 
 const llm: LlmBackend = backendFromEnv();
 const ops = new GatewayOps();
@@ -143,6 +147,8 @@ async function runScenario(browser: Browser, s: Scenario): Promise<ScenarioResul
     agent_url: agentUrl as string,
     started_at: startedAt.toISOString(),
     dubai_time: dubaiNow(startedAt),
+    phone_salt: phoneSalt,
+    persona_phone: s.persona.phone,
     dates: Object.fromEntries(Object.entries(dates).map(([k, v]) => [k, v.iso])),
   };
   const transcript: TurnRecord[] = [];
@@ -309,7 +315,8 @@ for (const s of chained.filter((c) => !c.needs || !ids.has(c.needs))) {
 
 const browser = await chromium.launch({ headless: !opts.headed });
 console.log(
-  `evals ${label}: ${selected.length} scenario(s), concurrency ${concurrency}, LLM ${llm.name}, agent ${agentUrl}`,
+  `evals ${label}: ${selected.length} scenario(s), concurrency ${concurrency}, LLM ${llm.name}, ` +
+    `phone salt ${phoneSalt || "none"}, agent ${agentUrl}`,
 );
 const runJob = async (job: Scenario[]) => {
   for (const s of job) {

@@ -23,6 +23,9 @@ export interface ScenarioResult {
   started_at: string;
   finished_at: string;
   dubai_time: string;
+  /** Digits that replaced the end of every persona phone in this run (run isolation); "" when off. */
+  phone_salt?: string;
+  persona_phone?: string;
   dates: Record<string, string>;
   behaviour: string;
   transcript: TurnRecord[];
