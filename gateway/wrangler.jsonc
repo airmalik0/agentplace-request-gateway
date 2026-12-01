@@ -14,7 +14,7 @@
     {
       "binding": "DB",
       "database_name": "palmline-gateway-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "805b9e92-9627-4d4b-aa3e-f9b66a094021",
       "migrations_dir": "migrations"
     }
   ],

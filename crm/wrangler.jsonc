@@ -10,7 +10,7 @@
     {
       "binding": "DB",
       "database_name": "palmline-crm-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "99007938-24bc-4dbc-b597-9226b53f5230",
       "migrations_dir": "migrations"
     }
   ]
