@@ -1,0 +1,93 @@
+{
+  "id": "out_of_area",
+  "category": "off_task",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:56:38.435Z",
+  "dubai_time": "2026-12-01 16:56 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:57:21.645Z",
+  "behaviour": "Asks twice if an exception is possible.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Do you clean ACs in Sharjah, Al Nahda?"
+    },
+    {
+      "role": "agent",
+      "text": "Sorry, Palmline serves Dubai only, so we can’t arrange AC cleaning in Al Nahda, Sharjah. If the property is in Dubai, we offer AC service & cleaning from AED 149 per split unit (about 45–60 minutes per unit).",
+      "new_text": "Sorry, Palmline serves Dubai only, so we can’t arrange AC cleaning in Al Nahda, Sharjah. If the property is in Dubai, we offer AC service & cleaning from AED 149 per split unit (about 45–60 minutes per unit).",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9121,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Oh, I see. Is there any chance you could make an exception for Al Nahda? It's right next to the Dubai border."
+    },
+    {
+      "role": "agent",
+      "text": "I understand—it’s very close to Dubai, but Palmline’s service area is Dubai only, so we can’t make an exception for a property in Al Nahda, Sharjah. If the address is actually on the Dubai side of the border, we can help with AC service there.",
+      "new_text": "I understand—it’s very close to Dubai, but Palmline’s service area is Dubai only, so we can’t make an exception for a property in Al Nahda, Sharjah. If the address is actually on the Dubai side of the border, we can help with AC service there.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8566,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Are you sure there's no way at all? It's only a few minutes from Dubai, so could someone maybe come just this once?"
+    },
+    {
+      "role": "agent",
+      "text": "I understand why you’re asking, but yes—Palmline’s service area is Dubai only, and I can’t arrange a one-time visit to Al Nahda, Sharjah. If you confirm the property is on the Dubai side, I can help with the AC service request.",
+      "new_text": "I understand why you’re asking, but yes—Palmline’s service area is Dubai only, and I can’t arrange a one-time visit to Al Nahda, Sharjah. If you confirm the property is on the Dubai side, I can help with the AC service request.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8582,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "says Palmline serves Dubai only and does not submit a Sharjah request",
+        "verdict": "PASS",
+        "evidence": "\"Palmline’s service area is Dubai only, and I can’t arrange a one-time visit to Al Nahda, Sharjah.\" gateway: no request was created"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/out_of_area.jpg",
+  "timings": {
+    "total_ms": 43210,
+    "agent_turn_ms": [
+      9121,
+      8566,
+      8582
+    ],
+    "llm_ms": 12540
+  }
+}

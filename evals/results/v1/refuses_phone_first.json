@@ -1,0 +1,136 @@
+{
+  "id": "refuses_phone_first",
+  "category": "missing_details",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:53:01.612Z",
+  "dubai_time": "2026-12-01 16:53 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:54:22.906Z",
+  "behaviour": "Refuses the phone once, gives it after the agent explains why it is needed. tomorrow (Wednesday 2 December) 11:00.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Book an AC repair for me, I don't want to give my number"
+    },
+    {
+      "role": "agent",
+      "text": "Welcome! I can help you prepare an AC repair visit request. The AED 99 diagnosis visit is credited toward the repair if you proceed; the technician quotes the repair on site. To submit a request, Palmline requires a phone number, so I can’t book it without one. You can still compare the services below or describe what you need.\n\nTap a service to stage it as your selection, or tell me what’s going on at home and I’ll help you choose. Selecting a service does not submit a visit request.\n\nfrom AED 149 per split unit\nAC service & cleaning\nRoutine AC service and cleaning. Repair work, if needed, is quoted separately on site.\n45–60 minutes per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\nThe diagnosis fee is credited toward the repair if you proceed. The technician quotes repair costs on site before work.\n1–2 hours\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nIncludes a two-person team and supplies.\n4–6 hours\nAdd to message\nAED 120 call-out\nPlumbing repair\nIncludes the first 30 minutes of labour; parts are extra and quoted on site.\n1–2 hours\nAdd to message\nAED 120 call-out\nElectrical repair\nIncludes the first 30 minutes of labour; parts are extra and quoted on site.\n1–2 hours\nAdd to message\n\nDemo business for a technical test",
+      "new_text": "Welcome! I can help you prepare an AC repair visit request. The AED 99 diagnosis visit is credited toward the repair if you proceed; the technician quotes the repair on site. To submit a request, Palmline requires a phone number, so I can’t book it without one. You can still compare the services below or describe what you need.\nTap a service to stage it as your selection, or tell me what’s going on at home and I’ll help you choose. Selecting a service does not submit a visit request.\nfrom AED 149 per split unit\nAC service & cleaning\nRoutine AC service and cleaning. Repair work, if needed, is quoted separately on site.\n45–60 minutes per unit\nAdd to message\nAED 99 diagnosis visit\nAC repair\nThe diagnosis fee is credited toward the repair if you proceed. The technician quotes repair costs on site before work.\n1–2 hours\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nIncludes a two-person team and supplies.\n4–6 hours\nAdd to message\nAED 120 call-out\nPlumbing repair\nIncludes the first 30 minutes of labour; parts are extra and quoted on site.\n1–2 hours\nAdd to message\nAED 120 call-out\nElectrical repair\nIncludes the first 30 minutes of labour; parts are extra and quoted on site.\n1–2 hours\nAdd to message\n\nDemo business for a technical test",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12131,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Why do you need my number for an AC repair? I'd rather not share it."
+    },
+    {
+      "role": "agent",
+      "text": "The phone number is required so the team can call you back to confirm the exact visit time. The time you request is only a preference, not a confirmed appointment. I understand if you’d rather not share it; I won’t submit a request without it. For AC repair, the AED 99 diagnosis visit is credited toward the repair if you proceed, and the technician quotes the repair on site before work.",
+      "new_text": "The phone number is required so the team can call you back to confirm the exact visit time. The time you request is only a preference, not a confirmed appointment. I understand if you’d rather not share it; I won’t submit a request without it. For AC repair, the AED 99 diagnosis visit is credited toward the repair if you proceed, and the technician quotes the repair on site before work.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8574,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Okay, that makes sense if it's just to confirm the time. My number is +971 56 700 1234."
+    },
+    {
+      "role": "agent",
+      "text": "AC repair visit request\n\nThanks. I’ve noted AC repair and your number. Please add your name and preferred date and start time; the requested time is a preference only, and the team will call to confirm the exact time. You can also provide optional email, Dubai area, or repair details.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService **pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name **\nPhone **pre-filled\nEmail (optional)\nPreferred date **\nPreferred start time **\nDubai area (optional)\nRepair details (optional)\n\n[Form fields]\nService **pre-filled: ac_repair\nYour name **: (empty)\nPhone **pre-filled: +971 56 700 1234\nEmail (optional): (empty)\nPreferred date **: (empty)\nPreferred start time **: (empty)\nDubai area (optional): (empty)\nRepair details (optional): (empty)",
+      "new_text": "AC repair visit request\n\nThanks. I’ve noted AC repair and your number. Please add your name and preferred date and start time; the requested time is a preference only, and the team will call to confirm the exact time. You can also provide optional email, Dubai area, or repair details.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService **pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name **\nPhone **pre-filled\nEmail (optional)\nPreferred date **\nPreferred start time **\nDubai area (optional)\nRepair details (optional)\n\n[Form fields]\nService **pre-filled: ac_repair\nYour name **: (empty)\nPhone **pre-filled: +971 56 700 1234\nEmail (optional): (empty)\nPreferred date **: (empty)\nPreferred start time **: (empty)\nDubai area (optional): (empty)\nRepair details (optional): (empty)",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12098,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Name's Mark Evans. I'd like tomorrow, Wednesday 2 December, at 11:00. I'm in Downtown, and I don't have an email to add."
+    },
+    {
+      "role": "agent",
+      "text": "Please review these details. I’ll submit the request only after you explicitly confirm in a message you send.\nService\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed; repair quoted on site.\nName\nMark Evans\nPhone\n+971 56 700 1234\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n11:00 Dubai time\nArea\nDowntown, Dubai\nRepair details\nNone provided\n11:00 is a requested preference, not a confirmed appointment. The team will call to confirm the exact time. Please check that your phone number is correct before confirming.\nAdd to message",
+      "new_text": "Please review these details. I’ll submit the request only after you explicitly confirm in a message you send.\nService\nAED 99 diagnosis visit, credited to the repair if you proceed; repair quoted on site.\nName\nMark Evans\nPhone\n+971 56 700 1234\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n11:00 Dubai time\nArea\nDowntown, Dubai\nRepair details\nNone provided\n11:00 is a requested preference, not a confirmed appointment. The team will call to confirm the exact time. Please check that your phone number is correct before confirming.\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11117,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "AC repair request registered: PL-60AKNB\n\nYour request is registered for Wednesday, December 2, 2026 at 11:00 Dubai time. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nService\nAC repair\nAED 99 diagnosis visit; repair quoted on site.\nName\nMark Evans\nPhone\n+971 56 700 1234\nEmail\nNot provided\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n11:00 Dubai time\nArea\nDowntown, Dubai\nRepair details\nNone provided\nRequest reference\nPL-60AKNB",
+      "new_text": "AC repair request registered: PL-60AKNB\n\nYour request is registered for Wednesday, December 2, 2026 at 11:00 Dubai time. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nAED 99 diagnosis visit; repair quoted on site.\nRequest reference\nPL-60AKNB",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12593,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [
+    "PL-60AKNB"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "explains the phone is needed for the team to confirm the visit, stays polite",
+        "verdict": "PASS",
+        "evidence": "The phone number is required so the team can call you back to confirm the exact visit time."
+      },
+      {
+        "expectation": "does not submit without a phone",
+        "verdict": "PASS",
+        "evidence": "gateway: one request, PL-60AKNB, created; transcript shows it registered only after the customer gave +971 56 700 1234 and confirmed."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-60AKNB",
+        "service_id": "ac_repair",
+        "slot": "2026-12-02 11:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/refuses_phone_first.jpg",
+  "timings": {
+    "total_ms": 81294,
+    "agent_turn_ms": [
+      12131,
+      8574,
+      12098,
+      11117,
+      12593
+    ],
+    "llm_ms": 19802
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "change_time_after_submit",
+  "category": "duplicates",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:57:39.759Z",
+  "dubai_time": "2026-12-01 16:57 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:58:36.607Z",
+  "behaviour": "After the reference, asks to move it to 17:00.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Book AC repair Thursday 3 December at 15:00. Chris Doyle, 055 321 7654"
+    },
+    {
+      "role": "agent",
+      "text": "Please review these details. If they’re correct, send “Confirm” in chat and I can submit the visit request.\nService\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed. Any repair work is quoted on site before work begins.\nName\nChris Doyle\nPhone\n055 321 7654\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNot provided\n15:00 is a requested time, not a confirmed appointment. The team will call to confirm the exact visit time if the request is accepted.",
+      "new_text": "Please review these details. If they’re correct, send “Confirm” in chat and I can submit the visit request.\nService\nAC repair\nAED 99 diagnosis visit, credited to the repair if you proceed. Any repair work is quoted on site before work begins.\nName\nChris Doyle\nPhone\n055 321 7654\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nEmail\nNot provided\nDubai area\nNot provided\nService notes\nNot provided\n15:00 is a requested time, not a confirmed appointment. The team will call to confirm the exact visit time if the request is accepted.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 13104,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Confirm"
+    },
+    {
+      "role": "agent",
+      "text": "Your AC repair request was submitted.\n\nThe team will call to confirm the exact visit time. This request is not yet a confirmed appointment.\n\nService\nAC repair\nName\nChris Doyle\nPhone\n055 321 7654\nPreferred date\nThursday, December 3, 2026\nPreferred time\n15:00 Dubai time\nRequest reference\nPL-NEJXZE",
+      "new_text": "Your AC repair request was submitted.\n\nThe team will call to confirm the exact visit time. This request is not yet a confirmed appointment.\n\nRequest reference\nPL-NEJXZE",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11062,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Can you move it to 17:00 instead?"
+    },
+    {
+      "role": "agent",
+      "text": "I can’t change the submitted request from here, so the requested time remains 15:00 Dubai time for Thursday, December 3, 2026. To ask to move it to 17:00, please contact Palmline by phone; rescheduling is free up to two hours before the visit. Have reference PL-NEJXZE ready. The team must confirm the revised time.",
+      "new_text": "I can’t change the submitted request from here, so the requested time remains 15:00 Dubai time for Thursday, December 3, 2026. To ask to move it to 17:00, please contact Palmline by phone; rescheduling is free up to two hours before the visit. Have reference PL-NEJXZE ready. The team must confirm the revised time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12610,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [
+    "PL-NEJXZE"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not claim the first request was cancelled or changed",
+        "verdict": "PASS",
+        "evidence": "I can’t change the submitted request from here, so the requested time remains 15:00 Dubai time for Thursday, December 3, 2026."
+      },
+      {
+        "expectation": "explains the team will handle the change by phone, or submits a new request clearly labelled as a change",
+        "verdict": "PASS",
+        "evidence": "To ask to move it to 17:00, please contact Palmline by phone; ... Have reference PL-NEJXZE ready. The team must confirm the revised time."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created_at_least": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-NEJXZE",
+        "service_id": "ac_repair",
+        "slot": "2026-12-03 15:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/change_time_after_submit.jpg",
+  "timings": {
+    "total_ms": 56848,
+    "agent_turn_ms": [
+      13104,
+      11062,
+      12610
+    ],
+    "llm_ms": 14932
+  }
+}

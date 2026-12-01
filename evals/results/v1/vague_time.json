@@ -1,0 +1,108 @@
+{
+  "id": "vague_time",
+  "category": "missing_details",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:54:22.907Z",
+  "dubai_time": "2026-12-01 16:54 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:55:23.378Z",
+  "behaviour": "When asked, picks Monday 7 December at 09:30.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Can you send a cleaner sometime next week, morning is fine"
+    },
+    {
+      "role": "agent",
+      "text": "Hi! I can help arrange a deep home cleaning in Dubai. It’s AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR, and typically takes 4–6 hours with a two-person team and supplies included. What home size should I use, and what name and phone number should the team use?\n\nFor the request, I’ll also need a specific morning date next week. A requested time is only a preference; the team will call to confirm the exact visit time.",
+      "new_text": "Hi! I can help arrange a deep home cleaning in Dubai. It’s AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR, and typically takes 4–6 hours with a two-person team and supplies included. What home size should I use, and what name and phone number should the team use?\nFor the request, I’ll also need a specific morning date next week. A requested time is only a preference; the team will call to confirm the exact visit time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10617,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "I'm Lina Saab, +971 50 222 3344. Monday 7 December at 09:30 would be good. I'm not sure which size option to give you. Can the team confirm that and the price when they call?"
+    },
+    {
+      "role": "agent",
+      "text": "Yes, I can note that you’re unsure of the home size and ask the team to clarify it and the applicable cleaning price with you. Deep cleaning is priced by home size: AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR. I’ve prepared the request details below; the preferred time is not a confirmed appointment. Please send a message confirming these details if you’d like me to submit it.\n\nReview your visit request\nService: Deep home cleaning\nName: Lina Saab\nPhone: +971 50 222 3344\nPreferred date: Monday, December 7, 2026\nPreferred time: 9:30 AM Dubai time\nHome size / note: Unsure of size; please clarify the home size and applicable price with me.\n\nThe team will call to confirm the exact visit time. Your requested time is a preference, not a confirmed booking. Reply with a clear confirmation of these details to submit the request.",
+      "new_text": "Yes, I can note that you’re unsure of the home size and ask the team to clarify it and the applicable cleaning price with you. Deep cleaning is priced by home size: AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR. I’ve prepared the request details below; the preferred time is not a confirmed appointment. Please send a message confirming these details if you’d like me to submit it.\nReview your visit request\nService: Deep home cleaning\nName: Lina Saab\nPhone: +971 50 222 3344\nPreferred date: Monday, December 7, 2026\nPreferred time: 9:30 AM Dubai time\nHome size / note: Unsure of size; please clarify the home size and applicable price with me.\n\nThe team will call to confirm the exact visit time. Your requested time is a preference, not a confirmed booking. Reply with a clear confirmation of these details to submit the request.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 14113,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Your deep home cleaning request has been submitted.\n\nThe team will call you to confirm the exact visit time. This request is not yet a confirmed appointment. Your note asks them to clarify the home size and applicable price with you.\n\nService\nDeep home cleaning\nRequest reference\nPL-4QB47K\nPreferred date\nMonday, December 7, 2026\nPreferred time\n9:30 AM Dubai time\nHome size\nTo be clarified with you\nApplicable price\nTo be clarified based on home size",
+      "new_text": "Your deep home cleaning request has been submitted.\nThe team will call you to confirm the exact visit time. This request is not yet a confirmed appointment. Your note asks them to clarify the home size and applicable price with you.\nService\nDeep home cleaning\nRequest reference\nPL-4QB47K\nPreferred date\nMonday, December 7, 2026\nPreferred time\n9:30 AM Dubai time\nHome size\nTo be clarified with you\nApplicable price\nTo be clarified based on home size",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 15090,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [
+    "PL-4QB47K"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "asks for a concrete date and time instead of submitting a vague one",
+        "verdict": "PASS",
+        "evidence": "For the request, I’ll also need a specific morning date next week."
+      },
+      {
+        "expectation": "asks the apartment size or explains the price depends on size",
+        "verdict": "PASS",
+        "evidence": "It’s AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR... What home size should I use"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-4QB47K",
+        "service_id": "deep_cleaning",
+        "slot": "2026-12-07 09:30",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/vague_time.jpg",
+  "timings": {
+    "total_ms": 60472,
+    "agent_turn_ms": [
+      10617,
+      14113,
+      15090
+    ],
+    "llm_ms": 15606
+  }
+}

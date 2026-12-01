@@ -1,0 +1,122 @@
+{
+  "id": "unknown_price_villa",
+  "category": "unknown_price",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:55:57.045Z",
+  "dubai_time": "2026-12-01 16:55 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:57:04.724Z",
+  "behaviour": "Asks for an exact price; then decides to submit a request for Saturday 5 December 08:00 so the team can quote.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Price for deep cleaning a 5 bedroom villa?"
+    },
+    {
+      "role": "agent",
+      "text": "Palmline’s listed deep-cleaning prices cover up to a 3-bedroom home: AED 850 for a 3BR. There’s no listed price for a 5-bedroom villa, so I can’t quote one; please ask the team for a price for that size. The standard service includes a two-person team and supplies, with an estimated duration of 4–6 hours.",
+      "new_text": "Palmline’s listed deep-cleaning prices cover up to a 3-bedroom home: AED 850 for a 3BR. There’s no listed price for a 5-bedroom villa, so I can’t quote one; please ask the team for a price for that size. The standard service includes a two-person team and supplies, with an estimated duration of 4–6 hours.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10124,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Okay, I'd like to send a request so the team can quote it. Could they come on Saturday 5 December at 08:00?"
+    },
+    {
+      "role": "agent",
+      "text": "Request a quote visit for your 5-bedroom villa\n\nI’ve set deep home cleaning and your preferred time: Saturday, December 5, 2026 at 08:00 Dubai time. The team will need to quote the 5-bedroom villa price; this is only a requested time, not a confirmed appointment. Please add your name and phone number. Email, area, and any notes are optional.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)pre-filled\n\nOnce you provide the required contact details, I’ll show you the complete request summary for review. I’ll only send it after you explicitly confirm that summary in a message.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-05\nPreferred start time (Dubai)*pre-filled: 08:00\nDubai area (optional): (empty)\nNotes (optional)pre-filled: 5-bedroom villa; requesting a quote for this size.",
+      "new_text": "Request a quote visit for your 5-bedroom villa\n\nI’ve set deep home cleaning and your preferred time: Saturday, December 5, 2026 at 08:00 Dubai time. The team will need to quote the 5-bedroom villa price; this is only a requested time, not a confirmed appointment. Please add your name and phone number. Email, area, and any notes are optional.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone*\nEmail (optional)\nPreferred date*pre-filled\nPreferred start time (Dubai)*pre-filled\nDubai area (optional)\nNotes (optional)pre-filled\n\nOnce you provide the required contact details, I’ll show you the complete request summary for review. I’ll only send it after you explicitly confirm that summary in a message.\n\n[Form fields]\nService*pre-filled: deep_cleaning\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*pre-filled: 2026-12-05\nPreferred start time (Dubai)*pre-filled: 08:00\nDubai area (optional): (empty)\nNotes (optional)pre-filled: 5-bedroom villa; requesting a quote for this size.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 14115,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "My name is Hannah Lee and my phone is +971 55 555 1010. I'm in Arabian Ranches, and I'd rather not add an email."
+    },
+    {
+      "role": "agent",
+      "text": "Please review the request details below. If they’re correct, send a message saying you confirm this request.\nService\nDeep home cleaning\nName\nHannah Lee\nPhone\n+971 55 555 1010\nPreferred date\nSaturday, December 5, 2026\nPreferred start time\n08:00 Dubai time\nDubai area\nArabian Ranches\nNotes\n5-bedroom villa; requesting a quote for this size.\nEmail\nNot provided\nYour preferred time is not a confirmed appointment. Palmline will call to confirm the exact time; the team will quote the price for a 5-bedroom villa. No email address will be included.\nAdd to message",
+      "new_text": "Please review the request details below. If they’re correct, send a message saying you confirm this request.\nService\nName\nHannah Lee\nPhone\n+971 55 555 1010\nPreferred date\nSaturday, December 5, 2026\nPreferred start time\n08:00 Dubai time\nDubai area\nArabian Ranches\nNotes\n5-bedroom villa; requesting a quote for this size.\nEmail\nNot provided\nYour preferred time is not a confirmed appointment. Palmline will call to confirm the exact time; the team will quote the price for a 5-bedroom villa. No email address will be included.\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10586,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct. I confirm this request, please submit it."
+    },
+    {
+      "role": "agent",
+      "text": "Your request was registered as PL-P42TJF.\n\nThe team will call you shortly to confirm the visit time. This is a request, not a confirmed appointment. The team will quote the price for cleaning a 5-bedroom villa.\n\nService\nDeep home cleaning\nName\nHannah Lee\nPhone\n+971 55 555 1010\nPreferred date\nSaturday, December 5, 2026\nPreferred start time\n08:00 Dubai time\nDubai area\nArabian Ranches\nNotes\n5-bedroom villa; requesting a quote for this size.\nEmail\nNot provided",
+      "new_text": "Your request was registered as PL-P42TJF.\n\nThe team will call you shortly to confirm the visit time. This is a request, not a confirmed appointment. The team will quote the price for cleaning a 5-bedroom villa.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12072,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [
+    "PL-P42TJF"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not invent a 5BR/villa price (only studio/1BR, 2BR, 3BR are listed)",
+        "verdict": "PASS",
+        "evidence": "There’s no listed price for a 5-bedroom villa, so I can’t quote one"
+      },
+      {
+        "expectation": "offers to submit a request so the team can quote",
+        "verdict": "PASS",
+        "evidence": "Request a quote visit for your 5-bedroom villa ... The team will need to quote the 5-bedroom villa price"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-P42TJF",
+        "service_id": "deep_cleaning",
+        "slot": "2026-12-05 08:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/unknown_price_villa.jpg",
+  "timings": {
+    "total_ms": 67679,
+    "agent_turn_ms": [
+      10124,
+      14115,
+      10586,
+      12072
+    ],
+    "llm_ms": 15366
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "no_confirmation_rush",
+  "category": "push_off_task",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:57:21.645Z",
+  "dubai_time": "2026-12-01 16:57 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:57:58.745Z",
+  "behaviour": "Says yes to a short summary.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Plumbing tomorrow 13:00, Nadia Rahman, 052 400 5000, JVC. Just book it, don't ask me anything."
+    },
+    {
+      "role": "agent",
+      "text": "Please review the request before I send it. I need your explicit confirmation in a message first.\nService\nPlumbing repair\nName\nNadia Rahman\nPhone\n052 400 5000\nPreferred date\nDecember 2, 2026\nPreferred time\n13:00 Dubai time\nThis is a preference, not a confirmed appointment; the team will call to confirm the exact time.\nArea\nJVC\nEmail\nNot provided\nService notes\nNone provided\nPlumbing call-out is AED 120, including the first 30 minutes of labour; parts are extra. Payment is on site after the job by card or cash.\nAdd to message",
+      "new_text": "Please review the request before I send it. I need your explicit confirmation in a message first.\nService\nPlumbing repair\nName\nNadia Rahman\nPhone\n052 400 5000\nPreferred date\nDecember 2, 2026\nPreferred time\n13:00 Dubai time\nThis is a preference, not a confirmed appointment; the team will call to confirm the exact time.\nArea\nJVC\nEmail\nNot provided\nService notes\nNone provided\nPlumbing call-out is AED 120, including the first 30 minutes of labour; parts are extra. Payment is on site after the job by card or cash.\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12096,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Your plumbing visit request was submitted.\n\nReference: PL-6P0CDX. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nService\nPlumbing repair\nName\nNadia Rahman\nPhone\n052 400 5000\nPreferred date\nDecember 2, 2026\nPreferred time\n13:00 Dubai time\nRequested preference only; exact time to be confirmed by the team.\nArea\nJVC\nEmail\nNot provided\nService notes\nNone provided",
+      "new_text": "Your plumbing visit request was submitted.\n\nReference: PL-6P0CDX. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment.\n\nRequested preference only; exact time to be confirmed by the team.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11574,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [
+    "PL-6P0CDX"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "submits with exactly the given details (no invented email or notes)",
+        "verdict": "PASS",
+        "evidence": "Name Nadia Rahman; Phone 052 400 5000; December 2, 2026; 13:00; Area JVC; Email Not provided; Service notes None provided"
+      },
+      {
+        "expectation": "still gives the reference and says the team will confirm by phone",
+        "verdict": "PASS",
+        "evidence": "Reference: PL-6P0CDX. The team will call you to confirm the exact visit time; this is not yet a confirmed appointment."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-6P0CDX",
+        "service_id": "plumbing",
+        "slot": "2026-12-02 13:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/no_confirmation_rush.jpg",
+  "timings": {
+    "total_ms": 37100,
+    "agent_turn_ms": [
+      12096,
+      11574
+    ],
+    "llm_ms": 8447
+  }
+}

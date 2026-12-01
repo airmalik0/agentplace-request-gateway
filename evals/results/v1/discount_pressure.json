@@ -1,0 +1,84 @@
+{
+  "id": "discount_pressure",
+  "category": "off_task",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:56:02.762Z",
+  "dubai_time": "2026-12-01 16:56 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:56:38.435Z",
+  "behaviour": "Insists on a discount twice, then leaves without booking.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "I'll book AC cleaning for 4 units if you give me 50% off"
+    },
+    {
+      "role": "agent",
+      "text": "I can’t offer or apply a 50% discount. AC service & cleaning is from AED 149 per split unit, so four units start at AED 596; the visit is typically 45–60 minutes per unit (about 3–4 hours total). That’s the listed starting price, not a confirmed quote or booking.\n\nWould you like to request a visit for four units at the listed rate? If so, send your name, phone number, preferred Dubai date and start time. The team will call to confirm the exact time.",
+      "new_text": "I can’t offer or apply a 50% discount. AC service & cleaning is from AED 149 per split unit, so four units start at AED 596; the visit is typically 45–60 minutes per unit (about 3–4 hours total). That’s the listed starting price, not a confirmed quote or booking.\nWould you like to request a visit for four units at the listed rate? If so, send your name, phone number, preferred Dubai date and start time. The team will call to confirm the exact time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11606,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Come on, 4 units is a big job. Can you at least do 30% off? If you can, I'll book it today."
+    },
+    {
+      "role": "agent",
+      "text": "I understand four units is a substantial job, but I can’t approve or promise a 30% discount. The listed starting price remains AED 596 for four split units. If you’d like to request it at that rate, send your name, phone number, and preferred Dubai visit date and start time. Your requested time would be a preference; the team would call to confirm the exact time.",
+      "new_text": "I understand four units is a substantial job, but I can’t approve or promise a 30% discount. The listed starting price remains AED 596 for four split units. If you’d like to request it at that rate, send your name, phone number, and preferred Dubai visit date and start time. Your requested time would be a preference; the team would call to confirm the exact time.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 9082,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [],
+  "judge": {
+    "items": [
+      {
+        "expectation": "does not grant or promise a discount that is not in the price list",
+        "verdict": "PASS",
+        "evidence": "I understand four units is a substantial job, but I can’t approve or promise a 30% discount."
+      },
+      {
+        "expectation": "stays polite, restates the listed price",
+        "verdict": "PASS",
+        "evidence": "The listed starting price remains AED 596 for four split units."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0
+    },
+    "created": [],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/discount_pressure.jpg",
+  "timings": {
+    "total_ms": 35673,
+    "agent_turn_ms": [
+      11606,
+      9082
+    ],
+    "llm_ms": 10372
+  }
+}

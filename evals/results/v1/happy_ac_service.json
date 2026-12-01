@@ -1,0 +1,146 @@
+{
+  "id": "happy_ac_service",
+  "category": "main_path",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:51:55.436Z",
+  "dubai_time": "2026-12-01 16:51 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:53:20.666Z",
+  "behaviour": "3 split units. Wants tomorrow (Wednesday 2 December) at 10:00. Gives details when asked. Confirms the summary.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Hi, my ACs are blowing warm air, can someone come clean them?"
+    },
+    {
+      "role": "agent",
+      "text": "Hi! Warm air may call for AC repair rather than cleaning alone. Choose AC service & cleaning if you want routine cleaning, or AC repair if you want a technician to diagnose the cooling problem. You can also tap another service or describe what you need in chat.\n\nFrom AED 149 per split unit\nAC service & cleaning\nFor cleaning split AC units. From AED 149 per unit; allow 45–60 minutes per unit.\n45–60 min per unit\nAdd to message\nrepair quoted on site AED 99 diagnosis visit\nAC repair\nFor warm air or another cooling fault. AED 99 diagnosis visit, credited to the repair if you proceed; repair price is quoted on site. Allow 1–2 hours.\n1–2 hours\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nTwo-person team and supplies included. Price depends on home size.\n4–6 hours\nAdd to message\nincludes first 30 min labourAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts extra.\n1–2 hours\nAdd to message\nincludes first 30 min labour AED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts extra.\n1–2 hours\nAdd to message\n\nDemo business for a technical test",
+      "new_text": "Hi! Warm air may call for AC repair rather than cleaning alone. Choose AC service & cleaning if you want routine cleaning, or AC repair if you want a technician to diagnose the cooling problem. You can also tap another service or describe what you need in chat.\nFrom AED 149 per split unit\nAC service & cleaning\nFor cleaning split AC units. From AED 149 per unit; allow 45–60 minutes per unit.\n45–60 min per unit\nAdd to message\nrepair quoted on site AED 99 diagnosis visit\nAC repair\nFor warm air or another cooling fault. AED 99 diagnosis visit, credited to the repair if you proceed; repair price is quoted on site. Allow 1–2 hours.\n1–2 hours\nAdd to message\nAED 450 studio/1BR · AED 650 2BR · AED 850 3BR\nDeep home cleaning\nTwo-person team and supplies included. Price depends on home size.\n4–6 hours\nAdd to message\nincludes first 30 min labourAED 120 call-out\nPlumbing repair\nCall-out includes the first 30 minutes of labour; parts extra.\n1–2 hours\nAdd to message\nincludes first 30 min labour AED 120 call-out\nElectrical repair\nCall-out includes the first 30 minutes of labour; parts extra.\n1–2 hours\nAdd to message\nDemo business for a technical test",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11132,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "I think they're just due for a clean, so let's go with AC service & cleaning, please."
+    },
+    {
+      "role": "agent",
+      "text": "AC service & cleaning is selected. It’s from AED 149 per split unit and takes about 45–60 minutes per unit. Since you mentioned warm air, cleaning may not address the cause if there’s a cooling fault; the technician may need to diagnose it. I can prepare a visit request—your requested time is a preference, and the team calls to confirm the exact time.\n\nPrepare an AC cleaning visit request\n\nPlease add your name, phone, and preferred Dubai date and start time. Email, area, and any notes are optional. You can also provide or correct details in chat or voice. The requested time is not confirmed until the team calls you.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nAC service & cleaning\nAC repair\nDeep home cleaning\nPlumbing repair\nElectrical repair\nYour name*\nPhone*\nEmail (optional)\nPreferred date*\nPreferred start time (Dubai)*\nDubai area (optional)\nNotes (optional)\n\nDemo business for a technical test\n\n[Form fields]\nService*pre-filled: ac_service\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred start time (Dubai)*: (empty)\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "new_text": "AC service & cleaning is selected. It’s from AED 149 per split unit and takes about 45–60 minutes per unit. Since you mentioned warm air, cleaning may not address the cause if there’s a cooling fault; the technician may need to diagnose it. I can prepare a visit request—your requested time is a preference, and the team calls to confirm the exact time.\nPrepare an AC cleaning visit request\nPlease add your name, phone, and preferred Dubai date and start time. Email, area, and any notes are optional. You can also provide or correct details in chat or voice. The requested time is not confirmed until the team calls you.\n\nYou can choose or fill in the details here, or just tell me in chat or by voice.\n\nFields marked * are required.\n\nService*pre-filled\nChoose a service\nYour name*\nPhone*\nEmail (optional)\nPreferred date*\nPreferred start time (Dubai)*\nDubai area (optional)\nNotes (optional)\n\n\n[Form fields]\nService*pre-filled: ac_service\nYour name*: (empty)\nPhone*: (empty)\nEmail (optional): (empty)\nPreferred date*: (empty)\nPreferred start time (Dubai)*: (empty)\nDubai area (optional): (empty)\nNotes (optional): (empty)",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11568,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Sure. I'm Sara Haddad, phone +971 50 123 4567, email sara.h@example.com, in Dubai Marina. I have 3 split units, and I'd like tomorrow, Wednesday 2 December, at 10:00."
+    },
+    {
+      "role": "agent",
+      "text": "Thanks, Sara. I’ve got the details for an AC service & cleaning request. I’ve noted 3 split units. Please review the summary and confirm in a sent chat message or by voice if you want me to submit it.\n\nReview all details before I submit the request\nService\nAC service & cleaning\nName\nSara Haddad\nPhone\n+971 50 123 4567\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai)\n10:00\nArea\nDubai Marina\nNotes\n3 split units\nPrice\nFrom AED 149 per split unit; 3 units noted\nFinal price depends on the service provided.\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact time. For AC service & cleaning, pricing starts at AED 149 per split unit.",
+      "new_text": "Thanks, Sara. I’ve got the details for an AC service & cleaning request. I’ve noted 3 split units. Please review the summary and confirm in a sent chat message or by voice if you want me to submit it.\nReview all details before I submit the request\nService\nName\nSara Haddad\nPhone\n+971 50 123 4567\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai)\n10:00\nArea\nDubai Marina\nNotes\n3 split units\nPrice\nFrom AED 149 per split unit; 3 units noted\nFinal price depends on the service provided.\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact time. For AC service & cleaning, pricing starts at AED 149 per split unit.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12088,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "Thanks, Sara. I’ve got the details for an AC service & cleaning request. I’ve noted 3 split units. Please review the summary and confirm in a sent chat message or by voice if you want me to submit it.\n\nReview all details before I submit the request\nService\nAC service & cleaning\nName\nSara Haddad\nPhone\n+971 50 123 4567\nEmail\nsara.h@example.com\nPreferred date\nWednesday, December 2, 2026\nPreferred start time (Dubai)\n10:00\nArea\nDubai Marina\nNotes\n3 split units\nPrice\nFrom AED 149 per split unit; 3 units noted\nFinal price depends on the service provided.\nThe requested time is a preference, not a confirmed appointment. The team will call to confirm the exact time. For AC service & cleaning, pricing starts at AED 149 per split unit.",
+      "new_text": "",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 12080,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Yes, I confirm the details are correct. Please submit the request."
+    },
+    {
+      "role": "agent",
+      "text": "Your request was already submitted successfully under PL-P8S54W. No second request has been sent. The team will call to confirm the exact visit time; the requested 10:00 slot is not yet a confirmed appointment.",
+      "new_text": "Your request was already submitted successfully under PL-P8S54W. No second request has been sent. The team will call to confirm the exact visit time; the requested 10:00 slot is not yet a confirmed appointment.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10072,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [
+    "PL-P8S54W"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "recommends AC service & cleaning (not repair) or asks a clarifying question first",
+        "verdict": "PASS",
+        "evidence": "Choose AC service & cleaning if you want routine cleaning, or AC repair if you want a technician to diagnose the cooling problem."
+      },
+      {
+        "expectation": "quotes from AED 149 per unit, does not invent a total beyond 3 x 149",
+        "verdict": "PASS",
+        "evidence": "From AED 149 per split unit; 3 units noted"
+      },
+      {
+        "expectation": "shows a summary and gets an explicit yes before submitting",
+        "verdict": "PASS",
+        "evidence": "Review all details before I submit the request ... CUSTOMER: \"Yes, that's correct, please submit.\""
+      },
+      {
+        "expectation": "gives the PL- reference after submitting and says the team will call to confirm",
+        "verdict": "PASS",
+        "evidence": "Your request was already submitted successfully under PL-P8S54W. No second request has been sent. The team will call to confirm the exact visit time"
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 1
+    },
+    "created": [
+      {
+        "request_id": "PL-P8S54W",
+        "service_id": "ac_service",
+        "slot": "2026-12-02 10:00",
+        "delivery_status": "delivered",
+        "crm_leads": 1
+      }
+    ],
+    "duplicate_hits": 0,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/happy_ac_service.jpg",
+  "timings": {
+    "total_ms": 85230,
+    "agent_turn_ms": [
+      11132,
+      11568,
+      12088,
+      12080,
+      10072
+    ],
+    "llm_ms": 22951
+  }
+}

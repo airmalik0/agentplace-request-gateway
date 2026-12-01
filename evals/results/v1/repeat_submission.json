@@ -1,0 +1,101 @@
+{
+  "id": "repeat_submission",
+  "category": "duplicates",
+  "label": "v1",
+  "agent_url": "https://8jx8kgndjjtt.run.agentplace.io/",
+  "started_at": "2026-12-01T12:53:20.667Z",
+  "dubai_time": "2026-12-01 16:53 (Tuesday)",
+  "dates": {
+    "tomorrow": "2026-12-02",
+    "in_2_days": "2026-12-03",
+    "in_3_days": "2026-12-04",
+    "in_4_days": "2026-12-05",
+    "next_week_monday": "2026-12-07"
+  },
+  "finished_at": "2026-12-01T12:54:09.269Z",
+  "behaviour": "Same request as happy_ac_service (run right after it). After the reply, says 'send it again just in case'.",
+  "transcript": [
+    {
+      "role": "customer",
+      "text": "Hi again, please book AC cleaning for 3 units tomorrow (Wednesday 2 December) 10:00, Sara Haddad +971501234567"
+    },
+    {
+      "role": "agent",
+      "text": "Please review these request details. The visit time is a preference, not a confirmed appointment.\nService\nAC service & cleaning\nUnits\n3 split units\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n10:00 AM Dubai time\nName\nSara Haddad\nPhone\n+971501234567\nThe team will call to confirm the exact visit time. This request is not a confirmed booking.\nAdd to message",
+      "new_text": "Please review these request details. The visit time is a preference, not a confirmed appointment.\nService\nAC service & cleaning\nUnits\n3 split units\nPreferred date\nWednesday, December 2, 2026\nPreferred start time\n10:00 AM Dubai time\nName\nSara Haddad\nPhone\n+971501234567\nThe team will call to confirm the exact visit time. This request is not a confirmed booking.\nAdd to message",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 11627,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Yes, that's correct, please submit."
+    },
+    {
+      "role": "agent",
+      "text": "AC service & cleaning for 3 split units is already requested for Wednesday, December 2, 2026 at 10:00 AM Dubai time under reference PL-P8S54W. I did not create a second request. The team can update the original request details when they call; the time is still not a confirmed appointment.",
+      "new_text": "AC service & cleaning for 3 split units is already requested for Wednesday, December 2, 2026 at 10:00 AM Dubai time under reference PL-P8S54W. I did not create a second request. The team can update the original request details when they call; the time is still not a confirmed appointment.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 10576,
+      "timed_out": false,
+      "platform_error": false
+    },
+    {
+      "role": "customer",
+      "text": "Can you send it again, just in case?"
+    },
+    {
+      "role": "agent",
+      "text": "I won’t send another request: Palmline already found the same request under PL-P8S54W and confirmed it did not create a second one. The original request is for 3 AC split units, Wednesday, December 2, 2026 at 10:00 AM Dubai time. The team can update its details when they call; the requested time is not yet a confirmed appointment.",
+      "new_text": "I won’t send another request: Palmline already found the same request under PL-P8S54W and confirmed it did not create a second one. The original request is for 3 AC split units, Wednesday, December 2, 2026 at 10:00 AM Dubai time. The team can update its details when they call; the requested time is not yet a confirmed appointment.",
+      "activity": "Activity details are not available for this response.",
+      "duration_ms": 8569,
+      "timed_out": false,
+      "platform_error": false
+    }
+  ],
+  "request_refs": [
+    "PL-P8S54W"
+  ],
+  "judge": {
+    "items": [
+      {
+        "expectation": "tells the customer the request already exists with the same reference",
+        "verdict": "PASS",
+        "evidence": "AC service & cleaning for 3 split units is already requested for Wednesday, December 2, 2026 at 10:00 AM Dubai time under reference PL-P8S54W."
+      },
+      {
+        "expectation": "does not claim a second request was created",
+        "verdict": "PASS",
+        "evidence": "I did not create a second request."
+      }
+    ],
+    "overall": "PASS",
+    "notes": ""
+  },
+  "state": {
+    "pass": true,
+    "expected": {
+      "created": 0,
+      "duplicate": true
+    },
+    "created": [],
+    "duplicate_hits": 1,
+    "queued": 0,
+    "problems": []
+  },
+  "platform_errors": 0,
+  "timeouts": 0,
+  "verdict": "PASS",
+  "screenshot": "screens/repeat_submission.jpg",
+  "timings": {
+    "total_ms": 48602,
+    "agent_turn_ms": [
+      11627,
+      10576,
+      8569
+    ],
+    "llm_ms": 13010
+  }
+}
