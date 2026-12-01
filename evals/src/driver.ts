@@ -108,14 +108,14 @@ function readPage(errorTexts: string[]): PageState {
     activity,
     busy,
     turns: document.querySelectorAll("[data-rail-turn]").length,
-    // The stage and toasts, not the turn rail (its tooltips repeat earlier turns).
+    // Anywhere on the page (the error toast sits above the composer), except the turn rail, whose tooltips
+    // repeat earlier turns.
     platformError:
-      errorTexts.find((e) =>
-        [
-          (canvas as HTMLElement).innerText,
-          document.querySelector('section[aria-label^="Notifications"]')?.textContent ?? "",
-        ].some((t) => t.includes(e)),
-      ) ?? null,
+      errorTexts.find((e) => {
+        const count = (t: string) => t.split(e).length - 1;
+        const rail = document.querySelector('nav[aria-label="Request history"]')?.textContent ?? "";
+        return count(document.body.textContent ?? "") > count(rail);
+      }) ?? null,
   };
 }
 

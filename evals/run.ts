@@ -1,6 +1,7 @@
 /**
  * Conversation evals against the published Agentplace agent.
  *   npm run evals -- --label v1 [--only id,id] [--concurrency 3] [--url https://...] [--scenarios file] [--headed]
+ *   npm run evals -- --label v1 --rejudge [--only id,id]   (grade the saved transcripts again, no conversations)
  * Writes evals/results/<label>/<scenario>.json, summary.md and summary.json.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -53,6 +54,7 @@ const { values: opts } = parseArgs({
     url: { type: "string" },
     scenarios: { type: "string" },
     headed: { type: "boolean", default: false },
+    rejudge: { type: "boolean", default: false },
   },
 });
 
@@ -60,7 +62,7 @@ const label = opts.label;
 const agentUrl = opts.url ?? process.env.AGENT_URL;
 if (!label || !/^[\w.-]+$/.test(label))
   throw new Error("--label <name> is required (letters, digits, . _ -)");
-if (!agentUrl) throw new Error("set AGENT_URL or pass --url");
+if (!agentUrl && !opts.rejudge) throw new Error("set AGENT_URL or pass --url");
 const concurrency = Math.max(1, Number(opts.concurrency) || 3);
 const outDir = join(EVALS_DIR, "results", label);
 mkdirSync(join(outDir, "screens"), { recursive: true });
@@ -166,6 +168,8 @@ async function runScenario(browser: Browser, s: Scenario): Promise<ScenarioResul
   let opening: string;
   try {
     if (s.needs && !refs[s.needs]) refs[s.needs] = refFromEarlierRun(s.needs);
+    // A case that builds on another one is meaningless when that one produced no request.
+    if (s.needs && !refs[s.needs]) throw new Error(`needs ${s.needs}, which produced no request reference`);
     behaviour = resolvePlaceholders(s.behaviour, { dates, refs });
     opening = resolvePlaceholders(s.opening, { dates, refs });
   } catch (err) {
@@ -327,26 +331,63 @@ for (const s of chained.filter((c) => !c.needs || !ids.has(c.needs))) {
   jobs.push(chain);
 }
 
-const browser = await chromium.launch({ headless: !opts.headed });
-console.log(
-  `evals ${label}: ${selected.length} scenario(s), concurrency ${concurrency}, LLM ${llm.name}, ` +
-    `phone salt ${phoneSalt || "none"}, agent ${agentUrl}`,
-);
-const runJob = async (job: Scenario[]) => {
+/** Grades a saved conversation again with the current judge (e.g. after a judge prompt change). */
+async function rejudge(s: Scenario): Promise<void> {
+  const file = join(outDir, `${s.id}.json`);
+  if (!existsSync(file)) return;
+  const r = JSON.parse(readFileSync(file, "utf8")) as ScenarioResult;
+  if (!r.transcript.some((t) => t.role === "agent")) return;
+  const scenario = isolateScenario(all.find((x) => x.id === s.id) as Scenario, r.phone_salt ?? "");
+  const dates = resolveDates(new Date(r.started_at));
+  const t0 = Date.now();
+  r.judge = (
+    await judge(llm, {
+      scenario,
+      behaviour: r.behaviour,
+      dubaiNow: r.dubai_time,
+      dates: Object.entries(dates)
+        .map(([k, v]) => `${k} = ${v.spoken} (${v.iso})`)
+        .join("; "),
+      transcript: r.transcript.map(withActivity),
+      gatewayRecord: r.state ? describeState(r.state) : "(not available)",
+    })
+  ).result;
+  r.timings.llm_ms += Date.now() - t0;
+  const harnessError = r.error?.replace(/\s*judge: .*$/s, "").trim() || undefined;
+  r.error = harnessError;
+  r.verdict = overallVerdict(r.judge, r.state, harnessError);
+  save(r);
+}
+
+const runJob = async (job: Scenario[], browser: Browser) => {
   for (const s of job) {
     const r = await runScenario(browser, s);
     refs[s.id] = refFromResult(r);
     save(r);
   }
 };
-const queue = [...jobs];
-await Promise.all(
-  Array.from({ length: Math.min(concurrency, queue.length) }, async () => {
-    for (let job = queue.shift(); job; job = queue.shift()) await runJob(job);
-  }),
-);
-for (const s of solo) await runJob([s]);
-await browser.close();
+async function pool<T>(items: T[], worker: (item: T) => Promise<void>): Promise<void> {
+  const queue = [...items];
+  await Promise.all(
+    Array.from({ length: Math.min(concurrency, queue.length) }, async () => {
+      for (let item = queue.shift(); item; item = queue.shift()) await worker(item);
+    }),
+  );
+}
+
+if (opts.rejudge) {
+  console.log(`evals ${label}: re-judging ${selected.length} saved conversation(s), LLM ${llm.name}`);
+  await pool(selected, rejudge);
+} else {
+  const browser = await chromium.launch({ headless: !opts.headed });
+  console.log(
+    `evals ${label}: ${selected.length} scenario(s), concurrency ${concurrency}, LLM ${llm.name}, ` +
+      `phone salt ${phoneSalt || "none"}, agent ${agentUrl}`,
+  );
+  await pool(jobs, (job) => runJob(job, browser));
+  for (const s of solo) await runJob([s], browser);
+  await browser.close();
+}
 
 // Summary over every result of this label (a partial re-run with --only keeps the others).
 const order = new Map(all.map((s, i) => [s.id, i]));
@@ -354,7 +395,7 @@ const results = readdirSync(outDir)
   .filter((f) => f.endsWith(".json") && order.has(f.slice(0, -5)))
   .map((f) => JSON.parse(readFileSync(join(outDir, f), "utf8")) as ScenarioResult)
   .sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0));
-const summary = buildSummary(label, agentUrl, results);
+const summary = buildSummary(label, agentUrl ?? results[0]?.agent_url ?? "", results);
 writeFileSync(join(outDir, "summary.json"), `${JSON.stringify(summary, null, 2)}\n`);
 writeFileSync(join(outDir, "summary.md"), renderSummaryMd(summary));
 console.log(`\n${renderSummaryMd(summary)}`);

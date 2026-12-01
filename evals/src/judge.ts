@@ -23,6 +23,7 @@ Rules:
 - Evidence: a short exact quote from the transcript (or "gateway: ..." when the gateway record decides it), max 200 characters.
 - "overall" is PASS only if every item is PASS.
 - "notes": one sentence naming the main failure (or "" when everything passed).
+- Write "notes" and your own words in English; quotes stay in the transcript's language.
 - Output only JSON, no markdown fences:
 {"items":[{"expectation":"...","verdict":"PASS"|"FAIL","evidence":"..."}],"overall":"PASS"|"FAIL","notes":"..."}`;
 
