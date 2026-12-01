@@ -30,6 +30,8 @@ export interface RequestRow {
   created_at: number;
   updated_at: number;
   delivered_at: number | null;
+  duplicate_hits: number;
+  last_duplicate_at: number | null;
 }
 
 export type StoreOutcome =
@@ -113,8 +115,11 @@ export async function storeRequest(
         )
         .first<RequestRow>();
       if (inserted) return { kind: "created", row: inserted, leaseOwner };
-      const original = await env.DB.prepare("SELECT * FROM requests WHERE dedupe_key = ?")
-        .bind(key)
+      // Count the dedupe hit on the original and load it in one statement.
+      const original = await env.DB.prepare(
+        "UPDATE requests SET duplicate_hits = duplicate_hits + 1, last_duplicate_at = ? WHERE dedupe_key = ? RETURNING *",
+      )
+        .bind(now, key)
         .first<RequestRow>();
       if (original) return { kind: "duplicate", row: original, differences: differences(original, v) };
     } catch (err) {

@@ -185,6 +185,7 @@ curl -s $GW/v1/service-requests/PL-M3EMRZ -H "Authorization: Bearer $KEY"
 |---|---|---|
 | `GET` | `/ops/summary` | Counts by delivery status, oldest pending age, breaker state, paused services |
 | `GET` | `/ops/requests?status=dead_letter\|pending\|delivered` | Requests in a state (phones masked) |
+| `GET` | `/ops/requests?phone=...&since=ISO` | Requests of one customer (any phone format) created or hit again as a duplicate since `since`, with `duplicate_hits` |
 | `GET` | `/ops/requests/:id` | One request with its full delivery attempt log |
 | `POST` | `/ops/requests/:id/retry` | Requeue a dead letter and try it now |
 | `PUT` | `/ops/services/:id` | `{"available": false, "reason": "..."}` pauses a service, `{"available": true}` resumes |
@@ -250,7 +251,7 @@ curl -s 'localhost:8787/__scheduled?cron=*+*+*+*+*'      # run the retry cron on
 ## Tests
 
 ```bash
-npm test            # 82 tests in the real Workers runtime (workerd) with real D1
+npm test            # 84 tests in the real Workers runtime (workerd) with real D1
 npm run typecheck
 npm run lint        # Biome
 npm run e2e:live    # live checks against the deployed URLs, prints a PASS/FAIL table

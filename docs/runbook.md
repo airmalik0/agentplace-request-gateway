@@ -54,6 +54,8 @@ curl -s "${auth[@]}" $GW/ops/requests/PL-M3EMRZ | jq
 ```bash
 curl -s "${auth[@]}" "$GW/ops/requests?status=pending" | jq '.requests[] | {request_id, attempts, next_attempt_at, last_error}'
 curl -s "${auth[@]}" "$GW/ops/requests?status=dead_letter" | jq '.requests[] | {request_id, service_id, slot, last_error}'
+# One customer's requests (any phone format), with how often each was asked for again (duplicate_hits)
+curl -s "${auth[@]}" "$GW/ops/requests?phone=050%20123%204567" | jq '.requests[] | {request_id, slot, delivery_status, duplicate_hits}'
 ```
 
 `last_error` tells you why: `HTTP 503 ...` or `timeout` (CRM unavailable), `HTTP 401 ...` (CRM key wrong, see key

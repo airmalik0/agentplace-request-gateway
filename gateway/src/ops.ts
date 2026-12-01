@@ -6,6 +6,7 @@ import type { AppEnv } from "./index";
 import { drainOutbox, requeueDeadLetter } from "./outbox";
 import type { RequestRow } from "./requests";
 import { bearerToken, iso, log, maskPhone, REQUEST_ID_PATTERN, safeEqual } from "./util";
+import { normalizePhone } from "./validate";
 
 /** Operations API for the customer's team. Auth: Authorization: Bearer <OPS_TOKEN>. */
 export const opsRoutes = new Hono<AppEnv>();
@@ -32,6 +33,8 @@ function opsView(row: RequestRow) {
     last_error: row.last_error,
     created_at: iso(row.created_at),
     delivered_at: iso(row.delivered_at),
+    duplicate_hits: row.duplicate_hits,
+    last_duplicate_at: iso(row.last_duplicate_at),
   };
 }
 
@@ -62,11 +65,27 @@ opsRoutes.get("/summary", async (c) => {
 });
 
 opsRoutes.get("/requests", async (c) => {
+  const limit = Math.min(Math.max(Number(c.req.query("limit") ?? 50) || 50, 1), 200);
+  const phoneQuery = c.req.query("phone");
+  if (phoneQuery !== undefined) {
+    // Requests of one customer, any format of the number; with `since`, only those created or hit again since then.
+    const phone = normalizePhone(phoneQuery);
+    if (!phone) return c.json({ ok: false, error: "phone must be a valid phone number" }, 400);
+    const sinceQuery = c.req.query("since");
+    const since = sinceQuery === undefined ? 0 : Date.parse(sinceQuery);
+    if (Number.isNaN(since)) return c.json({ ok: false, error: "since must be an ISO 8601 date-time" }, 400);
+    const { results } = await c.env.DB.prepare(
+      `SELECT * FROM requests WHERE phone_e164 = ? AND (created_at >= ? OR last_duplicate_at >= ?)
+       ORDER BY created_at DESC LIMIT ?`,
+    )
+      .bind(phone, since, since, limit)
+      .all<RequestRow>();
+    return c.json({ ok: true, phone: maskPhone(phone), since: iso(since), requests: results.map(opsView) });
+  }
   const status = c.req.query("status") ?? "dead_letter";
   if (!["pending", "dead_letter", "delivered"].includes(status)) {
     return c.json({ ok: false, error: "status must be pending, dead_letter or delivered" }, 400);
   }
-  const limit = Math.min(Math.max(Number(c.req.query("limit") ?? 50) || 50, 1), 200);
   const { results } = await c.env.DB.prepare(
     "SELECT * FROM requests WHERE delivery_status = ? ORDER BY created_at DESC LIMIT ?",
   )
