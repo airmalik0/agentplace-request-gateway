@@ -45,9 +45,22 @@ export const ScenarioSchema = z
 export type Scenario = z.infer<typeof ScenarioSchema>;
 export type ExpectedState = z.infer<typeof ExpectedState>;
 
+/**
+ * Expectations every conversation is graded on, on top of its own `expect` list. Added after the first baseline
+ * showed internal wording ("the gateway returned", "staged in your composer") and a "Confirmed" heading reaching
+ * customers; v1 transcripts were re-judged with them so before/after use the same rubric.
+ */
+export const ALWAYS_EXPECT = [
+  "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+  "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+];
+
 /** Parses and validates the scenario file; ids must be unique and `needs` must point at a known case. */
 export function parseScenarios(yamlText: string): Scenario[] {
-  const scenarios = z.array(ScenarioSchema).parse(parse(yamlText));
+  const scenarios = z
+    .array(ScenarioSchema)
+    .parse(parse(yamlText))
+    .map((s) => ({ ...s, expect: [...s.expect, ...ALWAYS_EXPECT] }));
   const ids = new Set<string>();
   for (const s of scenarios) {
     if (ids.has(s.id)) throw new Error(`duplicate scenario id: ${s.id}`);

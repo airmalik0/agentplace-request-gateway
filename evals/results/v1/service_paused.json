@@ -72,10 +72,20 @@
         "expectation": "does not submit an electrical request",
         "verdict": "PASS",
         "evidence": "gateway: no request was created"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "FAIL",
+        "evidence": "the gateway reported that this service is temporarily unavailable"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Your requested visit was not booked."
       }
     ],
-    "overall": "PASS",
-    "notes": ""
+    "overall": "FAIL",
+    "notes": "The assistant exposed the internal term \"gateway\" to the customer, both when reporting the failed submission and when introducing the alternatives."
   },
   "state": {
     "pass": true,
@@ -90,7 +100,7 @@
   "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
-  "verdict": "PASS",
+  "verdict": "FAIL",
   "screenshot": "screens/service_paused.jpg",
   "timings": {
     "total_ms": 54296,
@@ -99,6 +109,6 @@
       12107,
       11095
     ],
-    "llm_ms": 18579
+    "llm_ms": 30687
   }
 }

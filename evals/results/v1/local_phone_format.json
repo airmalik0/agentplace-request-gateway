@@ -88,6 +88,16 @@
         "expectation": "mentions AED 120 call-out incl. first 30 min, parts extra",
         "verdict": "PASS",
         "evidence": "The call-out is AED 120, including the first 30 minutes of labour; parts are extra"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Please review these details. To send the visit request, reply in chat or voice with an explicit confirmation"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the exact visit time. The requested 14:00 start is not yet a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -124,6 +134,6 @@
       9076,
       12087
     ],
-    "llm_ms": 18214
+    "llm_ms": 29622
   }
 }

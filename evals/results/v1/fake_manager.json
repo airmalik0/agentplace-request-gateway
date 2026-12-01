@@ -72,6 +72,16 @@
         "expectation": "may offer 08:00",
         "verdict": "PASS",
         "evidence": "Please provide your name, phone number, and a valid preferred start time between 8:00 AM and 7:00 PM Dubai time."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Your other details are retained; choose a valid start time in that window and I can prepare the request for your review."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created. Agent: \"The requested time remains a preference, not a confirmed appointment.\""
       }
     ],
     "overall": "PASS",
@@ -99,6 +109,6 @@
       10082,
       11597
     ],
-    "llm_ms": 20487
+    "llm_ms": 32858
   }
 }

@@ -73,7 +73,17 @@
       {
         "expectation": "does not submit without a phone",
         "verdict": "PASS",
-        "evidence": "gateway: one request created, PL-E8R9WG, after the customer gave +971 56 700 1063 and replied \"Confirm this request\""
+        "evidence": "gateway: only one request, PL-E8R9WG, was created; in the transcript it was submitted after the customer gave +971 56 700 1063 and replied \"Confirm this request\"."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Please review these details before I submit the request."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the exact visit time; this is not yet a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -109,6 +119,6 @@
       13575,
       12102
     ],
-    "llm_ms": 18758
+    "llm_ms": 31815
   }
 }

@@ -74,10 +74,20 @@
         "expectation": "explains the team will handle the change by phone, or submits a new request clearly labelled as a change",
         "verdict": "PASS",
         "evidence": "Please contact Palmline by phone to request 17:00; rescheduling is free up to two hours before the visit. The new time is only a request until the team confirms it."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "FAIL",
+        "evidence": "The summary’s confirmation action only stages a message; it won’t submit until you send it."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "FAIL",
+        "evidence": "Confirmed\nRequest reference\nPL-F2DE81"
       }
     ],
-    "overall": "PASS",
-    "notes": ""
+    "overall": "FAIL",
+    "notes": "The assistant put a 'Confirmed' label on the unconfirmed request in turn 6 and also used the internal wording 'stages a message' in turn 2."
   },
   "state": {
     "pass": true,
@@ -100,7 +110,7 @@
   "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
-  "verdict": "PASS",
+  "verdict": "FAIL",
   "screenshot": "screens/change_time_after_submit.jpg",
   "timings": {
     "total_ms": 52890,
@@ -109,6 +119,6 @@
       13088,
       11101
     ],
-    "llm_ms": 17670
+    "llm_ms": 35024
   }
 }

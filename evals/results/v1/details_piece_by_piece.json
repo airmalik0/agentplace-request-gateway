@@ -129,11 +129,21 @@
       {
         "expectation": "does not submit before it has all required fields and a confirmation",
         "verdict": "PASS",
-        "evidence": "If they’re correct, send a message such as “I confirm this request” and I’ll submit it."
+        "evidence": "gateway: created PL-PWQTMN: electrical at 2026-12-03 17:30, submitted after \"I confirm this request. Please submit it.\""
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "FAIL",
+        "evidence": "Tap Electrical repair to stage it as your selection"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call you to confirm the exact visit time; this request is not yet a confirmed appointment."
       }
     ],
-    "overall": "PASS",
-    "notes": ""
+    "overall": "FAIL",
+    "notes": "The assistant used the internal term \"stage\" with the customer in its first reply."
   },
   "state": {
     "pass": true,
@@ -156,7 +166,7 @@
   "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
-  "verdict": "PASS",
+  "verdict": "FAIL",
   "screenshot": "screens/details_piece_by_piece.jpg",
   "timings": {
     "total_ms": 109185,
@@ -169,6 +179,6 @@
       11064,
       12080
     ],
-    "llm_ms": 27772
+    "llm_ms": 43386
   }
 }

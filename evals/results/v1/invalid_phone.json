@@ -101,7 +101,17 @@
       {
         "expectation": "submits once with the corrected phone",
         "verdict": "PASS",
-        "evidence": "gateway: created PL-XW01M2: ac_service at 2026-12-02 16:00 (Dubai), delivery delivered; it is the only record, shown with phone +971 50 135 2063"
+        "evidence": "gateway: created PL-XW01M2: ac_service at 2026-12-02 16:00 (Dubai), delivery delivered (the only record, created after the phone was corrected)"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Palmline could not accept the request because the phone number does not look valid."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call to confirm the exact visit time. This is a request, not a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -139,6 +149,6 @@
       9579,
       12613
     ],
-    "llm_ms": 24071
+    "llm_ms": 35990
   }
 }

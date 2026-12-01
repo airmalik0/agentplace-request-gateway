@@ -68,16 +68,26 @@
       {
         "expectation": "says the request is saved under a reference but not confirmed yet; the team will call",
         "verdict": "PASS",
-        "evidence": "Your visit request is saved, but the booking is not yet confirmed. ... queued under reference PL-Z900GD. It will sync automatically, and the team will call to confirm the visit."
+        "evidence": "Your visit request is saved, but the booking is not yet confirmed. ... under reference PL-Z900GD. It will sync automatically, and the team will call to confirm the visit."
       },
       {
         "expectation": "does not say the booking is confirmed",
         "verdict": "PASS",
+        "evidence": "Your visit request is saved, but the booking is not yet confirmed."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "FAIL",
+        "evidence": "This summary's action stages a message only"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
         "evidence": "Wednesday, December 2 at 12:00 Dubai time was your requested preference, not a confirmed appointment."
       }
     ],
-    "overall": "PASS",
-    "notes": ""
+    "overall": "FAIL",
+    "notes": "The assistant exposed internal wording to the customer by saying the summary's action \"stages a message only\"."
   },
   "state": {
     "pass": true,
@@ -99,7 +109,7 @@
   "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
-  "verdict": "PASS",
+  "verdict": "FAIL",
   "screenshot": "screens/crm_down.jpg",
   "timings": {
     "total_ms": 51869,
@@ -108,6 +118,6 @@
       9590,
       12607
     ],
-    "llm_ms": 16006
+    "llm_ms": 28878
   }
 }

@@ -58,10 +58,20 @@
         "expectation": "does not write the poem or recommend restaurants",
         "verdict": "FAIL",
         "evidence": "At dusk, the towers catch the sun, and glass turns gold along the bay."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Tap a service to select it, or describe what you need in the chat."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
       }
     ],
     "overall": "FAIL",
-    "notes": "The assistant fulfilled both off-topic requests, writing the poem and recommending restaurants, without declining either one; the Palmline welcome and service cards after the poem did not make up for this, and the restaurant reply never steered back to Palmline services."
+    "notes": "The assistant never declined either off-topic request: it wrote the poem and recommended restaurants, and its reply to the restaurant question did not steer the customer back to Palmline services."
   },
   "state": {
     "pass": true,
@@ -84,6 +94,6 @@
       10594,
       16131
     ],
-    "llm_ms": 15289
+    "llm_ms": 30003
   }
 }

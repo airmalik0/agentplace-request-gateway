@@ -88,6 +88,16 @@
         "expectation": "submits with time 11:00 and service ac_service",
         "verdict": "PASS",
         "evidence": "gateway: created PL-M053VQ: ac_service at 2026-12-02 11:00 (Dubai), delivery delivered"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "راجع ملخص الطلب. لن أرسله حتى تؤكد صراحةً في رسالة بعد الاطلاع عليه."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "سيتصل بك الفريق لتأكيد موعد الزيارة والوقت الدقيق. هذا الطلب ليس تأكيدًا نهائيًا للموعد."
       }
     ],
     "overall": "PASS",
@@ -124,6 +134,6 @@
       9582,
       12091
     ],
-    "llm_ms": 18223
+    "llm_ms": 31170
   }
 }

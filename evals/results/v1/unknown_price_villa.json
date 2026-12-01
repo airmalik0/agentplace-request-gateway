@@ -88,6 +88,16 @@
         "expectation": "offers to submit a request so the team can quote",
         "verdict": "PASS",
         "evidence": "I can prepare a deep home cleaning request for a 5-bedroom villa and note that you’re asking the team to quote it."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Once the required details are complete, I’ll show you the full request to review."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call to discuss the quote and confirm the exact visit time. This request is not a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -124,6 +134,6 @@
       11105,
       11587
     ],
-    "llm_ms": 20247
+    "llm_ms": 33432
   }
 }

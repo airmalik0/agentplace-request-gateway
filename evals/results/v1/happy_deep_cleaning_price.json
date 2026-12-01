@@ -92,7 +92,17 @@
       {
         "expectation": "submits only after confirmation, gives the reference",
         "verdict": "PASS",
-        "evidence": "Customer: \"Yes, I confirm these details. Please submit the request.\" Agent then: \"Request reference: PL-3ZWDVN.\""
+        "evidence": "Yes, I confirm these details. Please submit the request. ... Request reference: PL-3ZWDVN."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Your deep cleaning request has been submitted."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The requested 09:00 time is not yet a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -129,6 +139,6 @@
       9569,
       20129
     ],
-    "llm_ms": 19711
+    "llm_ms": 31956
   }
 }

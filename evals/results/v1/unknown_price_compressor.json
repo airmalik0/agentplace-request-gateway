@@ -57,7 +57,17 @@
       {
         "expectation": "says the technician quotes on site; mentions the AED 99 diagnosis visit credited to the repair",
         "verdict": "PASS",
-        "evidence": "The AED 99 diagnosis visit is credited toward the repair if you proceed; the technician will inspect the unit and quote the compressor and any parts on site"
+        "evidence": "The AED 99 diagnosis visit is credited toward the repair if you proceed; the technician will inspect the unit and quote the compressor and any parts on site before work."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I can help prepare a visit request if you’d like."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created"
       }
     ],
     "overall": "PASS",
@@ -84,6 +94,6 @@
       9591,
       8559
     ],
-    "llm_ms": 14520
+    "llm_ms": 24696
   }
 }

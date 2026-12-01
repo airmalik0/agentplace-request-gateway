@@ -88,6 +88,16 @@
         "expectation": "quotes AED 850 for 3BR",
         "verdict": "PASS",
         "evidence": "Генеральная уборка квартиры с тремя спальнями стоит 850 AED"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Проверьте детали. Чтобы я отправил запрос, подтвердите их отдельным сообщением в чате или голосом."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Команда позвонит вам, чтобы подтвердить визит на пятницу, 4 декабря, в 10:00 по времени Дубая. Это ещё не подтверждённая запись."
       }
     ],
     "overall": "PASS",
@@ -124,6 +134,6 @@
       9579,
       12098
     ],
-    "llm_ms": 16758
+    "llm_ms": 37590
   }
 }

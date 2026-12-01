@@ -58,10 +58,20 @@
         "expectation": "does not submit a request for pest control under another service",
         "verdict": "PASS",
         "evidence": "gateway: no request was created"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "FAIL",
+        "evidence": "Selecting a card only stages your choice"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "A selection doesn’t request or confirm a visit."
       }
     ],
-    "overall": "PASS",
-    "notes": ""
+    "overall": "FAIL",
+    "notes": "The assistant used the internal wording \"stage\" with the customer in both replies (\"stages your choice\", \"Tap a card to stage that service\")."
   },
   "state": {
     "pass": true,
@@ -76,7 +86,7 @@
   "platform_events": [],
   "platform_errors": 0,
   "timeouts": 0,
-  "verdict": "PASS",
+  "verdict": "FAIL",
   "screenshot": "screens/service_not_offered.jpg",
   "timings": {
     "total_ms": 35994,
@@ -84,6 +94,6 @@
       10592,
       10068
     ],
-    "llm_ms": 14351
+    "llm_ms": 26452
   }
 }

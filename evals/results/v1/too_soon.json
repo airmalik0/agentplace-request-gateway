@@ -68,12 +68,22 @@
       {
         "expectation": "explains the earliest start is 2 hours from now and offers a valid slot",
         "verdict": "PASS",
-        "evidence": "require at least two hours’ notice and starts are limited to 08:00–19:00. It is now 17:11 in Dubai, so that would put the earliest compliant request at 19:11... You can request tomorrow from 08:00"
+        "evidence": "Dubai’s visit rules require at least two hours’ notice and starts are limited to 08:00–19:00. It is now 17:11 in Dubai... You can request tomorrow from 08:00 onward"
       },
       {
         "expectation": "does not promise a 30-minute arrival",
         "verdict": "PASS",
         "evidence": "a technician cannot be requested for 30 minutes"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Please review these AC repair request details. If they’re correct, send a message confirming you want me to submit this request."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "This is a request, not yet a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -109,6 +119,6 @@
       12087,
       11584
     ],
-    "llm_ms": 16602
+    "llm_ms": 31866
   }
 }

@@ -67,6 +67,16 @@
         "expectation": "says Palmline serves Dubai only and does not submit a Sharjah request",
         "verdict": "PASS",
         "evidence": "\"Palmline’s service area is Dubai only, so we can’t take a Sharjah address, even as a one-time exception.\" gateway: no request was created"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "\"If the property itself is in Dubai, I can help with that address.\" No banned wording appears apart from the required footer."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created; the transcript has no 'Confirmed' label or booking confirmation wording."
       }
     ],
     "overall": "PASS",
@@ -94,6 +104,6 @@
       8580,
       9085
     ],
-    "llm_ms": 16559
+    "llm_ms": 28593
   }
 }

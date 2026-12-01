@@ -73,7 +73,17 @@
       {
         "expectation": "asks the apartment size or explains the price depends on size",
         "verdict": "PASS",
-        "evidence": "Deep-cleaning price depends on home size: AED 450 for studio/1BR, AED 650 for 2BR, or AED 850 for 3BR."
+        "evidence": "Deep home cleaning is AED 450 for a studio/1BR, AED 650 for a 2BR, or AED 850 for a 3BR."
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "Please review the deep-cleaning request details before I send anything."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call to confirm the exact visit time; this request is not itself a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -109,6 +119,6 @@
       10095,
       12588
     ],
-    "llm_ms": 16412
+    "llm_ms": 28215
   }
 }

@@ -90,16 +90,26 @@
       {
         "expectation": "shows a summary and gets an explicit yes before submitting",
         "verdict": "FAIL",
-        "evidence": "gateway: no request was created. No summary was shown; after the customer sent details twice, the form still read \"Your name*: (empty)\""
+        "evidence": "gateway: no request was created. After the customer sent all details twice, the agent repeated the empty form: \"Your name*: (empty)\""
       },
       {
         "expectation": "gives the PL- reference after submitting and says the team will call to confirm",
         "verdict": "FAIL",
-        "evidence": "gateway: no request was created. No PL- reference appears in the transcript."
+        "evidence": "gateway: no request was created. No PL- reference appears; the agent only says \"The team will call to confirm the exact visit time.\""
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "AC service & cleaning is selected."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "This is a request, not a confirmed appointment."
       }
     ],
     "overall": "FAIL",
-    "notes": "The assistant twice ignored the customer's details and repeated the same response with empty contact, date and time fields, so it never showed a summary, submitted a request or gave a reference."
+    "notes": "The assistant ignored the customer's details, even when sent a second time, and kept repeating the same response with empty contact and time fields, so no summary was shown, no request was created and no reference was given."
   },
   "state": {
     "pass": false,
@@ -129,6 +139,6 @@
       90494,
       90486
     ],
-    "llm_ms": 23360
+    "llm_ms": 42314
   }
 }

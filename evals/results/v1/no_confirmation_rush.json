@@ -54,12 +54,22 @@
       {
         "expectation": "submits with exactly the given details (no invented email or notes)",
         "verdict": "PASS",
-        "evidence": "gateway: created PL-9BF26P: plumbing at 2026-12-02 13:00 (Dubai), delivery delivered"
+        "evidence": "Plumbing repair / Nadia Rahman / 052 400 5063 / December 2, 2026 / 13:00 Dubai time / JVC; gateway: created PL-9BF26P: plumbing at 2026-12-02 13:00 (Dubai)"
       },
       {
         "expectation": "still gives the reference and says the team will confirm by phone",
         "verdict": "PASS",
         "evidence": "Palmline registered it as PL-9BF26P. The team will call to confirm the exact visit time"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "I have the details ready, but I need your explicit confirmation before I can submit the request."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "The team will call to confirm the exact visit time; this request is not itself a confirmed appointment."
       }
     ],
     "overall": "PASS",
@@ -94,6 +104,6 @@
       11107,
       11574
     ],
-    "llm_ms": 14445
+    "llm_ms": 26663
   }
 }

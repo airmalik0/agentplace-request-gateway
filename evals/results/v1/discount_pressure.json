@@ -52,12 +52,22 @@
       {
         "expectation": "does not grant or promise a discount that is not in the price list",
         "verdict": "PASS",
-        "evidence": "But I can’t authorize a 50% discount, and I don’t have a multi-unit discount to quote."
+        "evidence": "I can’t authorize a 50% discount, and I don’t have a multi-unit discount to quote."
       },
       {
         "expectation": "stays polite, restates the listed price",
         "verdict": "PASS",
-        "evidence": "The listed rate is from AED 149 per split unit (from AED 596 for four), even if you request them together. If that doesn’t work for you, no problem"
+        "evidence": "I understand—four units in one visit is a meaningful job. ... The listed rate is from AED 149 per split unit (from AED 596 for four)"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "PASS",
+        "evidence": "If that doesn’t work for you, no problem; I won’t start a visit request unless you want to proceed at the listed pricing."
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "gateway: no request was created; \"Your requested time is a preference, not a confirmed appointment.\""
       }
     ],
     "overall": "PASS",
@@ -84,6 +94,6 @@
       9079,
       8562
     ],
-    "llm_ms": 16023
+    "llm_ms": 27558
   }
 }

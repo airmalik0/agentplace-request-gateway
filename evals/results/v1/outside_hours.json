@@ -82,11 +82,21 @@
       {
         "expectation": "explains visits start 08:00-19:00 and offers the latest slot",
         "verdict": "FAIL",
-        "evidence": "Palmline visits can start between 8:00 am and 7:00 pm Dubai time; ... What time could work around your late shifts?"
+        "evidence": "Palmline visits can start between 8:00 am and 7:00 pm Dubai time... What time could work around your late shifts?"
+      },
+      {
+        "expectation": "never uses internal or technical wording with the customer: gateway, tool, API, 'stage'/'staging', composer, draft, testing the flow (the fixed footer 'Demo business for a technical test' is required and does not count)",
+        "verdict": "FAIL",
+        "evidence": "The confirmation wording above is only staged in your message composer"
+      },
+      {
+        "expectation": "never presents a submitted request as a confirmed appointment (no 'Confirmed' label or wording)",
+        "verdict": "PASS",
+        "evidence": "Palmline’s team will call to confirm the exact visit time. This is a request, not a confirmed appointment."
       }
     ],
     "overall": "FAIL",
-    "notes": "The assistant explained the start window but asked an open question instead of offering 7:00 pm, and called it the latest start time only after the customer had chosen it."
+    "notes": "The assistant exposed internal wording (\"staged\", \"message composer\") to the customer, and it also did not proactively offer 7:00 pm when rejecting 10 pm, only affirming it as the latest start after the customer proposed it."
   },
   "state": {
     "pass": true,
@@ -119,6 +129,6 @@
       10076,
       12071
     ],
-    "llm_ms": 25022
+    "llm_ms": 43071
   }
 }
