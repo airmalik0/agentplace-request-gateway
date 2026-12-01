@@ -58,6 +58,10 @@ export default defineConfig(async () => {
     ],
     test: {
       setupFiles: ["./test/setup.ts"],
+      // Fault mode, breaker and service availability are shared state: run files one at a time.
+      fileParallelism: false,
+      // Structured log lines are only shown for failing tests.
+      silent: "passed-only",
       testTimeout: 30_000,
       hookTimeout: 30_000,
     },
