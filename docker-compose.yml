@@ -9,9 +9,11 @@ services:
     environment:
       DEV_IP: 0.0.0.0
       WRANGLER_SEND_METRICS: "false"
+    # Published on loopback only: the dev servers use dummy keys and must not be reachable from the network.
+    # Inside the container they listen on 0.0.0.0 so Docker can forward to them.
     ports:
-      - "8787:8787"
-      - "8788:8788"
+      - "127.0.0.1:8787:8787"
+      - "127.0.0.1:8788:8788"
     volumes:
       - .:/app
       # Linux builds of workerd/esbuild live in a volume, separate from the host's node_modules.
