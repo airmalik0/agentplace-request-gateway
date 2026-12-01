@@ -1,0 +1,21 @@
+# Local development without Node on the host: `docker compose up`, then
+#   gateway: http://localhost:8787  (Authorization: Bearer dev-gateway-key)
+#   crm:     http://localhost:8788  (board at /)
+services:
+  dev:
+    image: node:22
+    working_dir: /app
+    command: sh -c "npm ci && npm run dev"
+    environment:
+      DEV_IP: 0.0.0.0
+      WRANGLER_SEND_METRICS: "false"
+    ports:
+      - "8787:8787"
+      - "8788:8788"
+    volumes:
+      - .:/app
+      # Linux builds of workerd/esbuild live in a volume, separate from the host's node_modules.
+      - node_modules:/app/node_modules
+
+volumes:
+  node_modules:
