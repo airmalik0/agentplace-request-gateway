@@ -57,6 +57,8 @@ export default defineConfig(async () => {
       }),
     ],
     test: {
+      // The eval harness has its own Node config (evals/vitest.config.ts).
+      include: ["test/**/*.test.ts"],
       setupFiles: ["./test/setup.ts"],
       // Fault mode, breaker and service availability are shared state: run files one at a time.
       fileParallelism: false,

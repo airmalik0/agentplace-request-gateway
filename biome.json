@@ -6,6 +6,8 @@
       "crm/**",
       "test/**",
       "scripts/**",
+      "evals/**",
+      "!evals/results",
       "*.ts",
       "*.json",
       "!**/.wrangler",
